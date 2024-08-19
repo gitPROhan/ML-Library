@@ -88,4 +88,10 @@ metrics_class = Metrics()
 
 # Evaluate on validation set
 metrics = knn.evaluate(X_val, y_val, metrics_class)
-print("Accuracy on validation set:", metrics["accuracy"])
+print("Accuracy:", metrics["accuracy"])
+print("Precision_micro:", metrics["precision_micro"])
+print("Precision_macro:", metrics["precision_macro"])
+print("Recall_micro:", metrics["recall_micro"])
+print("Recall_macro:", metrics["recall_macro"])
+print("f1_micro:", metrics["f1_micro"])
+print("f1_macro:", metrics["f1_macro"])
