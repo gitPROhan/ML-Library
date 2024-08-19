@@ -68,8 +68,5 @@ def plot_graphs_for_features():
 
     print("Scatter plots saved successfully.")
 
-
-# HIERARCHY
-
 # analyze_data()
 plot_graphs_for_features()
