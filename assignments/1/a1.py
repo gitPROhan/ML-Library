@@ -5,7 +5,15 @@ import os
 
 
 def normalize_and_save(X, y, features, file_path):
+    # Randomly shuffle the data before normalizing
+    indices = np.random.permutation(X.shape[0])
+    X = X[indices]
+    y = y[indices]
+
+    # Normalize the features
     X_normalized = (X - X.min(axis=0)) / (X.max(axis=0) - X.min(axis=0))
+
+    # Create a DataFrame and save to CSV
     normalized_df = pd.DataFrame(X_normalized, columns=features)
     normalized_df["track_genre"] = y
     normalized_df.to_csv(file_path, index=False)
@@ -13,15 +21,21 @@ def normalize_and_save(X, y, features, file_path):
 
 def load_data(file_path, features, target):
     df = pd.read_csv(file_path)
+
+    # Drop rows with missing values
+    df.dropna(subset=features + [target], inplace=True)
+
+    # Keep only the first occurrence of each track_id
+    df = df.drop_duplicates(subset="track_id", keep="first")
+
     X = df[features].copy().values
     y = df[target].copy().values
     return X, y
 
 
 def preprocess_data(X, y, features, normalized_file_path):
-    mask = ~np.isnan(X).any(axis=1)
-    X = X[mask]
-    y = y[mask]
+    # Handle missing values and duplicates in load_data already
+    normalize_and_save(X, y, features, normalized_file_path)
     return X, y
 
 
@@ -29,17 +43,24 @@ def train_val_test_split(X, y, train_size, val_size):
     train_size /= 100.0
     val_size /= 100.0
     n = X.shape[0]
-    indices = np.random.permutation(n)
+
+    # Calculate split points
     train_end = int(train_size * n)
     val_end = int((train_size + val_size) * n)
-    X_train, y_train = X[indices[:train_end]], y[indices[:train_end]]
-    X_val, y_val = X[indices[train_end:val_end]], y[indices[train_end:val_end]]
-    X_test, y_test = X[indices[val_end:]], y[indices[val_end:]]
+
+    # Split data serially since it's already shuffled
+    X_train, y_train = X[:train_end], y[:train_end]
+    X_val, y_val = X[train_end:val_end], y[train_end:val_end]
+    X_test, y_test = X[val_end:], y[val_end:]
+
     return X_train, y_train, X_val, y_val, X_test, y_test
 
 
-# csv_file_path = "../../data/external/spotify.csv"
+# File paths
+csv_file_path = "../../data/external/spotify.csv"
 normalized_csv_file_path = "../../data/interim/spotify_normalized.csv"
+
+# Features and target
 features = [
     "loudness",
     "danceability",
@@ -55,8 +76,8 @@ features = [
 ]
 target = "track_genre"
 
-# Load, preprocess, and save data
-X, y = load_data(normalized_csv_file_path, features, target)
+# Load, preprocess, and save the shuffled and normalized data
+X, y = load_data(csv_file_path, features, target)
 X, y = preprocess_data(X, y, features, normalized_csv_file_path)
 
 # Load the normalized data for further processing
@@ -64,7 +85,7 @@ df_normalized = pd.read_csv(normalized_csv_file_path)
 X_normalized = df_normalized[features].values
 y_normalized = df_normalized[target].values
 
-# Splitting the data
+# Splitting the data serially
 X_train, y_train, X_val, y_val, X_test, y_test = train_val_test_split(
     X_normalized, y_normalized, 80, 10
 )
@@ -77,7 +98,7 @@ from knn import KNN, Metrics
 
 # Define k and distance metric
 k = 35
-distance_metric = "manhattan"  # Change this to "cosine" or "euclidean" if desired
+distance_metric = "manhattan"
 
 # Initialize KNN
 knn = KNN(k, distance_metric)
