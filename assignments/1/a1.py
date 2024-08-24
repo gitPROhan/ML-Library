@@ -1,118 +1,262 @@
 import pandas as pd
 import numpy as np
+import matplotlib.pyplot as plt
 import sys
 import os
+from PIL import Image
 
-
-def normalize_and_save(X, y, features, file_path):
-    # Randomly shuffle the data before normalizing
-    indices = np.random.permutation(X.shape[0])
-    X = X[indices]
+def normalize_and_save(x, y, features, file_path):
+    indices = np.random.permutation(x.shape[0])
+    x = x[indices]
     y = y[indices]
-
-    # Normalize the features
-    X_normalized = (X - X.min(axis=0)) / (X.max(axis=0) - X.min(axis=0))
-
-    # Create a DataFrame and save to CSV
-    normalized_df = pd.DataFrame(X_normalized, columns=features)
-    normalized_df["track_genre"] = y
-    normalized_df.to_csv(file_path, index=False)
-
+    x_norm = (x - x.min(axis=0)) / (x.max(axis=0) - x.min(axis=0))
+    normalized = pd.DataFrame(x_norm, columns=features)
+    normalized["track_genre"] = y
+    normalized.to_csv(file_path, index=False)
+    return x,y
 
 def load_data(file_path, features, target):
     df = pd.read_csv(file_path)
-
-    # Drop rows with missing values
     df.dropna(subset=features + [target], inplace=True)
-
-    # Keep only the first occurrence of each track_id
     df = df.drop_duplicates(subset="track_id", keep="first")
-
-    X = df[features].copy().values
+    x = df[features].copy().values
     y = df[target].copy().values
-    return X, y
+    return x, y
 
-
-def preprocess_data(X, y, features, normalized_file_path):
-    # Handle missing values and duplicates in load_data already
-    normalize_and_save(X, y, features, normalized_file_path)
-    return X, y
-
-
-def train_val_test_split(X, y, train_size, val_size):
+def train_val_test_split(x, y, train_size, val_size):
     train_size /= 100.0
     val_size /= 100.0
-    n = X.shape[0]
-
-    # Calculate split points
+    n = x.shape[0]
     train_end = int(train_size * n)
     val_end = int((train_size + val_size) * n)
+    x_train, y_train = x[:train_end], y[:train_end]
+    x_val, y_val = x[train_end:val_end], y[train_end:val_end]
+    x_test, y_test = x[val_end:], y[val_end:]
+    return x_train, y_train, x_val, y_val, x_test, y_test
 
-    # Split data serially since it's already shuffled
-    X_train, y_train = X[:train_end], y[:train_end]
-    X_val, y_val = X[train_end:val_end], y[train_end:val_end]
-    X_test, y_test = X[val_end:], y[val_end:]
+def run_knn():
+    # csv_file_path = "../../data/external/spotify.csv"
+    normalized_csv_file_path = "../../data/interim/spotify_normalized.csv"
+    features = [
+        "loudness",
+        "danceability",
+        "popularity",
+        "tempo",
+        "energy",
+        "valence",
+        "instrumentalness",
+        "acousticness",
+        "duration_ms",
+        "speechiness",
+        "liveness",
+    ]
+    target = "track_genre"
+    # x, y = load_data(csv_file_path, features, target)
+    # x, y = normalize_and_save(x, y, features, normalized_csv_file_path)
+    df_normalized = pd.read_csv(normalized_csv_file_path)
+    X_normalized = df_normalized[features].values
+    y_normalized = df_normalized[target].values
+    X_train, y_train, X_val, y_val, X_test, y_test = train_val_test_split(
+        X_normalized, y_normalized, 80, 10
+    )
+    sys.path.insert(
+        0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/knn"))
+    )
+    from knn import KNN, Metrics
+    distance_metric = "manhattan"
+    for k in range(30, 50):
+        knn = KNN(k, distance_metric)
+        knn.fit(X_train, y_train)
+        metrics_class = Metrics()
+        metrics = knn.evaluate(X_val, y_val, metrics_class)
+        print("k =", k,"Accuracy=", metrics["accuracy"])
 
-    return X_train, y_train, X_val, y_val, X_test, y_test
+    # # Define k and distance metric
+    # k = 35
+    # distance_metric = "manhattan"
+
+    # # Initialize KNN
+    # knn = KNN(k, distance_metric)
+    # knn.fit(X_train, y_train)
+
+    # # Initialize Metrics class
+    # metrics_class = Metrics()
+
+    # # Evaluate on validation set
+    # metrics = knn.evaluate(X_val, y_val, metrics_class)
+    # print("Accuracy:", metrics["accuracy"])
+    # print("Precision_micro:", metrics["precision_micro"])
+    # print("Precision_macro:", metrics["precision_macro"])
+    # print("Recall_micro:", metrics["recall_micro"])
+    # print("Recall_macro:", metrics["recall_macro"])
+    # print("f1_micro:", metrics["f1_micro"])
+    # print("f1_macro:", metrics["f1_macro"])
 
 
-# File paths
-csv_file_path = "../../data/external/spotify.csv"
-normalized_csv_file_path = "../../data/interim/spotify_normalized.csv"
+def run_linreg():
+    sys.path.insert(
+        0,
+        os.path.abspath(
+            os.path.join(os.path.dirname(__file__), "../../models/linear-regression")
+        ),
+    )
+    from linear_regression import Regression
+    data = np.loadtxt("../../data/external/linreg.csv", delimiter=",", skiprows=1)
+    np.random.shuffle(data)
+    X = data[:, 0]
+    y = data[:, 1]
+    train_size = int(0.8 * len(X))
+    val_size = int(0.1 * len(X))
+    X_train, y_train = X[:train_size], y[:train_size]
+    X_val, y_val = (
+        X[train_size : train_size + val_size],
+        y[train_size : train_size + val_size],
+    )
+    X_test, y_test = X[train_size + val_size :], y[train_size + val_size :]
+    frames = []
+    output_gif_path = "figures/regression_gifs/animated_presentation.gif"
+    image_folder = "figures/regression_gifs/"
+    best_k = None
+    best_mse = float("inf")
+    best_model = None
+    num_iterations = 1000
+    learning_rate = 0.01
+    for k in range(1, 30):
+        model = Regression(
+            degree=k, learning_rate=learning_rate, n_iterations=num_iterations
+        )
+        model.fit(X_train, y_train)
+        y_test_pred = model.predict(X_test)
+        test_mse = model.mse(y_test, y_test_pred)
+        print(f"Degree {k}: Test MSE = {test_mse}")
+        if test_mse < best_mse:
+            best_mse = test_mse
+            best_k = k
+            best_model = model
+        fig, axs = plt.subplots(2, 2, figsize=(10, 8))
+        axs[0, 0].scatter(X_train, y_train, color="blue", label="Train Data")
+        axs[0, 0].scatter(X_test, y_test, color="red", label="Test Data")
+        x_line = np.linspace(min(X), max(X), 100)
+        y_line = model.predict(x_line)
+        axs[0, 0].plot(x_line, y_line, color="black", label=f"Degree {k}")
+        axs[0, 0].set_title(f"Polynomial Degree {k}")
+        axs[0, 0].legend()
+        axs[0, 1].plot(
+            range(len(model.history["mse"])), model.history["mse"], color="red"
+        )
+        axs[0, 1].set_title("MSE over Iterations")
+        axs[0, 1].set_xlabel("Iteration")
+        axs[0, 1].set_ylabel("MSE")
+        axs[1, 0].plot(
+            range(len(model.history["std_dev"])),
+            model.history["std_dev"],
+            color="green",
+        )
+        axs[1, 0].set_title("Standard Deviation over Iterations")
+        axs[1, 0].set_xlabel("Iteration")
+        axs[1, 0].set_ylabel("Standard Deviation")
+        axs[1, 1].plot(
+            range(len(model.history["variance"])),
+            model.history["variance"],
+            color="blue",
+        )
+        axs[1, 1].set_title("Variance over Iterations")
+        axs[1, 1].set_xlabel("Iteration")
+        axs[1, 1].set_ylabel("Variance")
+        image_path = os.path.join(image_folder, f"degree_{k}.png")
+        plt.savefig(image_path)
+        plt.close(fig)
+        img = Image.open(image_path)
+        frames.append(img)
+    frames[0].save(
+        output_gif_path,
+        save_all=True,
+        append_images=frames[1:],
+        duration=500,
+        loop=0,
+    )
+    print(f"GIF saved at {output_gif_path}")
+    best_model.save_model("best_polynomial_model.npy")
+    print(f"Best degree: {best_k} with Test MSE = {best_mse}")
+    best_model_loaded = Regression(degree=best_k)
+    best_model_loaded.load_model("best_polynomial_model.npy")
+    plt.figure(figsize=(10, 6))
+    plt.scatter(X_train, y_train, color="blue", label="Train Data")
+    plt.scatter(X_test, y_test, color="red", label="Test Data")
+    x_line = np.linspace(min(X), max(X), 100)
+    y_line = best_model_loaded.predict(x_line)
+    plt.plot(x_line, y_line, color="black", label=f"Best Polynomial (degree {best_k})")
+    plt.xlabel("x")
+    plt.ylabel("y")
+    plt.title("Polynomial Regression: Best Model")
+    plt.legend()
+    plt.show()
 
-# Features and target
-features = [
-    "loudness",
-    "danceability",
-    "popularity",
-    "tempo",
-    "energy",
-    "valence",
-    "instrumentalness",
-    "acousticness",
-    "duration_ms",
-    "speechiness",
-    "liveness",
-]
-target = "track_genre"
 
-# Load, preprocess, and save the shuffled and normalized data
-X, y = load_data(csv_file_path, features, target)
-X, y = preprocess_data(X, y, features, normalized_csv_file_path)
+def save_gif(frames, filename, duration=500):
+    frames[0].save(
+        filename,
+        save_all=True,
+        append_images=frames[1:],
+        duration=duration,
+        loop=0,
+    )
 
-# Load the normalized data for further processing
-df_normalized = pd.read_csv(normalized_csv_file_path)
-X_normalized = df_normalized[features].values
-y_normalized = df_normalized[target].values
 
-# Splitting the data serially
-X_train, y_train, X_val, y_val, X_test, y_test = train_val_test_split(
-    X_normalized, y_normalized, 80, 10
-)
+def regularize():
+    sys.path.insert(
+        0,
+        os.path.abspath(
+            os.path.join(os.path.dirname(__file__), "../../models/linear-regression")
+        ),
+    )
+    from linear_regression import Regression
+    data = np.loadtxt(
+        "../../data/external/regularisation.csv", delimiter=",", skiprows=1
+    )
+    np.random.shuffle(data)
+    X = data[:, 0]
+    y = data[:, 1]
+    X_train, y_train, X_val, y_val, X_test, y_test = train_val_test_split(X, y, 80, 10)
+    plt.figure(figsize=(10, 6))
+    plt.scatter(X_train, y_train, color="blue", label="Train Data")
+    plt.xlabel("x")
+    plt.ylabel("y")
+    plt.title("Training Data")
+    plt.legend()
+    plt.show()
+    degrees = range(5, 30)
+    gif_dir = "figures/regularized_graphs/"
+    os.makedirs(gif_dir, exist_ok=True)
+    for reg_type in [None, "l1", "l2"]:
+        frames = []
+        reg_label = "No Regularization" if reg_type is None else reg_type.upper()
+        for degree in degrees:
+            model = Regression(degree=degree, regularization=reg_type)
+            model.fit(X_train, y_train)
+            y_val_pred = model.predict(X_val)
+            mse = model.mse(y_val, y_val_pred)
+            plt.figure(figsize=(10, 6))
+            plt.scatter(X_val, y_val, color="red", label="Validation Data")
+            x_line = np.linspace(min(X_val), max(X_val), 100)
+            y_line = model.predict(x_line)
+            plt.plot(
+                x_line, y_line, color="black", label=f"Polynomial (degree {degree})"
+            )
+            plt.xlabel("x")
+            plt.ylabel("y")
+            plt.title(f"Polynomial Regression (degree {degree}) - {reg_label}")
+            plt.legend()
+            plt_path = f"{gif_dir}/plot_degree_{degree}_{reg_label}.png"
+            plt.savefig(plt_path)
+            plt.close()
+            frames.append(Image.open(plt_path))
+            print(f"Degree {degree} with {reg_label}: MSE = {mse}")
+        gif_filename = f"{gif_dir}/{reg_label.lower().replace(' ', '_')}_regression.gif"
+        save_gif(frames, gif_filename)
+        print(f"Saved GIF: {gif_filename}")
 
-# Modify the path as needed for the knn.py import
-sys.path.insert(
-    0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/knn"))
-)
-from knn import KNN, Metrics
 
-# Define k and distance metric
-k = 35
-distance_metric = "manhattan"
-
-# Initialize KNN
-knn = KNN(k, distance_metric)
-knn.fit(X_train, y_train)
-
-# Initialize Metrics class
-metrics_class = Metrics()
-
-# Evaluate on validation set
-metrics = knn.evaluate(X_val, y_val, metrics_class)
-print("Accuracy:", metrics["accuracy"])
-print("Precision_micro:", metrics["precision_micro"])
-print("Precision_macro:", metrics["precision_macro"])
-print("Recall_micro:", metrics["recall_micro"])
-print("Recall_macro:", metrics["recall_macro"])
-print("f1_micro:", metrics["f1_micro"])
-print("f1_macro:", metrics["f1_macro"])
+run_knn()
+# run_linreg()
+# regularize()

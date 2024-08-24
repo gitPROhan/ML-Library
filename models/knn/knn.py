@@ -1,6 +1,5 @@
 import numpy as np
 
-
 class KNN:
     def __init__(self, k, distance_metric):
         self.k = k
@@ -15,7 +14,7 @@ class KNN:
         for x in X_test:
             distances = self.compute_distances(x)
             k_nearest_neighbors = self.k_nearest(distances)
-            prediction = self.majority_vote(k_nearest_neighbors)
+            prediction = self.majority(k_nearest_neighbors)
             predictions.append(prediction)
         return np.array(predictions)
 
@@ -37,10 +36,10 @@ class KNN:
         k_nearest_indices = np.argsort(distances)[: self.k]
         return self.y_train[k_nearest_indices]
 
-    def majority_vote(self, k_nearest_neighbors):
+    def majority(self, k_nearest_neighbors):
         values, counts = np.unique(k_nearest_neighbors, return_counts=True)
-        majority_vote = values[np.argmax(counts)]
-        return majority_vote
+        majority = values[np.argmax(counts)]
+        return majority
 
     def evaluate(self, X_test, y_test, metrics_class):
         y_pred = self.predict(X_test)
@@ -54,7 +53,6 @@ class Metrics:
         precision_macro = self.precision(y_true, y_pred, "macro")
         recall_macro = self.recall(y_true, y_pred, "macro")
         f1_macro = self.f1_score(precision_macro, recall_macro)
-
         precision_micro = self.precision(y_true, y_pred, "micro")
         recall_micro = self.recall(y_true, y_pred, "micro")
         f1_micro = self.f1_score(precision_micro, recall_micro)
@@ -76,18 +74,14 @@ class Metrics:
     def precision(self, y_true, y_pred, type):
         classes = np.unique(y_true)
         precision_values = []
-
         for c in classes:
             true_positive = np.sum((y_pred == c) & (y_true == c))
             predicted_positive = np.sum(y_pred == c)
-
             if predicted_positive == 0:
                 precision_c = 0
             else:
                 precision_c = true_positive / predicted_positive
-
             precision_values.append(precision_c)
-
         if type == "macro":
             return (np.mean(precision_values)) * 100
         elif type == "micro":
@@ -102,7 +96,6 @@ class Metrics:
     def recall(self, y_true, y_pred, type):
         classes = np.unique(y_true)
         recall_values = []
-
         for c in classes:
             true_positive = np.sum((y_pred == c) & (y_true == c))
             actual_positive = np.sum(y_true == c)
@@ -113,7 +106,6 @@ class Metrics:
                 recall_c = true_positive / actual_positive
 
             recall_values.append(recall_c)
-
         if type == "macro":
             return np.mean(recall_values) * 100
         elif type == "micro":
