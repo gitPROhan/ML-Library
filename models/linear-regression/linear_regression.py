@@ -1,56 +1,45 @@
 import numpy as np
 
 class Regression:
-    def __init__(self, degree=1, learning_rate=0.01, n_iterations=1000, regularization=None, reg_lambda=0.01):
+    def __init__(self, degree=1, learning_rate=0.01, epochs=1000, reg_type=None, lambda_val=0.01):
         self.degree = degree
         self.learning_rate = learning_rate
-        self.n_iterations = n_iterations
-        self.regularization = regularization
-        self.reg_lambda = reg_lambda
+        self.epochs = epochs
+        self.regularization = reg_type
+        self.lambda_val = lambda_val
         self.coefficients = None
-        self.history = {"mse": [], "std_dev": [], "variance": []}
+        self.measures = {"mse": [], "std_dev": [], "variance": []}
 
-    def fit(self, X, y):
-        X_poly = self._polynomial_features(X)
-        n_samples, n_features = X_poly.shape
-        self.coefficients = np.random.randn(n_features)
-
-        for i in range(self.n_iterations):
-            y_pred = X_poly.dot(self.coefficients)
+    def fit(self, x, y):
+        x_new = self.features(x)
+        n, m = x_new.shape
+        self.coefficients = np.random.randn(m)
+        for _ in range(self.epochs):
+            y_pred = x_new.dot(self.coefficients)
             error = y_pred - y
-
             mse = np.mean(error**2)
             variance = np.var(error)
             std_dev = np.std(error)
-
-            self.history["mse"].append(mse)
-            self.history["variance"].append(variance)
-            self.history["std_dev"].append(std_dev)
-            gradients = (2/n_samples) * X_poly.T.dot(error)
+            self.measures["mse"].append(mse)
+            self.measures["variance"].append(variance)
+            self.measures["std_dev"].append(std_dev)
+            gradients = (2/n) * x_new.T.dot(error)
             if self.regularization == 'L1':
-                gradients += self.reg_lambda * np.sign(self.coefficients)
+                gradients += self.lambda_val * np.sign(self.coefficients)
             elif self.regularization == 'L2':
-                gradients += 2 * self.reg_lambda * self.coefficients
-
+                gradients += 2 * self.lambda_val * self.coefficients
             self.coefficients -= self.learning_rate * gradients
 
-    def predict(self, X):
-        X_poly = self._polynomial_features(X)
-        return X_poly.dot(self.coefficients)
+    def predict(self, x):
+        x_new = self.features(x)
+        return x_new.dot(self.coefficients)
 
     def mse(self, y_true, y_pred):
         return np.mean((y_true - y_pred) ** 2)
 
-    def _polynomial_features(self, X):
-        X = np.array(X)
-        n_samples = X.shape[0]
-        X_poly = np.ones((n_samples, 1)) 
+    def features(self, x):
+        x = np.array(x)
+        x_new = np.ones((x.shape[0], 1)) 
         for d in range(1, self.degree + 1):
-            X_poly = np.column_stack((X_poly, X**d))
-        return X_poly
-
-    def save_model(self, filename):
-        np.save(filename, self.coefficients)
-
-    def load_model(self, filename):
-        self.coefficients = np.load(filename)
+            x_new = np.column_stack((x_new, x**d))
+        return x_new

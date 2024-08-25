@@ -121,4 +121,4 @@ class Metrics:
         if (precision + recall) == 0:
             return 0
         else:
-            return 2 * (precision * recall) / (precision + recall)
+            return 2 * (precision * recall) / ((precision + recall) * 100)
