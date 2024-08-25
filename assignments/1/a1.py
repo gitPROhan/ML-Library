@@ -304,6 +304,7 @@ def regularize():
     plt.ylabel("y")
     plt.title("Training Data")
     plt.legend()
+    plt.savefig("figures/regularization_data_visualization.png")
     plt.show()
 
     # Start comparing with regularization
@@ -388,7 +389,7 @@ def preprocess_spotify2_data():
 
 
 def load_processed_data():
-    preprocess_spotify2_data()
+    # preprocess_spotify2_data()
     parent_directory = "../../data/interim/"
     train_df = pd.read_csv(os.path.join(parent_directory, "train.csv"))
     val_df = pd.read_csv(os.path.join(parent_directory, "validate.csv"))
@@ -475,6 +476,7 @@ def plot_inference_time_vs_model_type():
         0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/knn"))
     )
     from knn import KNN
+
     initial_knn = KNN(k=265, distance_metric="cosine")
     best_knn = KNN(k=40, distance_metric="euclidean")
     optimized_knn = KNN(k=14, distance_metric="manhattan")
@@ -497,9 +499,10 @@ def plot_inference_time_vs_model_type():
     plt.savefig("figures/inference_time_vs_model_type.png")
     plt.show()
 
+
 best_k = 14
 best_metric = "manhattan"
-apply_best_knn_on_processed_spotify2(best_k, best_metric)
-# run_knn()
-# run_linreg()
-# regularize()
+# apply_best_knn_on_processed_spotify2(best_k, best_metric)
+run_knn()
+run_linreg()
+regularize()

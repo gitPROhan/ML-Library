@@ -31,42 +31,76 @@ def plot_graphs_for_features():
     plt.tight_layout()
     plt.savefig("figures/numeric_features_histogram.png", dpi=300)
 
-    features = [
-        "popularity",
-        "duration_ms",
-        "danceability",
-        "energy",
-        "key",
-        "loudness",
-        "mode",
-        "speechiness",
-        "acousticness",
-        "instrumentalness",
-        "liveness",
-        "valence",
-        "tempo",
-        "time_signature",
-    ]
-    for i in range(len(features)):
-        for j in range(i + 1, len(features)):
-            pair_x = features[i]
-            pair_y = features[j]
-            plt.figure(figsize=(12, 8))
-            sns.scatterplot(
-                data=data, x=pair_x, y=pair_y, hue="track_genre", palette="Set1", s=70
-            )
-            plt.title(f"Scatterplot of {pair_y} vs {pair_x}")
-            plt.xlabel(pair_x)
-            plt.ylabel(pair_y)
-            plt.legend([], [], frameon=False)
-            plt.savefig(
-                f"figures/scatterplots/{pair_x}_vs_{pair_y}.png",
-                dpi=300,
-                bbox_inches="tight",
-            )
-            plt.close()
+    # features = [
+    #     "popularity",
+    #     "duration_ms",
+    #     "danceability",
+    #     "energy",
+    #     "key",
+    #     "loudness",
+    #     "mode",
+    #     "speechiness",
+    #     "acousticness",
+    #     "instrumentalness",
+    #     "liveness",
+    #     "valence",
+    #     "tempo",
+    #     "time_signature",
+    # ]
+    # for i in range(len(features)):
+    #     for j in range(i + 1, len(features)):
+    #         pair_x = features[i]
+    #         pair_y = features[j]
+    #         plt.figure(figsize=(12, 8))
+    #         sns.scatterplot(
+    #             data=data, x=pair_x, y=pair_y, hue="track_genre", palette="Set1", s=70
+    #         )
+    #         plt.title(f"Scatterplot of {pair_y} vs {pair_x}")
+    #         plt.xlabel(pair_x)
+    #         plt.ylabel(pair_y)
+    #         plt.legend([], [], frameon=False)
+    #         plt.savefig(
+    #             f"figures/scatterplots/{pair_x}_vs_{pair_y}.png",
+    #             dpi=300,
+    #             bbox_inches="tight",
+    #         )
+    #         plt.close()
 
-    print("Scatter plots saved successfully.")
+    # print("Scatter plots saved successfully.")
 
-# analyze_data()
+
+def normalize_column(column):
+    return (column - column.min()) / (column.max() - column.min())
+
+def normalize_data(df):
+    numeric_cols = df.select_dtypes(include=["int64", "float64"]).columns
+    for col in numeric_cols:
+        df[col] = normalize_column(df[col])
+    return df
+
+# Normalize the data
+normalized_data = normalize_data(data.copy())
+
+def plot_box_and_violin():
+    # Boxplot
+    plt.figure(figsize=(12, 8))
+    sns.boxplot(data=normalized_data)
+    plt.xticks(rotation=90)
+    plt.title("Boxplot of Normalized Features")
+    plt.tight_layout()
+    plt.savefig("figures/normalized_features_boxplot.png", dpi=300)
+    plt.show()
+
+    # Violin plot
+    plt.figure(figsize=(12, 8))
+    sns.violinplot(data=normalized_data)
+    plt.xticks(rotation=90)
+    plt.title("Violin Plot of Normalized Features")
+    plt.tight_layout()
+    plt.savefig("figures/normalized_features_violinplot.png", dpi=300)
+    plt.show()
+
+# Call the plotting function
+analyze_data()
+plot_box_and_violin()
 plot_graphs_for_features()
