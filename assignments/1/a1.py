@@ -68,7 +68,15 @@ def run_knn():
     sys.path.insert(
         0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/knn"))
     )
-    from knn import KNN, Metrics
+    from knn import KNN
+
+    sys.path.insert(
+        0,
+        os.path.abspath(
+            os.path.join(os.path.dirname(__file__), "../../performance-measures")
+        ),
+    )
+    from metrics import Metrics
 
     # k_values = range(1, 50)
     # distance_metric = "manhattan"
@@ -409,7 +417,15 @@ def apply_best_knn_on_processed_spotify2(optimal_k, optimal_distance_metric):
     sys.path.insert(
         0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/knn"))
     )
-    from knn import KNN, Metrics
+    from knn import KNN
+
+    sys.path.insert(
+        0,
+        os.path.abspath(
+            os.path.join(os.path.dirname(__file__), "../../performance-measures")
+        ),
+    )
+    from metrics import Metrics
 
     X_train, y_train, X_val, y_val, X_test, y_test = load_processed_data()
     knn_best = KNN(k=optimal_k, distance_metric=optimal_distance_metric)
@@ -459,7 +475,6 @@ def plot_inference_time_vs_model_type():
         0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/knn"))
     )
     from knn import KNN
-
     initial_knn = KNN(k=265, distance_metric="cosine")
     best_knn = KNN(k=40, distance_metric="euclidean")
     optimized_knn = KNN(k=14, distance_metric="manhattan")
@@ -482,9 +497,9 @@ def plot_inference_time_vs_model_type():
     plt.savefig("figures/inference_time_vs_model_type.png")
     plt.show()
 
-
-# plot_inference_time_vs_model_type()
-# apply_best_knn_on_processed_spotify2(14, "manhattan")
-run_knn()
+best_k = 14
+best_metric = "manhattan"
+apply_best_knn_on_processed_spotify2(best_k, best_metric)
+# run_knn()
 # run_linreg()
 # regularize()
