@@ -7,6 +7,7 @@ from PIL import Image
 import time
 from sklearn.neighbors import KNeighborsClassifier
 
+
 def normalize_and_save(x, y, features, file_path):
     indices = np.random.permutation(x.shape[0])
     x = x[indices]
@@ -15,7 +16,8 @@ def normalize_and_save(x, y, features, file_path):
     normalized = pd.DataFrame(x_norm, columns=features)
     normalized["track_genre"] = y
     normalized.to_csv(file_path, index=False)
-    return x,y
+    return x, y
+
 
 def load_data(file_path, features, target):
     df = pd.read_csv(file_path)
@@ -24,6 +26,7 @@ def load_data(file_path, features, target):
     x = df[features].copy().values
     y = df[target].copy().values
     return x, y
+
 
 def train_val_test_split(x, y, train_size, val_size):
     train_size /= 100.0
@@ -35,6 +38,7 @@ def train_val_test_split(x, y, train_size, val_size):
     x_val, y_val = x[train_end:val_end], y[train_end:val_end]
     x_test, y_test = x[val_end:], y[val_end:]
     return x_train, y_train, x_val, y_val, x_test, y_test
+
 
 def run_knn():
     # csv_file_path = "../../data/external/spotify.csv"
@@ -64,48 +68,49 @@ def run_knn():
     sys.path.insert(
         0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/knn"))
     )
-    k_values = range(1, 50)
     from knn import KNN, Metrics
-    distance_metric = "manhattan"
-    accuracy_values = []
-    for k in k_values:
-        knn = KNN(k, distance_metric)
-        knn.fit(X_train, y_train)
-        metrics_class = Metrics()
-        metrics = knn.evaluate(X_val, y_val, metrics_class)
-        accuracy_values.append(metrics["accuracy"])
-        print("k =", k,"Accuracy=", metrics["accuracy"])
 
-    plt.figure(figsize=(10, 6))
-    plt.plot(k_values, accuracy_values, marker='o', linestyle='-', color='b')
-    plt.xlabel("k")
-    plt.ylabel("Accuracy (%)")
-    plt.title("k vs Accuracy for Manhattan Distance")
-    plt.grid(True)
-    plot_file_path = "figures/k_vs_accuracy(manhattan).png"
-    plt.savefig(plot_file_path)
-    plt.show()
+    # k_values = range(1, 50)
+    # distance_metric = "manhattan"
+    # accuracy_values = []
+    # for k in k_values:
+    #     knn = KNN(k, distance_metric)
+    #     knn.fit(X_train, y_train)
+    #     metrics_class = Metrics()
+    #     metrics = knn.evaluate(X_val, y_val, metrics_class)
+    #     accuracy_values.append(metrics["accuracy"])
+    #     print("k =", k,"Accuracy=", metrics["accuracy"])
+
+    # plt.figure(figsize=(10, 6))
+    # plt.plot(k_values, accuracy_values, marker='o', linestyle='-', color='b')
+    # plt.xlabel("k")
+    # plt.ylabel("Accuracy (%)")
+    # plt.title("k vs Accuracy for Manhattan Distance")
+    # plt.grid(True)
+    # plot_file_path = "figures/k_vs_accuracy(manhattan).png"
+    # plt.savefig(plot_file_path)
+    # plt.show()
 
     # # Define k and distance metric
-    # k = 35
-    # distance_metric = "manhattan"
+    k = 14
+    distance_metric = "cosine"
 
-    # # Initialize KNN
-    # knn = KNN(k, distance_metric)
-    # knn.fit(X_train, y_train)
+    # Initialize KNN
+    knn = KNN(k, distance_metric)
+    knn.fit(X_train, y_train)
 
-    # # Initialize Metrics class
-    # metrics_class = Metrics()
+    # Initialize Metrics class
+    metrics_class = Metrics()
 
-    # # Evaluate on validation set
-    # metrics = knn.evaluate(X_val, y_val, metrics_class)
-    # print("Accuracy:", metrics["accuracy"])
-    # print("Precision_micro:", metrics["precision_micro"])
-    # print("Precision_macro:", metrics["precision_macro"])
-    # print("Recall_micro:", metrics["recall_micro"])
-    # print("Recall_macro:", metrics["recall_macro"])
-    # print("f1_micro:", metrics["f1_micro"])
-    # print("f1_macro:", metrics["f1_macro"])
+    # Evaluate on validation set
+    metrics = knn.evaluate(X_val, y_val, metrics_class)
+    print("Accuracy:", metrics["accuracy"])
+    print("Precision_micro:", metrics["precision_micro"])
+    print("Precision_macro:", metrics["precision_macro"])
+    print("Recall_micro:", metrics["recall_micro"])
+    print("Recall_macro:", metrics["recall_macro"])
+    print("f1_micro:", metrics["f1_micro"])
+    print("f1_macro:", metrics["f1_macro"])
 
 
 def run_linreg():
@@ -116,6 +121,7 @@ def run_linreg():
         ),
     )
     from linear_regression import Regression
+
     data = np.loadtxt("../../data/external/linreg.csv", delimiter=",", skiprows=1)
     np.random.shuffle(data)
     X = data[:, 0]
@@ -226,6 +232,7 @@ def regularize():
         ),
     )
     from linear_regression import Regression
+
     data = np.loadtxt(
         "../../data/external/regularisation.csv", delimiter=",", skiprows=1
     )
@@ -271,14 +278,92 @@ def regularize():
         save_gif(frames, gif_filename)
         print(f"Saved GIF: {gif_filename}")
 
-def measure_inference_time(model, X_train, y_train, X_test, y_test):
+
+def normalize_features(df, features):
+    normalized_df = df.copy()
+    for feature in features:
+        min_val = df[feature].min()
+        max_val = df[feature].max()
+        normalized_df[feature] = (df[feature] - min_val) / (max_val - min_val)
+    return normalized_df
+
+
+def preprocess_spotify2_data():
+    base_path = "../../data/external/spotify-2/"
+    save_path = "../../data/interim/"
+    files = ["train.csv", "validate.csv", "test.csv"]
+    features = [
+        "loudness",
+        "danceability",
+        "popularity",
+        "tempo",
+        "energy",
+        "valence",
+        "instrumentalness",
+        "acousticness",
+        "duration_ms",
+        "speechiness",
+        "liveness",
+    ]
+    target = "track_genre"
+    for file in files:
+        df = pd.read_csv(os.path.join(base_path, file))
+        df = df.drop_duplicates(subset=["track_id"])
+        df = df[features + [target]]
+        df = normalize_features(df, features)
+        df.to_csv(os.path.join(save_path, file), index=False)
+
+
+def load_processed_data():
+    preprocess_spotify2_data()
+    base_path = "../../data/interim/"
+    train_df = pd.read_csv(os.path.join(base_path, "train.csv"))
+    val_df = pd.read_csv(os.path.join(base_path, "validate.csv"))
+    test_df = pd.read_csv(os.path.join(base_path, "test.csv"))
+    features = [
+        "loudness",
+        "danceability",
+        "popularity",
+        "tempo",
+        "energy",
+        "valence",
+        "instrumentalness",
+        "acousticness",
+    ]
+    target = "track_genre"
+    X_train = train_df[features].values
+    y_train = train_df[target].values
+    X_val = val_df[features].values
+    y_val = val_df[target].values
+    X_test = test_df[features].values
+    y_test = test_df[target].values
+    return X_train, y_train, X_val, y_val, X_test, y_test
+
+
+def apply_best_knn_on_processed_spotify2(optimal_k, optimal_distance_metric):
+    sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/knn")))
+    from knn import KNN, Metrics
+    X_train, y_train, X_val, y_val, X_test, y_test = load_processed_data()
+    knn_best = KNN(k=optimal_k, distance_metric=optimal_distance_metric)
+    knn_best.fit(X_train, y_train)
+    metrics_class = Metrics()
+    val_metrics = knn_best.evaluate(X_val, y_val, metrics_class)
+    print("Validation Metrics on Processed Spotify-2:")
+    for metric, value in val_metrics.items():
+        print(f"{metric}: {value}")
+    test_metrics = knn_best.evaluate(X_test, y_test, metrics_class)
+    print("Test Metrics on Processed Spotify-2:")
+    for metric, value in test_metrics.items():
+        print(f"{metric}: {value}")
+
+def measure_inference_time(model, X_test):
     start_time = time.time()
-    model.fit(X_train, y_train)
     model.predict(X_test)
     end_time = time.time()
-    return end_time - start_time
+    inference_time = end_time - start_time
+    return inference_time
 
-def compare_models():
+def plot_inference_time_vs_model_type():
     normalized_csv_file_path = "../../data/interim/spotify_normalized.csv"
     features = [
         "loudness",
@@ -297,53 +382,36 @@ def compare_models():
     df_normalized = pd.read_csv(normalized_csv_file_path)
     X_normalized = df_normalized[features].values
     y_normalized = df_normalized[target].values
-    dataset_sizes = [100, 500, 1000, 5000, 10000]
-    inference_times = {
-        "Initial KNN": [],
-        "Best KNN": [],
-        "Optimized KNN": [],
-        "Sklearn KNN": []
-    }
-    sys.path.insert(
-        0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/knn"))
-    )
+    X_train, y_train, X_val, y_val, X_test, y_test = train_val_test_split(X_normalized, y_normalized, 80, 10)
+    sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/knn")))
     from knn import KNN, Metrics
-    X_train_full, y_train_full, X_val, y_val, X_test, y_test = train_val_test_split(
-        X_normalized, y_normalized, 80, 10
-    )
-    for size in dataset_sizes:
-        X_train = X_train_full[:size]
-        y_train = y_train_full[:size]
-        # Initial KNN Model
-        knn_initial = KNN(k=100, distance_metric="cosine")
-        inference_time_initial = measure_inference_time(knn_initial, X_train, y_train, X_test, y_test)
-        inference_times["Initial KNN"].append(inference_time_initial)
-        # Best KNN Model
-        knn_best = KNN(k=256, distance_metric="euclidean")
-        inference_time_best = measure_inference_time(knn_best, X_train, y_train, X_test, y_test)
-        inference_times["Best KNN"].append(inference_time_best)
-        # Optimized KNN Model
-        knn_optimized = KNN(k=3, distance_metric="manhattan")
-        inference_time_optimized = measure_inference_time(knn_optimized, X_train, y_train, X_test, y_test)
-        inference_times["Optimized KNN"].append(inference_time_optimized)
-        # Sklearn KNN Model
-        knn_sklearn = KNeighborsClassifier(n_neighbors=100, metric="cosine")
-        inference_time_sklearn = measure_inference_time(knn_sklearn, X_train, y_train, X_test, y_test)
-        inference_times["Sklearn KNN"].append(inference_time_sklearn)
+    initial_knn = KNN(k=265, distance_metric="cosine")
+    best_knn = KNN(k=40, distance_metric="euclidean")
+    optimized_knn = KNN(k=14, distance_metric="manhattan")
+    initial_knn.fit(X_train, y_train)
+    best_knn.fit(X_train, y_train)
+    optimized_knn.fit(X_train, y_train)
+    sklearn_knn = KNeighborsClassifier(n_neighbors=265, metric="cosine")
+    sklearn_knn.fit(X_train, y_train)
+    initial_time = measure_inference_time(initial_knn, X_test)
+    best_time = measure_inference_time(best_knn, X_test)
+    optimized_time = measure_inference_time(optimized_knn, X_test)
+    sklearn_time = measure_inference_time(sklearn_knn, X_test)
+    model_types = ["Initial KNN", "Best KNN", "Optimized KNN", "Sklearn KNN"]
+    inference_times = [initial_time, best_time, optimized_time, sklearn_time]
     plt.figure(figsize=(10, 6))
-    for model_name, times in inference_times.items():
-        plt.plot(dataset_sizes, times, marker='o', label=model_name)
-    plt.xlabel("Train Dataset Size")
+    plt.bar(model_types, inference_times, color=["blue", "green", "orange", "red"])
+    plt.xlabel("Model Type")
     plt.ylabel("Inference Time (seconds)")
-    plt.title("Inference Time vs Train Dataset Size for Various KNN Models")
-    plt.legend()
-    plt.grid(True)
-    plot_file_path = "figures/knn_inference_time_comparison.png"
-    plt.savefig(plot_file_path)
+    plt.title("Inference Time vs Model Type")
+    plt.savefig("figures/inference_time_vs_model_type.png")
     plt.show()
 
-compare_models()
+plot_inference_time_vs_model_type()
+# optimal_k = 14
+# optimal_distance_metric = "manhattan"
 
+# apply_best_knn_on_processed_spotify2(optimal_k, optimal_distance_metric)
 
 # run_knn()
 # run_linreg()
