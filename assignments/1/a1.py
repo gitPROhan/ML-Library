@@ -4,6 +4,8 @@ import matplotlib.pyplot as plt
 import sys
 import os
 from PIL import Image
+import time
+from sklearn.neighbors import KNeighborsClassifier
 
 def normalize_and_save(x, y, features, file_path):
     indices = np.random.permutation(x.shape[0])
@@ -62,14 +64,27 @@ def run_knn():
     sys.path.insert(
         0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/knn"))
     )
+    k_values = range(1, 50)
     from knn import KNN, Metrics
     distance_metric = "manhattan"
-    for k in range(30, 50):
+    accuracy_values = []
+    for k in k_values:
         knn = KNN(k, distance_metric)
         knn.fit(X_train, y_train)
         metrics_class = Metrics()
         metrics = knn.evaluate(X_val, y_val, metrics_class)
+        accuracy_values.append(metrics["accuracy"])
         print("k =", k,"Accuracy=", metrics["accuracy"])
+
+    plt.figure(figsize=(10, 6))
+    plt.plot(k_values, accuracy_values, marker='o', linestyle='-', color='b')
+    plt.xlabel("k")
+    plt.ylabel("Accuracy (%)")
+    plt.title("k vs Accuracy for Manhattan Distance")
+    plt.grid(True)
+    plot_file_path = "figures/k_vs_accuracy(manhattan).png"
+    plt.savefig(plot_file_path)
+    plt.show()
 
     # # Define k and distance metric
     # k = 35
@@ -256,7 +271,80 @@ def regularize():
         save_gif(frames, gif_filename)
         print(f"Saved GIF: {gif_filename}")
 
+def measure_inference_time(model, X_train, y_train, X_test, y_test):
+    start_time = time.time()
+    model.fit(X_train, y_train)
+    model.predict(X_test)
+    end_time = time.time()
+    return end_time - start_time
 
-run_knn()
+def compare_models():
+    normalized_csv_file_path = "../../data/interim/spotify_normalized.csv"
+    features = [
+        "loudness",
+        "danceability",
+        "popularity",
+        "tempo",
+        "energy",
+        "valence",
+        "instrumentalness",
+        "acousticness",
+        "duration_ms",
+        "speechiness",
+        "liveness",
+    ]
+    target = "track_genre"
+    df_normalized = pd.read_csv(normalized_csv_file_path)
+    X_normalized = df_normalized[features].values
+    y_normalized = df_normalized[target].values
+    dataset_sizes = [100, 500, 1000, 5000, 10000]
+    inference_times = {
+        "Initial KNN": [],
+        "Best KNN": [],
+        "Optimized KNN": [],
+        "Sklearn KNN": []
+    }
+    sys.path.insert(
+        0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/knn"))
+    )
+    from knn import KNN, Metrics
+    X_train_full, y_train_full, X_val, y_val, X_test, y_test = train_val_test_split(
+        X_normalized, y_normalized, 80, 10
+    )
+    for size in dataset_sizes:
+        X_train = X_train_full[:size]
+        y_train = y_train_full[:size]
+        # Initial KNN Model
+        knn_initial = KNN(k=100, distance_metric="cosine")
+        inference_time_initial = measure_inference_time(knn_initial, X_train, y_train, X_test, y_test)
+        inference_times["Initial KNN"].append(inference_time_initial)
+        # Best KNN Model
+        knn_best = KNN(k=256, distance_metric="euclidean")
+        inference_time_best = measure_inference_time(knn_best, X_train, y_train, X_test, y_test)
+        inference_times["Best KNN"].append(inference_time_best)
+        # Optimized KNN Model
+        knn_optimized = KNN(k=3, distance_metric="manhattan")
+        inference_time_optimized = measure_inference_time(knn_optimized, X_train, y_train, X_test, y_test)
+        inference_times["Optimized KNN"].append(inference_time_optimized)
+        # Sklearn KNN Model
+        knn_sklearn = KNeighborsClassifier(n_neighbors=100, metric="cosine")
+        inference_time_sklearn = measure_inference_time(knn_sklearn, X_train, y_train, X_test, y_test)
+        inference_times["Sklearn KNN"].append(inference_time_sklearn)
+    plt.figure(figsize=(10, 6))
+    for model_name, times in inference_times.items():
+        plt.plot(dataset_sizes, times, marker='o', label=model_name)
+    plt.xlabel("Train Dataset Size")
+    plt.ylabel("Inference Time (seconds)")
+    plt.title("Inference Time vs Train Dataset Size for Various KNN Models")
+    plt.legend()
+    plt.grid(True)
+    plot_file_path = "figures/knn_inference_time_comparison.png"
+    plt.savefig(plot_file_path)
+    plt.show()
+
+compare_models()
+
+
+# run_knn()
 # run_linreg()
 # regularize()
