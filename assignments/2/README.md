@@ -497,6 +497,8 @@ This clustering using hierarchial and GMM methods are different, having very few
 - Hierarchical Clustering tends to group items based on proximity and hierarchical relationships, which can create more distinct and rigid clusters based on similarity metrics.  
 - GMM clusters data assuming a mixture of Gaussian distributions, allowing for flexible, overlapping clusters with varying densities and shapes.  
 
+Note: Hierarchial clustering seems to give more meaningful results than both K-Means and GMM, which can be seen by manually observing and analyzing the clusters.  
+
 ## NEAREST NEIGHBOUR SEARCH  
 
 The scree plot for the spotify dataset is as follows:-  
