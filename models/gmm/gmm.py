@@ -3,10 +3,10 @@ from scipy.stats import multivariate_normal
 
 
 class GMM:
-    def __init__(self, k, max_iter=100, reg_covar=1e-4):
+    def __init__(self, k, max_iter=100, adjust_const=1e-4):
         self.k = k
         self.max_iter = max_iter
-        self.reg_covar = reg_covar
+        self.adjust_const = adjust_const
         self.means = None
         self.covariances = None
         self.mixing_coeffs = None
@@ -37,7 +37,7 @@ class GMM:
                 ) + multivariate_normal.logpdf(
                     X,
                     self.means[c],
-                    self.covariances[c] + self.reg_covar * np.eye(n_features),
+                    self.covariances[c] + self.adjust_const * np.eye(n_features),
                 )
             log_sum_exp = self.custom_logsumexp(log_prob, axis=1, keepdims=True)
             log_responsibilities = log_prob - log_sum_exp
@@ -51,7 +51,7 @@ class GMM:
                 diff = X - self.means[c]
                 self.covariances[c] = np.dot(
                     self.responsibilities[:, c] * diff.T, diff
-                ) / N_c[c] + self.reg_covar * np.eye(n_features)
+                ) / N_c[c] + self.adjust_const * np.eye(n_features)
             self.mixing_coeffs = N_c / n_samples
 
             self.log_likelihood = np.sum(log_sum_exp)
