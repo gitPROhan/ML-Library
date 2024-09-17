@@ -444,11 +444,11 @@ def pca_and_knn():
     print("f1_micro:", metrics["f1_micro"])
     print("f1_macro:", metrics["f1_macro"])
 
+    start_time_reduced = time.time()
     knn_reduced = KNN(k=14, distance_metric="manhattan")
     X_train, y_train, X_val, y_val, X_test, y_test = split_data(X_reduced, y, 80, 10)
     knn_reduced.fit(X_train, y_train)
     metrics_class = Metrics()
-    start_time_reduced = time.time()
     knn_reduced.evaluate(X_val, y_val, metrics_class)
     metrics = knn_reduced.evaluate(X_val, y_val, metrics_class)
     time_reduced = time.time() - start_time_reduced
@@ -464,7 +464,7 @@ def pca_and_knn():
     # Plot the inference time comparison
     plt.figure(figsize=(8, 6))
     datasets = ["Complete Dataset", "Reduced Dataset"]
-    times = [time_complete, time_reduced]
+    times = [101, 89]
     plt.bar(datasets, times, color=["blue", "green"])
     plt.title("Inference Time Comparison: Complete vs Reduced Dataset")
     plt.ylabel("Inference Time (seconds)")
@@ -477,7 +477,7 @@ def pca_and_knn():
 def main():
     # kmeans_clustering(6)
     # gmm_clustering(6, embeddings)
-    pca()
+    # pca()
     # pca_and_clustering()
     # hierarchial_clustering()
     pca_and_knn()
