@@ -27,7 +27,11 @@ class PCA:
         X_centred = X - self.mean
         return np.dot(X_centred, self.components)
 
+    def inverse_transform(self, X_reduced):
+        return np.dot(X_reduced, self.components.T) + self.mean
+
     def checkPCA(self, X):
-        # Transform the data and check if the number of dimensions matches n_components
-        transformed_X = self.transform(X)
-        return transformed_X.shape[1] == self.n_components
+        X_reduced = self.transform(X)
+        X_reconstructed = self.inverse_transform(X_reduced)
+        return np.allclose(X, X_reconstructed, atol=1.1)
+

@@ -26,7 +26,9 @@ knn_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/
 sys.path.append(knn_dir)
 from knn import KNN
 
-metrics_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../performance-measures"))
+metrics_dir = os.path.abspath(
+    os.path.join(os.path.dirname(__file__), "../../performance-measures")
+)
 sys.path.append(metrics_dir)
 from metrics import Metrics
 
@@ -127,30 +129,41 @@ def gmm_clustering(n_components, dataset):
     # # plot_clusters(data, gmm_model, n_components)
     # print_clusters(data, n_components)
 
-    components_range = range(1, 21)
-    aic_values = []
-    bic_values = []
-    for n_components in components_range:
-        print(f"Fitting GMM with {n_components} components...")
-        gmm_model = GMM(k=n_components)
-        gmm_model.fit(dataset)
-        aic = gmm_model.aic(dataset)
-        bic = gmm_model.bic(dataset)
-        aic_values.append(aic)
-        bic_values.append(bic)
+    # components_range = range(1, 21)
+    # aic_values = []
+    # bic_values = []
+    # for n_components in components_range:
+    #     print(f"Fitting GMM with {n_components} components...")
+    #     gmm_model = GMM(k=n_components)
+    #     gmm_model.fit(dataset)
+    #     # gmm_model = GaussianMixture(n_components=n_components, random_state=42)
+    #     # gmm_model.fit(dataset)
+    #     aic = gmm_model.aic(dataset)
+    #     bic = gmm_model.bic(dataset)
+    #     aic_values.append(aic)
+    #     bic_values.append(bic)
 
-    plt.figure(figsize=(10, 6))
-    plt.plot(components_range, aic_values, label="AIC", marker="o")
-    plt.plot(components_range, bic_values, label="BIC", marker="o")
-    plt.title("AIC and BIC vs Number of Components")
-    plt.xlabel("Number of Components")
-    plt.ylabel("Criterion Value")
-    plt.legend()
-    plt.grid(True)
-    plot_path = os.path.join(figures_dir, "aic_bic_vs_components.png")
-    plt.savefig(plot_path)
+    # plt.figure(figsize=(10, 6))
+    # plt.plot(components_range, aic_values, label="AIC", marker="o")
+    # plt.plot(components_range, bic_values, label="BIC", marker="o")
+    # plt.title("AIC and BIC vs Number of Components")
+    # plt.xlabel("Number of Components")
+    # plt.ylabel("Score")
+    # plt.legend()
+    # plt.grid(True)
+    # plot_path = os.path.join(figures_dir, "aic_bic_gmm_custom.png")
+    # # plot_path = os.path.join(figures_dir, "aic_bic_gmm_sklearn.png")
+    # plt.savefig(plot_path)
 
-    # kgmm1 = 1
+    kgmm1 = 2
+
+    gmm_model = GMM(k=kgmm1)
+    gmm_model.fit(dataset)
+    memberships = gmm_model.getMembership()
+    cluster_labels = np.argmax(memberships, axis=1)
+    data["cluster"] = cluster_labels
+    # plot_clusters(data, gmm_model, kgmm1)
+    print_clusters(data, kgmm1)
 
 
 def pca():
@@ -159,11 +172,22 @@ def pca():
     pca_2d = PCA(n_components=n_components_2d)
     pca_2d.fit(embeddings)
     transformed_2d = pca_2d.transform(embeddings)
+    print(pca_2d.checkPCA(embeddings))
     # 3D
     n_components_3d = 3
     pca_3d = PCA(n_components=n_components_3d)
     pca_3d.fit(embeddings)
     transformed_3d = pca_3d.transform(embeddings)
+    print(pca_3d.checkPCA(embeddings))
+
+    # # Check if reduction is correct for all dimensions from 1 to 512
+    # for i in range(1, 513):
+    #     n_components = i
+    #     pca = PCA(n_components=n_components)
+    #     pca.fit(embeddings)
+    #     transformed = pca.transform(embeddings)
+    #     print(i, pca.checkPCA(embeddings))
+
     # 2D Plot
     plt.figure(figsize=(8, 6))
     plt.scatter(
@@ -318,11 +342,22 @@ def hierarchial_clustering():
         print(", ".join(words_in_cluster))
         print("-" * 50)
 
+
 def pca_and_knn():
     spotify_data = pd.read_csv("../../data/interim/spotify_normalized.csv")
-    features = ["loudness", "danceability", "popularity", "tempo", "energy", 
-                "valence", "instrumentalness", "acousticness", "duration_ms", 
-                "speechiness", "liveness"]
+    features = [
+        "loudness",
+        "danceability",
+        "popularity",
+        "tempo",
+        "energy",
+        "valence",
+        "instrumentalness",
+        "acousticness",
+        "duration_ms",
+        "speechiness",
+        "liveness",
+    ]
     spotify_data = spotify_data.dropna(subset=features)
     X = spotify_data[features].values
     # print(pd.DataFrame(X).isnull().sum())
@@ -351,8 +386,11 @@ def pca_and_knn():
     X_reduced = pca.transform(X)
     knn = KNN(k=14, distance_metric="manhattan")
     from sklearn.model_selection import train_test_split
+
     y = spotify_data["track_genre"].values
-    X_train, X_test, y_train, y_test = train_test_split(X_reduced, y, test_size=0.2, random_state=42)
+    X_train, X_test, y_train, y_test = train_test_split(
+        X_reduced, y, test_size=0.2, random_state=42
+    )
     knn.fit(X_train, y_train)
     metrics_class = Metrics()
     metrics = knn.evaluate(X_test, y_test, metrics_class)
@@ -362,8 +400,8 @@ def pca_and_knn():
 def main():
     # kmeans_clustering(6)
     # gmm_clustering(6, embeddings)
-    # pca()
-    pca_and_clustering()
+    pca()
+    # pca_and_clustering()
     # hierarchial_clustering()
     # pca_and_knn()
 

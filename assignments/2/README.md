@@ -4,7 +4,7 @@
 
 The elbow plot for k-means clustering is as follows:-  
 
-![hello](figures/elbow_plot.png)  
+![](figures/elbow_plot.png)  
 
 As observed from above, the elbow point is at k(number of clusters) = 6  
 This is because the slope increases from k = 5 to k = 6.  The values of WCSS after k = 6 decrease gradually.  
@@ -98,11 +98,67 @@ panda, ape, cat, eraser, eat, cow, pencil, starfish, plant, dig, run, sun, feet,
 
 We can observe that the cluster putputs are simliar for both the GMM classes.  
 
-Both the custom GMM class and the sklearn GMM class can work but are not perfect due to problems within the dataset. Specifically:  
+Both the custom GMM class and the sklearn GMM class work but are not perfect due to problems within the dataset. Specifically:  
 
 - The dataset leads to the creation of a singular matrix, which occurs when the data is too similar or dependent. To correct this, a small constant is added to avoid numerical instability.  
 - Additionally, overflow occurs during calculations due to the presence of NaN and infinity values, which disrupts the model's performance. To mitigate this, logarithmic calculations are employed throughout the GMM process to prevent values from becoming too large.  
 
 These issues, while correctable, still cause the GMM class to not perform optimally.  
+
+### AIC and BIC  
+
+The following formulae for AIC and BIC have been used to calculate the values:-  
+
+AIC = 2k - 2ln(L)  
+BIC = Kln(L) - 2ln(L),  
+where k = number of parameters to be estimated, n = sample size and L = likelihood  
+
+The following is the plot generated for AIC and BIC using my GMM class:-  
+![](figures/aic_bic_gmm_custom.png)  
+
+The following is the plot generated for AIC and BIC using SkLearn's GMM class:-  
+![](figures/aic_bic_gmm_sklearn.png)  
+
+Both the plots indicate show that the best number of clusters is 2, beacuse the alope increases after k = 2 and the line becomes almost straight.  
+So, kgmm1 = 2  
+
+Performing GMM using my custom class for kgmm1 = 2 gives the following output:-  
+
+### Cluster 0:
+sing, panda, ape, listen, flame, helicopter, knock, carrot, brick, smile, download, brush, mug, feather, eat, postcard, hard, spoon, bend, fight, call, fly, gym, face, kiss, selfie, roof, rifle, catch, cow, hit, pencil, starfish, paint, far, dig, cry, run, clap, pull, sleep, van, microphone, baseball, sun, clean, sad, empty, fish, fruit, drink, scissor, draw, calendar, mouse, pray, arrest, finger, email, candle, buy, bird, clock, calculator, burn, fire, close, angry, lazy, scary, tree, hang, hammer, toothbrush, book, tattoo, earth, teaspoon, length, rain, tank, pizza, enter, television, key, camera, zip, tomato, car, happy, telephone, loud, love, knife, cook, basketball, wheel, windmill, potato, comb, cut, crocodile, keyboard, fork, radio, paintbrush  
+
+--------------------------------------------------
+### Cluster 1:
+drive, deer, rose, dive, sit, cat, needle, eraser, table, exit, fishing, bear, spider, bullet, shark, grass, giraffe, bury, forest, lizard, frog, puppet, lake, climb, kneel, scream, monkey, passport, stairs, bed, plant, microwave, notebook, knit, sweater, cigarette, hollow, jacket, bench, bucket, puppy, feet, boat, pear, basket, peacock, saturn, slide, flute, grape, laptop, door, badminton, chair, ladder, ant, igloo, goldfish, oven, spiderman, bee, pillow, beetle, envelope, skate, screwdriver, snake, fingerprints, dustbin, airplane, ambulance, throne, swim, tent, dragonfly, parachute, butterfly, sword, loudspeaker, lantern, elephant, pant, stove, rainy, toothpaste, bicycle, arrow, recycle, toaster, shoe, walk, sunny, truck, suitcase  
+
+--------------------------------------------------  
+
+## Principal Component Ananlysis  
+
+### Dimensionality Reduction  
+
+The data has been transformed to 2D and 3D in the pca() function.  
+The checkPCA() method returns True for both 2D and 3D transformations, ensuring that PCA works correctly. This happens at a threshold tolerance of 1.1, where a little data is lost but the best representable information of the dataset in 2 and 3 dimensions is still preserved.  
+To visualize the data, the data points' scatter plots for the reduced principal components have been plotted.  
+
+The following is the plot for 2D reduced data:-  
+![](figures/pca_2d_projection.png)  
+
+The following is the plot for 3D reduced data:-  
+![](figures/pca_3d_projection.png)  
+
+### Data Analysis  
+
+- The new axes obtained from PCA represent the principal components, which are linear combinations of the original features (in this case, the 512-dimensional word embeddings). These principal components capture the directions in the data that have the most variance, with the first component capturing the most variance, followed by the second, and so on. Each new axis is an orthogonal vector that maximizes the variance in the data, thereby reducing the dimensionality while preserving the most important patterns in the original dataset. The principal components may not correspond to easily interpretable features but provide insights into the underlying structure of the dataset.  
+
+- Examining the 2D and 3D PCA plots, slight groupings or separations between points can be observed, suggesting that there are approximately 4 clusters in the dataset. Although no formal clustering has been performed, these visual separations suggest that the data points are naturally grouped into around 4 distinct clusters.  
+
+So, k2 = 4  
+
+## PCA and Clustering  
+
+
+
+
 
 
