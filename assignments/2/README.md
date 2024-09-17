@@ -96,12 +96,12 @@ panda, ape, cat, eraser, eat, cow, pencil, starfish, plant, dig, run, sun, feet,
 
 --------------------------------------------------  
 
-We can observe that the cluster putputs are simliar for both the GMM classes.  
+We can observe that the cluster outputs are simliar for both the GMM classes.  
 
-Both the custom GMM class and the sklearn GMM class work but are not perfect due to problems within the dataset. Specifically:  
+Both the custom GMM class and the sklearn GMM class work as expected but are not perfect due to problems within the dataset. Specifically:  
 
 - The dataset leads to the creation of a singular matrix, which occurs when the data is too similar or dependent. To correct this, a small constant is added to avoid numerical instability.  
-- Additionally, overflow occurs during calculations due to the presence of NaN and infinity values, which disrupts the model's performance. To mitigate this, logarithmic calculations are employed throughout the GMM process to prevent values from becoming too large.  
+- Additionally, overflow occurs during calculations due to the generation of very large or 'inf' values, which disrupts the model's performance. To mitigate this, logarithmic calculations are employed throughout the GMM process to prevent values from becoming too large.  
 
 These issues, while correctable, still cause the GMM class to not perform optimally.  
 
@@ -133,7 +133,7 @@ drive, deer, rose, dive, sit, cat, needle, eraser, table, exit, fishing, bear, s
 
 --------------------------------------------------  
 
-## Principal Component Ananlysis  
+## PRINCIPAL COMPONENT ANALYSIS  
 
 ### Dimensionality Reduction  
 
@@ -155,7 +155,7 @@ The following is the plot for 3D reduced data:-
 
 So, k2 = 4  
 
-## PCA and Clustering  
+## PCA AND CLUSTERING   
 
 K-means clustering on the dataset using the number of clusters as k = k2 = 4 gives the following clusters as output:-  
 
@@ -280,7 +280,7 @@ drive, sing, rose, dive, table, exit, smile, forest, postcard, lake, climb, kiss
 
 --------------------------------------------------  
 
-## Cluster Analysis  
+## CLUSTER ANALYSIS  
 
 ### K-Means
 
@@ -416,8 +416,19 @@ Clusters for k = k2 = 4 is also quite strong, but it mixes too many categories w
 
 Therefore, k = kgmm = kbest2 = 5.  
 
+### Comparing K-Means and GMM  
 
-## Hierarchial Clustering  
+On comparing the clustering results for k = kmeans = 6 using K-Means clustering and k = kgmm = 5 using GMM clustering, the following results are obtained:-  
+
+K-means clustering appears to provide more interpretable and cohesive clusters in this case.  
+- #### Cluster Interpretability and Cohesion :-
+   K-means clusters are more interpretable. Each cluster has a clear, consistent theme. For example, Cluster 0 in K-means includes items related to nature, daily use, and physical activities, which makes it easier to understand and analyze. GMM clusters are more mixed and diverse, with each cluster containing a broad range of items. This can make interpretation more challenging as the clusters do not have a distinct, easily identifiable theme.  
+
+- #### Clear Boundaries :-  
+   K-means provides non-overlapping clusters, which means each item belongs to one specific cluster. This is useful for clear categorization and understanding how items relate to one another within a defined group.GMM allows for overlapping clusters, which can be advantageous in some cases but may result in less clear-cut boundaries. For instance, GMM Cluster 0 includes a wide variety of items, making it less straightforward to distinguish between different types of items.
+
+
+## HIERARCHIAL CLUSTERING  
 
 The dendograms for all combinations of linkage methods and distance metrics have been plotted and saved in figures/dendograms.  
 
@@ -454,7 +465,10 @@ drive, rose, helicopter, needle, table, fishing, bullet, mug, lake, climb, roof,
 
 --------------------------------------------------  
 
-This differs from the KNN clustering
+This clustering has a  minor overlap or  similarity with that of K-Means clustering because we can observe few words in the same cluster for both clustering techniques. However, the level of similarity is low because:- 
+- K-means appears to form more action and interaction-oriented clusters, while hierarchical clustering tends to group based on object similarity and categories like tools or animals.
+- K-means tends to form more homogeneous, spherical clusters, based on minimizing variance, which is why the results from K-means focus more on physical categories like objects and tools in defined clusters.
+Hierarchical clustering can capture more subtle relationships or overlapping categories (e.g., emotions, actions mixed with objects), leading to more granular clusters where elements are grouped based on shared attributes at different levels of similarity.
 
 The following clusters are printed for kbest2 = kgmm = 5:-  
 
@@ -479,8 +493,11 @@ drive, rose, helicopter, needle, table, fishing, bullet, mug, postcard, call, la
 
 --------------------------------------------------
 
+This clustering using hierarchial and GMM methods are different, having very few overlaps or similarities. This is because:-  
+- Hierarchical Clustering tends to group items based on proximity and hierarchical relationships, which can create more distinct and rigid clusters based on similarity metrics.  
+- GMM clusters data assuming a mixture of Gaussian distributions, allowing for flexible, overlapping clusters with varying densities and shapes.  
 
-## Nearest Neighbour Search  
+## NEAREST NEIGHBOUR SEARCH  
 
 The scree plot for the spotify dataset is as follows:-  
 

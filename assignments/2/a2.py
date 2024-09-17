@@ -475,11 +475,11 @@ def pca_and_knn():
 
 
 def main():
-    # kmeans_clustering(6)
+    kmeans_clustering(6)
     # gmm_clustering(6, embeddings)
     # pca()
     # pca_and_clustering()
-    hierarchial_clustering()
+    # hierarchial_clustering()
     # pca_and_knn()
 
 
