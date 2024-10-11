@@ -1,0 +1,18 @@
+{"time":"2024-10-11T23:51:49.504981062+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T23:51:49.504998107+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_235149-5vhtseum/logs/debug-core.log"}
+{"time":"2024-10-11T23:51:49.510798642+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T23:51:49.512486906+05:30","level":"INFO","msg":"created new stream","id":"5vhtseum"}
+{"time":"2024-10-11T23:51:49.512501478+05:30","level":"INFO","msg":"stream: started","id":"5vhtseum"}
+{"time":"2024-10-11T23:51:49.512527397+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"5vhtseum"}}
+{"time":"2024-10-11T23:51:49.512540417+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"5vhtseum"}}
+{"time":"2024-10-11T23:51:49.512544944+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"5vhtseum"}}
+{"time":"2024-10-11T23:51:49.982045346+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T23:51:49.983149131+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T23:51:50.82493392+05:30","level":"INFO","msg":"stream: closing","id":"5vhtseum"}
+{"time":"2024-10-11T23:51:50.825059192+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T23:51:50.825135046+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T23:51:52.003751951+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T23:51:52.566873295+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"5vhtseum"}}
+{"time":"2024-10-11T23:51:52.566947784+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"5vhtseum"}}
+{"time":"2024-10-11T23:51:52.567041081+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"5vhtseum"}}
+{"time":"2024-10-11T23:51:52.567052552+05:30","level":"INFO","msg":"stream: closed","id":"5vhtseum"}

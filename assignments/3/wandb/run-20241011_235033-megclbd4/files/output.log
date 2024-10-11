@@ -1,0 +1,121 @@
+Epoch 1/200, Train Loss: 543.7972, Val Loss: 142.1402
+Epoch 2/200, Train Loss: 370.4179, Val Loss: 70.2585
+Epoch 3/200, Train Loss: 161.3453, Val Loss: 18.5877
+Epoch 4/200, Train Loss: 97.4848, Val Loss: 39.3584
+Epoch 5/200, Train Loss: 88.0364, Val Loss: 43.9694
+Epoch 6/200, Train Loss: 83.9233, Val Loss: 40.7845
+Epoch 7/200, Train Loss: 80.5603, Val Loss: 36.9361
+Epoch 8/200, Train Loss: 77.4853, Val Loss: 33.4292
+Epoch 9/200, Train Loss: 74.6409, Val Loss: 30.3911
+Epoch 10/200, Train Loss: 72.0152, Val Loss: 27.8238
+Epoch 11/200, Train Loss: 69.5915, Val Loss: 25.7394
+Epoch 12/200, Train Loss: 67.3581, Val Loss: 24.1539
+Epoch 13/200, Train Loss: 65.3129, Val Loss: 23.0419
+Epoch 14/200, Train Loss: 63.4327, Val Loss: 22.3846
+Epoch 15/200, Train Loss: 61.6983, Val Loss: 22.1466
+Epoch 16/200, Train Loss: 60.0983, Val Loss: 22.2722
+Epoch 17/200, Train Loss: 58.6265, Val Loss: 22.6692
+Epoch 18/200, Train Loss: 57.2771, Val Loss: 23.3427
+Epoch 19/200, Train Loss: 56.0316, Val Loss: 24.2465
+Epoch 20/200, Train Loss: 54.8789, Val Loss: 25.3336
+Epoch 21/200, Train Loss: 53.8014, Val Loss: 26.5526
+Epoch 22/200, Train Loss: 52.7929, Val Loss: 27.8635
+Epoch 23/200, Train Loss: 51.8436, Val Loss: 29.1906
+Epoch 24/200, Train Loss: 50.9443, Val Loss: 30.5135
+Epoch 25/200, Train Loss: 50.0822, Val Loss: 31.8074
+Epoch 26/200, Train Loss: 49.2543, Val Loss: 32.9646
+Epoch 27/200, Train Loss: 48.4587, Val Loss: 34.0468
+Epoch 28/200, Train Loss: 47.6853, Val Loss: 35.1056
+Epoch 29/200, Train Loss: 46.9334, Val Loss: 36.0454
+Epoch 30/200, Train Loss: 46.2071, Val Loss: 36.8856
+Epoch 31/200, Train Loss: 45.5031, Val Loss: 37.6449
+Epoch 32/200, Train Loss: 44.8192, Val Loss: 38.3173
+Epoch 33/200, Train Loss: 44.1530, Val Loss: 38.9088
+Epoch 34/200, Train Loss: 43.5045, Val Loss: 39.4539
+Epoch 35/200, Train Loss: 42.8728, Val Loss: 39.9410
+Epoch 36/200, Train Loss: 42.2571, Val Loss: 40.3582
+Epoch 37/200, Train Loss: 41.6577, Val Loss: 40.7163
+Epoch 38/200, Train Loss: 41.0735, Val Loss: 41.0286
+Epoch 39/200, Train Loss: 40.5035, Val Loss: 41.2821
+Epoch 40/200, Train Loss: 39.9490, Val Loss: 41.4770
+Epoch 41/200, Train Loss: 39.4116, Val Loss: 41.6071
+Epoch 42/200, Train Loss: 38.8877, Val Loss: 41.7186
+Epoch 43/200, Train Loss: 38.3772, Val Loss: 41.7988
+Epoch 44/200, Train Loss: 37.8794, Val Loss: 41.8416
+Epoch 45/200, Train Loss: 37.3956, Val Loss: 41.8528
+Epoch 46/200, Train Loss: 36.9258, Val Loss: 41.8362
+Epoch 47/200, Train Loss: 36.4702, Val Loss: 41.7931
+Epoch 48/200, Train Loss: 36.0265, Val Loss: 41.7354
+Epoch 49/200, Train Loss: 35.5968, Val Loss: 41.6823
+Epoch 50/200, Train Loss: 35.1798, Val Loss: 41.5711
+Epoch 51/200, Train Loss: 34.7749, Val Loss: 41.4641
+Epoch 52/200, Train Loss: 34.3818, Val Loss: 41.3175
+Epoch 53/200, Train Loss: 34.0019, Val Loss: 41.1533
+Epoch 54/200, Train Loss: 33.6351, Val Loss: 40.9616
+Epoch 55/200, Train Loss: 33.2811, Val Loss: 40.7323
+Epoch 56/200, Train Loss: 32.9391, Val Loss: 40.5055
+Epoch 57/200, Train Loss: 32.6081, Val Loss: 40.2505
+Epoch 58/200, Train Loss: 32.2889, Val Loss: 39.9892
+Epoch 59/200, Train Loss: 31.9804, Val Loss: 39.7341
+Epoch 60/200, Train Loss: 31.6847, Val Loss: 39.6009
+Epoch 61/200, Train Loss: 31.3970, Val Loss: 39.3507
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 886, in <module>
+    perform_regression_housing(processed_housing_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 584, in perform_regression_housing
+    model.fit(X_train, y_train, X_val, y_val)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 215, in fit
+    wandb.log(
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 452, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 403, in wrapper_fn
+    return func(self, *args, **kwargs)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 393, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 1934, in log
+    self._log(data=data, step=step, commit=commit)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 1653, in _log
+    self._partial_history_callback(data, step, commit)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 1525, in _partial_history_callback
+    self._backend.interface.publish_partial_history(
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 641, in publish_partial_history
+    item.value_json = json_dumps_safer_history(v)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/util.py", line 842, in json_dumps_safer_history
+    return dumps(obj, cls=WandBHistoryJSONEncoder, **kwargs)
+  File "/usr/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/usr/lib/python3.10/json/encoder.py", line 199, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/usr/lib/python3.10/json/encoder.py", line 257, in iterencode
+    return _iterencode(o, 0)
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 886, in <module>
+    perform_regression_housing(processed_housing_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 584, in perform_regression_housing
+    model.fit(X_train, y_train, X_val, y_val)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 215, in fit
+    wandb.log(
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 452, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 403, in wrapper_fn
+    return func(self, *args, **kwargs)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 393, in wrapper
+    return func(self, *args, **kwargs)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 1934, in log
+    self._log(data=data, step=step, commit=commit)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 1653, in _log
+    self._partial_history_callback(data, step, commit)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 1525, in _partial_history_callback
+    self._backend.interface.publish_partial_history(
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/interface/interface.py", line 641, in publish_partial_history
+    item.value_json = json_dumps_safer_history(v)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/util.py", line 842, in json_dumps_safer_history
+    return dumps(obj, cls=WandBHistoryJSONEncoder, **kwargs)
+  File "/usr/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/usr/lib/python3.10/json/encoder.py", line 199, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/usr/lib/python3.10/json/encoder.py", line 257, in iterencode
+    return _iterencode(o, 0)
+KeyboardInterrupt

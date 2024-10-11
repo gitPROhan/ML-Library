@@ -1,0 +1,242 @@
+Epoch 1/200, Train Loss: 647.7039, Val Loss: 190.5804
+Epoch 2/200, Train Loss: 596.8966, Val Loss: 158.4305
+Epoch 3/200, Train Loss: 503.5367, Val Loss: 109.3096
+Epoch 4/200, Train Loss: 325.9479, Val Loss: 36.3097
+Epoch 5/200, Train Loss: 164.4781, Val Loss: 30.2187
+Epoch 6/200, Train Loss: 122.9656, Val Loss: 58.2729
+Epoch 7/200, Train Loss: 112.6583, Val Loss: 59.4845
+Epoch 8/200, Train Loss: 106.2275, Val Loss: 54.2983
+Epoch 9/200, Train Loss: 100.7048, Val Loss: 48.7214
+Epoch 10/200, Train Loss: 95.7107, Val Loss: 43.5433
+Epoch 11/200, Train Loss: 91.1644, Val Loss: 38.8603
+Epoch 12/200, Train Loss: 87.0151, Val Loss: 34.7075
+Epoch 13/200, Train Loss: 83.2267, Val Loss: 31.1302
+Epoch 14/200, Train Loss: 79.7535, Val Loss: 28.1879
+Epoch 15/200, Train Loss: 76.6114, Val Loss: 25.7603
+Epoch 16/200, Train Loss: 73.7615, Val Loss: 23.9264
+Epoch 17/200, Train Loss: 71.1798, Val Loss: 22.6326
+Epoch 18/200, Train Loss: 68.8457, Val Loss: 21.8104
+Epoch 19/200, Train Loss: 66.7254, Val Loss: 21.4166
+Epoch 20/200, Train Loss: 64.8111, Val Loss: 21.3600
+Epoch 21/200, Train Loss: 63.0769, Val Loss: 21.6029
+Epoch 22/200, Train Loss: 61.5027, Val Loss: 22.0668
+Epoch 23/200, Train Loss: 60.0682, Val Loss: 22.6963
+Epoch 24/200, Train Loss: 58.7552, Val Loss: 23.4510
+Epoch 25/200, Train Loss: 57.5415, Val Loss: 24.2778
+Epoch 26/200, Train Loss: 56.4179, Val Loss: 25.1464
+Epoch 27/200, Train Loss: 55.3673, Val Loss: 26.0025
+Epoch 28/200, Train Loss: 54.3794, Val Loss: 26.8403
+Epoch 29/200, Train Loss: 53.4440, Val Loss: 27.6397
+Epoch 30/200, Train Loss: 52.5533, Val Loss: 28.3981
+Epoch 31/200, Train Loss: 51.6988, Val Loss: 29.0971
+Epoch 32/200, Train Loss: 50.8759, Val Loss: 29.7594
+Epoch 33/200, Train Loss: 50.0801, Val Loss: 30.3528
+Epoch 34/200, Train Loss: 49.3076, Val Loss: 30.8670
+Epoch 35/200, Train Loss: 48.5564, Val Loss: 31.3128
+Epoch 36/200, Train Loss: 47.8233, Val Loss: 31.6990
+Epoch 37/200, Train Loss: 47.1071, Val Loss: 32.0238
+Epoch 38/200, Train Loss: 46.4079, Val Loss: 32.3136
+Epoch 39/200, Train Loss: 45.7211, Val Loss: 32.5496
+Epoch 40/200, Train Loss: 45.0474, Val Loss: 32.7216
+Epoch 41/200, Train Loss: 44.3915, Val Loss: 32.8050
+Epoch 42/200, Train Loss: 43.7476, Val Loss: 32.8948
+Epoch 43/200, Train Loss: 43.1169, Val Loss: 32.9113
+Epoch 44/200, Train Loss: 42.4986, Val Loss: 32.9316
+Epoch 45/200, Train Loss: 41.8935, Val Loss: 32.9197
+Epoch 46/200, Train Loss: 41.2998, Val Loss: 32.9162
+Epoch 47/200, Train Loss: 40.7212, Val Loss: 32.8701
+Epoch 48/200, Train Loss: 40.1562, Val Loss: 32.8361
+Epoch 49/200, Train Loss: 39.6036, Val Loss: 32.7894
+Epoch 50/200, Train Loss: 39.0633, Val Loss: 32.7274
+Epoch 51/200, Train Loss: 38.5371, Val Loss: 32.6545
+Epoch 52/200, Train Loss: 38.0232, Val Loss: 32.5553
+Epoch 53/200, Train Loss: 37.5222, Val Loss: 32.4381
+Epoch 54/200, Train Loss: 37.0343, Val Loss: 32.3060
+Epoch 55/200, Train Loss: 36.5601, Val Loss: 32.1659
+Epoch 56/200, Train Loss: 36.0995, Val Loss: 31.9870
+Epoch 57/200, Train Loss: 35.6523, Val Loss: 31.8369
+Epoch 58/200, Train Loss: 35.2173, Val Loss: 31.6474
+Epoch 59/200, Train Loss: 34.7950, Val Loss: 31.4565
+Epoch 60/200, Train Loss: 34.3855, Val Loss: 31.2622
+Epoch 61/200, Train Loss: 33.9877, Val Loss: 31.0532
+Epoch 62/200, Train Loss: 33.6018, Val Loss: 30.8553
+Epoch 63/200, Train Loss: 33.2273, Val Loss: 30.6507
+Epoch 64/200, Train Loss: 32.8617, Val Loss: 30.3950
+Epoch 65/200, Train Loss: 32.5088, Val Loss: 30.1670
+Epoch 66/200, Train Loss: 32.1669, Val Loss: 29.9367
+Epoch 67/200, Train Loss: 31.8366, Val Loss: 29.7182
+Epoch 68/200, Train Loss: 31.5170, Val Loss: 29.5022
+Epoch 69/200, Train Loss: 31.2053, Val Loss: 29.2770
+Epoch 70/200, Train Loss: 30.9032, Val Loss: 29.0530
+Epoch 71/200, Train Loss: 30.6120, Val Loss: 28.8363
+Epoch 72/200, Train Loss: 30.3315, Val Loss: 28.6218
+Epoch 73/200, Train Loss: 30.0604, Val Loss: 28.4070
+Epoch 74/200, Train Loss: 29.7987, Val Loss: 28.1984
+Epoch 75/200, Train Loss: 29.5469, Val Loss: 27.9939
+Epoch 76/200, Train Loss: 29.3042, Val Loss: 27.7918
+Epoch 77/200, Train Loss: 29.0704, Val Loss: 27.5973
+Epoch 78/200, Train Loss: 28.8456, Val Loss: 27.4077
+Epoch 79/200, Train Loss: 28.6300, Val Loss: 27.2210
+Epoch 80/200, Train Loss: 28.4228, Val Loss: 27.0410
+Epoch 81/200, Train Loss: 28.2233, Val Loss: 26.8722
+Epoch 82/200, Train Loss: 28.0308, Val Loss: 26.7070
+Epoch 83/200, Train Loss: 27.8446, Val Loss: 26.5442
+Epoch 84/200, Train Loss: 27.6647, Val Loss: 26.3821
+Epoch 85/200, Train Loss: 27.4912, Val Loss: 26.2240
+Epoch 86/200, Train Loss: 27.3239, Val Loss: 26.0666
+Epoch 87/200, Train Loss: 27.1619, Val Loss: 25.9116
+Epoch 88/200, Train Loss: 27.0058, Val Loss: 25.7640
+Epoch 89/200, Train Loss: 26.8557, Val Loss: 25.6285
+Epoch 90/200, Train Loss: 26.7106, Val Loss: 25.4974
+Epoch 91/200, Train Loss: 26.5703, Val Loss: 25.3697
+Epoch 92/200, Train Loss: 26.4353, Val Loss: 25.2465
+Epoch 93/200, Train Loss: 26.3068, Val Loss: 25.1367
+Epoch 94/200, Train Loss: 26.1809, Val Loss: 25.0262
+Epoch 95/200, Train Loss: 26.0580, Val Loss: 24.9186
+Epoch 96/200, Train Loss: 25.9391, Val Loss: 24.8141
+Epoch 97/200, Train Loss: 25.8192, Val Loss: 24.7024
+Epoch 98/200, Train Loss: 25.7038, Val Loss: 24.5985
+Epoch 99/200, Train Loss: 25.5924, Val Loss: 24.4984
+Epoch 100/200, Train Loss: 25.4842, Val Loss: 24.4010
+Epoch 101/200, Train Loss: 25.3769, Val Loss: 24.3078
+Epoch 102/200, Train Loss: 25.2683, Val Loss: 24.2033
+Epoch 103/200, Train Loss: 25.1651, Val Loss: 24.1070
+Epoch 104/200, Train Loss: 25.0680, Val Loss: 24.0146
+Epoch 105/200, Train Loss: 24.9668, Val Loss: 23.9206
+Epoch 106/200, Train Loss: 24.8740, Val Loss: 23.8301
+Epoch 107/200, Train Loss: 24.7840, Val Loss: 23.7448
+Epoch 108/200, Train Loss: 24.6958, Val Loss: 23.6588
+Epoch 109/200, Train Loss: 24.6097, Val Loss: 23.5799
+Epoch 110/200, Train Loss: 24.5173, Val Loss: 23.4895
+Epoch 111/200, Train Loss: 24.4373, Val Loss: 23.4129
+Epoch 112/200, Train Loss: 24.3596, Val Loss: 23.3374
+Epoch 113/200, Train Loss: 24.2838, Val Loss: 23.2633
+Epoch 114/200, Train Loss: 24.2096, Val Loss: 23.1907
+Epoch 115/200, Train Loss: 24.1414, Val Loss: 23.1249
+Epoch 116/200, Train Loss: 24.0675, Val Loss: 23.0554
+Epoch 117/200, Train Loss: 23.9954, Val Loss: 22.9855
+Epoch 118/200, Train Loss: 23.9215, Val Loss: 22.9134
+Epoch 119/200, Train Loss: 23.8552, Val Loss: 22.8471
+Epoch 120/200, Train Loss: 23.7896, Val Loss: 22.7823
+Epoch 121/200, Train Loss: 23.7255, Val Loss: 22.7184
+Epoch 122/200, Train Loss: 23.6633, Val Loss: 22.6559
+Epoch 123/200, Train Loss: 23.6029, Val Loss: 22.5964
+Epoch 124/200, Train Loss: 23.5440, Val Loss: 22.5402
+Epoch 125/200, Train Loss: 23.4714, Val Loss: 22.4745
+Epoch 126/200, Train Loss: 23.4306, Val Loss: 22.4285
+Epoch 127/200, Train Loss: 23.3613, Val Loss: 22.3678
+Epoch 128/200, Train Loss: 23.3228, Val Loss: 22.3236
+Epoch 129/200, Train Loss: 23.2570, Val Loss: 22.2605
+Epoch 130/200, Train Loss: 23.2049, Val Loss: 22.2048
+Epoch 131/200, Train Loss: 23.1712, Val Loss: 22.1552
+Epoch 132/200, Train Loss: 23.1013, Val Loss: 22.0997
+Epoch 133/200, Train Loss: 23.0698, Val Loss: 22.0564
+Epoch 134/200, Train Loss: 23.0057, Val Loss: 22.0046
+Epoch 135/200, Train Loss: 22.9763, Val Loss: 21.9597
+Epoch 136/200, Train Loss: 22.9124, Val Loss: 21.9141
+Epoch 137/200, Train Loss: 22.8659, Val Loss: 21.8744
+Epoch 138/200, Train Loss: 22.8412, Val Loss: 21.8254
+Epoch 139/200, Train Loss: 22.7772, Val Loss: 21.7808
+Epoch 140/200, Train Loss: 22.7518, Val Loss: 21.7318
+Epoch 141/200, Train Loss: 22.6892, Val Loss: 21.6937
+Epoch 142/200, Train Loss: 22.6651, Val Loss: 21.6459
+Epoch 143/200, Train Loss: 22.6019, Val Loss: 21.6110
+Epoch 144/200, Train Loss: 22.5588, Val Loss: 21.5767
+Epoch 145/200, Train Loss: 22.5335, Val Loss: 21.5243
+Epoch 146/200, Train Loss: 22.4700, Val Loss: 21.4887
+Epoch 147/200, Train Loss: 22.4253, Val Loss: 21.4577
+Epoch 148/200, Train Loss: 22.3818, Val Loss: 21.4304
+Epoch 149/200, Train Loss: 22.3631, Val Loss: 21.3788
+Epoch 150/200, Train Loss: 22.2918, Val Loss: 21.3717
+Epoch 151/200, Train Loss: 22.2518, Val Loss: 21.3617
+Epoch 152/200, Train Loss: 22.2337, Val Loss: 21.3166
+Epoch 153/200, Train Loss: 22.1724, Val Loss: 21.3178
+Epoch 154/200, Train Loss: 22.1363, Val Loss: 21.3093
+Epoch 155/200, Train Loss: 22.1019, Val Loss: 21.2956
+Epoch 156/200, Train Loss: 22.0675, Val Loss: 21.2796
+Epoch 157/200, Train Loss: 22.0291, Val Loss: 21.2642
+Epoch 158/200, Train Loss: 22.0135, Val Loss: 21.2205
+Epoch 159/200, Train Loss: 21.9664, Val Loss: 21.2091
+Epoch 160/200, Train Loss: 21.9258, Val Loss: 21.2014
+Epoch 161/200, Train Loss: 21.8881, Val Loss: 21.1976
+Epoch 162/200, Train Loss: 21.8712, Val Loss: 21.1508
+Epoch 163/200, Train Loss: 21.8173, Val Loss: 21.1710
+Epoch 164/200, Train Loss: 21.8017, Val Loss: 21.1426
+Epoch 165/200, Train Loss: 21.7491, Val Loss: 21.1807
+Epoch 166/200, Train Loss: 21.7394, Val Loss: 21.1499
+Epoch 167/200, Train Loss: 21.6848, Val Loss: 21.1946
+Epoch 168/200, Train Loss: 21.6769, Val Loss: 21.1641
+Epoch 169/200, Train Loss: 21.6267, Val Loss: 21.2079
+Epoch 170/200, Train Loss: 21.6179, Val Loss: 21.1771
+Epoch 171/200, Train Loss: 21.5677, Val Loss: 21.2239
+Epoch 172/200, Train Loss: 21.5549, Val Loss: 21.1936
+Epoch 173/200, Train Loss: 21.5119, Val Loss: 21.2376
+Epoch 174/200, Train Loss: 21.4971, Val Loss: 21.2119
+Epoch 175/200, Train Loss: 21.4573, Val Loss: 21.2473
+Epoch 176/200, Train Loss: 21.4302, Val Loss: 21.2723
+Epoch 177/200, Train Loss: 21.4362, Val Loss: 21.2210
+Epoch 178/200, Train Loss: 21.3701, Val Loss: 21.2836
+Epoch 179/200, Train Loss: 21.3522, Val Loss: 21.3031
+Epoch 180/200, Train Loss: 21.3570, Val Loss: 21.2510
+Epoch 181/200, Train Loss: 21.2998, Val Loss: 21.3096
+Epoch 182/200, Train Loss: 21.2655, Val Loss: 21.3472
+Epoch 183/200, Train Loss: 21.2711, Val Loss: 21.2974
+Epoch 184/200, Train Loss: 21.2314, Val Loss: 21.3438
+Epoch 185/200, Train Loss: 21.2180, Val Loss: 21.3141
+Epoch 186/200, Train Loss: 21.1650, Val Loss: 21.3758
+Epoch 187/200, Train Loss: 21.1486, Val Loss: 21.3992
+Epoch 188/200, Train Loss: 21.1229, Val Loss: 21.4311
+Epoch 189/200, Train Loss: 21.1292, Val Loss: 21.3694
+Epoch 190/200, Train Loss: 21.0636, Val Loss: 21.4599
+Epoch 191/200, Train Loss: 21.0689, Val Loss: 21.4064
+Epoch 192/200, Train Loss: 21.0214, Val Loss: 21.4789
+Epoch 193/200, Train Loss: 21.0109, Val Loss: 21.4498
+Epoch 194/200, Train Loss: 20.9740, Val Loss: 21.5129
+Epoch 195/200, Train Loss: 20.9714, Val Loss: 21.4753
+Epoch 196/200, Train Loss: 20.9354, Val Loss: 21.4860
+Epoch 197/200, Train Loss: 20.8988, Val Loss: 21.5626
+Epoch 198/200, Train Loss: 20.8760, Val Loss: 21.5382
+Epoch 199/200, Train Loss: 20.8820, Val Loss: 21.4938
+Epoch 200/200, Train Loss: 20.8345, Val Loss: 21.5783
+Metrics: MSE: 10.485784144146235, MAE: 2.473169159556047, RMSE: 3.238176052061752, R2: 0.44576821272832223
+(51, 1)
+[0.05240549 0.         0.64662757 0.         0.67489712 0.46273232
+ 0.8753862  0.13194628 1.         0.91412214 0.80851064 0.02561904
+ 0.47682119]
+[0.09210151 0.         0.64662757 0.         0.67489712 0.45506802
+ 0.79711637 0.15000591 1.         0.91412214 0.80851064 0.00801856
+ 0.41970199]
+[0.07472866 0.         0.64662757 0.         0.67489712 0.52807051
+ 0.82492276 0.14593204 1.         0.91412214 0.80851064 1.
+ 0.33830022]
+[0.04531972 0.         0.64662757 0.         0.30246914 0.51120904
+ 0.90422245 0.17911411 1.         0.91412214 0.80851064 0.99604115
+ 0.30739514]
+[0.0904741  0.         0.64662757 0.         0.40946502 0.35753976
+ 0.95262616 0.11823332 1.         0.91412214 0.80851064 0.88824449
+ 0.45281457]
+[0.07178609 0.         0.64662757 0.         0.40946502 0.49837134
+ 0.97322348 0.09788213 1.         0.91412214 0.80851064 0.7626204
+ 0.61727373]
+[0.04122013 0.         0.64662757 0.         0.40740741 0.52711247
+ 0.5046344  0.26026426 1.         0.91412214 0.80851064 0.97912149
+ 0.2442053 ]
+[0.05428073 0.         0.64662757 0.         0.40740741 0.44912819
+ 0.51802266 0.18393365 1.         0.91412214 0.80851064 0.97811286
+ 0.26821192]
+[0.00162459 0.         1.         0.         0.46090535 0.36271316
+ 0.92481977 0.06286317 0.13043478 1.         0.79787234 0.99543598
+ 0.45060706]
+[0.00226077 0.         1.         0.         0.46090535 0.29354282
+ 0.97940268 0.06301776 0.13043478 1.         0.79787234 0.80213324
+ 0.77124724]
+[0.00294549 0.         0.33834311 0.         0.41152263 0.42785974
+ 0.69721936 0.160327   0.2173913  0.38931298 0.70212766 1.
+ 0.34133554]
+[0.00192773 0.         0.33834311 0.         0.41152263 0.38474804
+ 0.72708548 0.11551437 0.2173913  0.38931298 0.70212766 0.99715064
+ 0.36892936]
+[6.32910823e-04 0.00000000e+00 4.20454545e-01 0.00000000e+00
+ 3.86831276e-01 5.80954206e-01 6.81771370e-01 1.22670935e-01
+ 0.00000000e+00 1.64122137e-01 8.93617021e-01 9.87619144e-01
+ 3.03130025e-01]

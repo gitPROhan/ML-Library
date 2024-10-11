@@ -142,6 +142,16 @@ def classify_wine_data():
     mlp.fit(X_train, y_train_one_hot, X_val, y_val_one_hot)
     y_pred_test = mlp.predict(X_test)
     y_pred_test = encoder.categories_[0][y_pred_test]
+
+    # count_pred = {}
+    # for i in range(len(y_test)):
+    #     if y_test[i] == y_pred_test[i]:
+    #         if y_test[i] not in count_pred:
+    #             count_pred[y_test[i]] = 0
+    #         count_pred[y_test[i]] += 1
+    # for key, value in count_pred.items():
+    #     print(key, ":", value)
+
     metrics_class = Metrics()
     metrics = metrics_class.calculate_metrics(y_test, y_pred_test)
     print("Accuracy:", metrics["accuracy"])
@@ -582,7 +592,17 @@ def perform_regression_housing(df):
     ss_residual = np.sum(errors**2)
     r2 = 1 - (ss_residual / ss_total)
     print(f"Metrics: MSE: {mse}, MAE: {mae}, RMSE: {rmse}, R2: {r2}")
-    model.gradient_check(X_test, y_test)
+    # model.gradient_check(X_test, y_test)
+    # Calculate individual MSE for each data point
+    # print(errors.shape)
+    # mse_per_point = (errors ** 2).flatten()
+    # for i, mse in enumerate(mse_per_point):
+    #     if mse < 1:
+    #         print(X_test[i])
+    # print("...........................................")
+    # for i, mse in enumerate(mse_per_point):
+    #     if mse > 15:
+    #         print(X_test[i])
 
 
 def train_model_housing():

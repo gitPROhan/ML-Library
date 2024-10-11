@@ -1,0 +1,18 @@
+{"time":"2024-10-11T22:20:39.560157775+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T22:20:39.56018169+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_222039-z179llsc/logs/debug-core.log"}
+{"time":"2024-10-11T22:20:39.573247647+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T22:20:39.577296756+05:30","level":"INFO","msg":"created new stream","id":"z179llsc"}
+{"time":"2024-10-11T22:20:39.577373055+05:30","level":"INFO","msg":"stream: started","id":"z179llsc"}
+{"time":"2024-10-11T22:20:39.577377917+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"z179llsc"}}
+{"time":"2024-10-11T22:20:39.577410927+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"z179llsc"}}
+{"time":"2024-10-11T22:20:39.577412423+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"z179llsc"}}
+{"time":"2024-10-11T22:20:40.045828849+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T22:20:40.046369187+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T22:20:42.843283126+05:30","level":"INFO","msg":"stream: closing","id":"z179llsc"}
+{"time":"2024-10-11T22:20:42.84330951+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T22:20:42.843357098+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T22:20:44.009210792+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T22:20:44.545598361+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"z179llsc"}}
+{"time":"2024-10-11T22:20:44.545711458+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"z179llsc"}}
+{"time":"2024-10-11T22:20:44.545761549+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"z179llsc"}}
+{"time":"2024-10-11T22:20:44.545937935+05:30","level":"INFO","msg":"stream: closed","id":"z179llsc"}

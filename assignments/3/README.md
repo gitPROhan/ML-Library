@@ -99,7 +99,19 @@ hamming_loss: 0.9600
 
 ### ANALYSIS  
 
+The model does well on classifying points belonging to the class with the outputs 5 and 6, and does bad on classifying points belonging to the class with the outputs 3 and 8.  
+This is because as seen from the plot of distribution of wine quality in the dataset, frequencies for labels 5 and 6 are highest, while those for 3 and 8 are least.  
+The classes with higher frequencies have higher chances of being predicted correctly, which explains this trend seen above.  
 
+The above observations and inferences have been made through the following code segment in the function classify_wine_data():-  
+count_pred = {}  
+for i in range(len(y_test)):  
+    if y_test[i] == y_pred_test[i]:  
+        if y_test[i] not in count_pred:  
+            count_pred[y_test[i]] = 0  
+        count_pred[y_test[i]] += 1  
+for key, value in count_pred.items():  
+    print(key, ":", value)  
 
 ## MLP REGRESSION  
 
@@ -108,9 +120,9 @@ hamming_loss: 0.9600
 The statistics of the dataset are as follows:-  
 
            CRIM          ZN      INDUS      CHAS       NOX        RM  ...        RAD         TAX    PTRATIO           B      LSTAT       MEDV
-mean   3.611874   11.211934  11.083992  0.069959  0.554695  6.284634  ...   9.549407  408.237154  18.455534  356.674032  12.715432  22.532806
-std    8.720192   23.388876   6.835896  0.255340  0.115878  0.702617  ...   8.707259  168.537116   2.164946   91.294864   7.155871   9.197104
-min    0.006320    0.000000   0.460000  0.000000  0.385000  3.561000  ...   1.000000  187.000000  12.600000    0.320000   1.730000   5.000000
+mean   3.611874   11.211934  11.083992  0.069959  0.554695  6.284634  ...   9.549407  408.237154  18.455534  356.674032  12.715432  22.532806  
+std    8.720192   23.388876   6.835896  0.255340  0.115878  0.702617  ...   8.707259  168.537116   2.164946   91.294864   7.155871   9.197104  
+min    0.006320    0.000000   0.460000  0.000000  0.385000  3.561000  ...   1.000000  187.000000  12.600000    0.320000   1.730000   5.000000  
 max   88.976200  100.000000  27.740000  1.000000  0.871000  8.780000  ...  24.000000  711.000000  22.000000  396.900000  37.970000  50.000000  
 
 The graphs for distributions of the attributes in the dataset have been plotted and saved in 'figures/housing'.  
@@ -185,6 +197,8 @@ Both models show good convergence, with losses stabilizing in later epochs.
 These differences likely stem from the nature of the loss functions.  
 
 ### ANALYSIS  
+
+No particular pattern is observed in the MSE loss across points in the dataset.  
 
 ## AUTOENCODERS  
 
