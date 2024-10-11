@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 869, in <module>
+    perform_regression_housing(processed_housing_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 574, in perform_regression_housing
+    model.fit(X_train, y_train, X_val, y_val)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 202, in fit
+    grads = self.back_propagation(X_batch, y_batch)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 133, in back_propagation
+    dA = self.activations[-1] - Y
+AttributeError: 'MLP' object has no attribute 'activations'
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 869, in <module>
+    perform_regression_housing(processed_housing_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 574, in perform_regression_housing
+    model.fit(X_train, y_train, X_val, y_val)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 202, in fit
+    grads = self.back_propagation(X_batch, y_batch)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 133, in back_propagation
+    dA = self.activations[-1] - Y
+AttributeError: 'MLP' object has no attribute 'activations'

@@ -1,0 +1,136 @@
+Epoch 1/100, Train Loss: 5.7750, Val Loss: 6.0027
+Epoch 2/100, Train Loss: 5.7708, Val Loss: 5.9982
+Epoch 3/100, Train Loss: 5.7667, Val Loss: 5.9940
+Epoch 4/100, Train Loss: 5.7629, Val Loss: 5.9900
+Epoch 5/100, Train Loss: 5.7593, Val Loss: 5.9863
+Epoch 6/100, Train Loss: 5.7559, Val Loss: 5.9828
+Epoch 7/100, Train Loss: 5.7526, Val Loss: 5.9795
+Epoch 8/100, Train Loss: 5.7496, Val Loss: 5.9763
+Epoch 9/100, Train Loss: 5.7467, Val Loss: 5.9734
+Epoch 10/100, Train Loss: 5.7440, Val Loss: 5.9706
+Epoch 11/100, Train Loss: 5.7414, Val Loss: 5.9679
+Epoch 12/100, Train Loss: 5.7390, Val Loss: 5.9654
+Epoch 13/100, Train Loss: 5.7367, Val Loss: 5.9630
+Epoch 14/100, Train Loss: 5.7345, Val Loss: 5.9608
+Epoch 15/100, Train Loss: 5.7324, Val Loss: 5.9587
+Epoch 16/100, Train Loss: 5.7305, Val Loss: 5.9567
+Epoch 17/100, Train Loss: 5.7286, Val Loss: 5.9548
+Epoch 18/100, Train Loss: 5.7269, Val Loss: 5.9530
+Epoch 19/100, Train Loss: 5.7252, Val Loss: 5.9513
+Epoch 20/100, Train Loss: 5.7236, Val Loss: 5.9497
+Epoch 21/100, Train Loss: 5.7221, Val Loss: 5.9482
+Epoch 22/100, Train Loss: 5.7207, Val Loss: 5.9468
+Epoch 23/100, Train Loss: 5.7194, Val Loss: 5.9454
+Epoch 24/100, Train Loss: 5.7181, Val Loss: 5.9441
+Epoch 25/100, Train Loss: 5.7169, Val Loss: 5.9429
+Epoch 26/100, Train Loss: 5.7157, Val Loss: 5.9417
+Epoch 27/100, Train Loss: 5.7146, Val Loss: 5.9406
+Epoch 28/100, Train Loss: 5.7136, Val Loss: 5.9396
+Epoch 29/100, Train Loss: 5.7126, Val Loss: 5.9386
+Epoch 30/100, Train Loss: 5.7116, Val Loss: 5.9376
+Epoch 31/100, Train Loss: 5.7107, Val Loss: 5.9367
+Epoch 32/100, Train Loss: 5.7099, Val Loss: 5.9359
+Epoch 33/100, Train Loss: 5.7091, Val Loss: 5.9351
+Epoch 34/100, Train Loss: 5.7083, Val Loss: 5.9343
+Epoch 35/100, Train Loss: 5.7076, Val Loss: 5.9336
+Epoch 36/100, Train Loss: 5.7069, Val Loss: 5.9329
+Epoch 37/100, Train Loss: 5.7062, Val Loss: 5.9323
+Epoch 38/100, Train Loss: 5.7056, Val Loss: 5.9317
+Epoch 39/100, Train Loss: 5.7050, Val Loss: 5.9311
+Epoch 40/100, Train Loss: 5.7044, Val Loss: 5.9305
+Epoch 41/100, Train Loss: 5.7039, Val Loss: 5.9300
+Epoch 42/100, Train Loss: 5.7034, Val Loss: 5.9295
+Epoch 43/100, Train Loss: 5.7029, Val Loss: 5.9290
+Epoch 44/100, Train Loss: 5.7024, Val Loss: 5.9286
+Epoch 45/100, Train Loss: 5.7020, Val Loss: 5.9281
+Epoch 46/100, Train Loss: 5.7015, Val Loss: 5.9277
+Epoch 47/100, Train Loss: 5.7011, Val Loss: 5.9273
+Epoch 48/100, Train Loss: 5.7007, Val Loss: 5.9270
+Epoch 49/100, Train Loss: 5.7004, Val Loss: 5.9266
+Epoch 50/100, Train Loss: 5.7000, Val Loss: 5.9263
+Epoch 51/100, Train Loss: 5.6997, Val Loss: 5.9260
+Epoch 52/100, Train Loss: 5.6993, Val Loss: 5.9257
+Epoch 53/100, Train Loss: 5.6990, Val Loss: 5.9254
+Epoch 54/100, Train Loss: 5.6987, Val Loss: 5.9251
+Epoch 55/100, Train Loss: 5.6985, Val Loss: 5.9249
+Epoch 56/100, Train Loss: 5.6982, Val Loss: 5.9246
+Epoch 57/100, Train Loss: 5.6979, Val Loss: 5.9244
+Epoch 58/100, Train Loss: 5.6977, Val Loss: 5.9242
+Epoch 59/100, Train Loss: 5.6975, Val Loss: 5.9240
+Epoch 60/100, Train Loss: 5.6972, Val Loss: 5.9238
+Epoch 61/100, Train Loss: 5.6970, Val Loss: 5.9236
+Epoch 62/100, Train Loss: 5.6968, Val Loss: 5.9234
+Epoch 63/100, Train Loss: 5.6966, Val Loss: 5.9232
+Epoch 64/100, Train Loss: 5.6964, Val Loss: 5.9230
+Epoch 65/100, Train Loss: 5.6962, Val Loss: 5.9229
+Epoch 66/100, Train Loss: 5.6961, Val Loss: 5.9227
+Epoch 67/100, Train Loss: 5.6959, Val Loss: 5.9226
+Epoch 68/100, Train Loss: 5.6957, Val Loss: 5.9225
+Epoch 69/100, Train Loss: 5.6956, Val Loss: 5.9223
+Epoch 70/100, Train Loss: 5.6954, Val Loss: 5.9222
+Epoch 71/100, Train Loss: 5.6953, Val Loss: 5.9221
+Epoch 72/100, Train Loss: 5.6952, Val Loss: 5.9220
+Epoch 73/100, Train Loss: 5.6950, Val Loss: 5.9219
+Epoch 74/100, Train Loss: 5.6949, Val Loss: 5.9218
+Epoch 75/100, Train Loss: 5.6948, Val Loss: 5.9217
+Epoch 76/100, Train Loss: 5.6947, Val Loss: 5.9216
+Epoch 77/100, Train Loss: 5.6946, Val Loss: 5.9215
+Epoch 78/100, Train Loss: 5.6945, Val Loss: 5.9215
+Epoch 79/100, Train Loss: 5.6944, Val Loss: 5.9214
+Epoch 80/100, Train Loss: 5.6943, Val Loss: 5.9213
+Epoch 81/100, Train Loss: 5.6942, Val Loss: 5.9212
+Epoch 82/100, Train Loss: 5.6941, Val Loss: 5.9212
+Epoch 83/100, Train Loss: 5.6940, Val Loss: 5.9211
+Epoch 84/100, Train Loss: 5.6939, Val Loss: 5.9210
+Epoch 85/100, Train Loss: 5.6938, Val Loss: 5.9210
+Epoch 86/100, Train Loss: 5.6937, Val Loss: 5.9209
+Epoch 87/100, Train Loss: 5.6936, Val Loss: 5.9209
+Epoch 88/100, Train Loss: 5.6936, Val Loss: 5.9208
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 867, in <module>
+    tune_hyperparameters_advertisement()
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 518, in tune_hyperparameters_advertisement
+    save_params_advertisement(sweep_id)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 487, in save_params_advertisement
+    best_run = sorted(sweep_runs, key=lambda run: run.summary["val_acc"], reverse=True)[
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 487, in <lambda>
+    best_run = sorted(sweep_runs, key=lambda run: run.summary["val_acc"], reverse=True)[
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/old/summary.py", line 110, in __getitem__
+    res = self._dict[k]
+KeyError: 'val_acc'
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 867, in <module>
+    tune_hyperparameters_advertisement()
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 518, in tune_hyperparameters_advertisement
+    save_params_advertisement(sweep_id)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 487, in save_params_advertisement
+    best_run = sorted(sweep_runs, key=lambda run: run.summary["val_acc"], reverse=True)[
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 487, in <lambda>
+    best_run = sorted(sweep_runs, key=lambda run: run.summary["val_acc"], reverse=True)[
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/old/summary.py", line 110, in __getitem__
+    res = self._dict[k]
+KeyError: 'val_acc'
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 867, in <module>
+    tune_hyperparameters_advertisement()
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 518, in tune_hyperparameters_advertisement
+    save_params_advertisement(sweep_id)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 487, in save_params_advertisement
+    best_run = sorted(sweep_runs, key=lambda run: run.summary["val_acc"], reverse=True)[
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 487, in <lambda>
+    best_run = sorted(sweep_runs, key=lambda run: run.summary["val_acc"], reverse=True)[
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/old/summary.py", line 110, in __getitem__
+    res = self._dict[k]
+KeyError: 'val_acc'
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 867, in <module>
+    tune_hyperparameters_advertisement()
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 518, in tune_hyperparameters_advertisement
+    save_params_advertisement(sweep_id)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 487, in save_params_advertisement
+    best_run = sorted(sweep_runs, key=lambda run: run.summary["val_acc"], reverse=True)[
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 487, in <lambda>
+    best_run = sorted(sweep_runs, key=lambda run: run.summary["val_acc"], reverse=True)[
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/old/summary.py", line 110, in __getitem__
+    res = self._dict[k]
+KeyError: 'val_acc'

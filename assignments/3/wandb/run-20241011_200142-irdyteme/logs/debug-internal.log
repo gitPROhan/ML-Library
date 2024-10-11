@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:01:42.850201207+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:01:42.850217397+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_200142-irdyteme/logs/debug-core.log"}
+{"time":"2024-10-11T20:01:42.88505553+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:01:42.887833828+05:30","level":"INFO","msg":"created new stream","id":"irdyteme"}
+{"time":"2024-10-11T20:01:42.887858599+05:30","level":"INFO","msg":"stream: started","id":"irdyteme"}
+{"time":"2024-10-11T20:01:42.887891518+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"irdyteme"}}
+{"time":"2024-10-11T20:01:42.887969377+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"irdyteme"}}
+{"time":"2024-10-11T20:01:42.887926657+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"irdyteme"}}
+{"time":"2024-10-11T20:01:43.273753979+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:01:43.274320821+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:01:44.272473862+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:01:44.272509912+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:01:45.477074711+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:01:47.010168192+05:30","level":"INFO","msg":"stream: closing","id":"irdyteme"}
+{"time":"2024-10-11T20:01:47.010183351+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"irdyteme"}}
+{"time":"2024-10-11T20:01:47.010213736+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"irdyteme"}}
+{"time":"2024-10-11T20:01:47.010255935+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"irdyteme"}}
+{"time":"2024-10-11T20:01:47.010259897+05:30","level":"INFO","msg":"stream: closed","id":"irdyteme"}

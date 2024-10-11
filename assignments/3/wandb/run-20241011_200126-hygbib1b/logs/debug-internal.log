@@ -1,0 +1,18 @@
+{"time":"2024-10-11T20:01:26.775363246+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T20:01:26.775378839+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_200126-hygbib1b/logs/debug-core.log"}
+{"time":"2024-10-11T20:01:26.784108+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T20:01:26.785928801+05:30","level":"INFO","msg":"created new stream","id":"hygbib1b"}
+{"time":"2024-10-11T20:01:26.785947214+05:30","level":"INFO","msg":"stream: started","id":"hygbib1b"}
+{"time":"2024-10-11T20:01:26.785958023+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"hygbib1b"}}
+{"time":"2024-10-11T20:01:26.785964431+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"hygbib1b"}}
+{"time":"2024-10-11T20:01:26.785955403+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"hygbib1b"}}
+{"time":"2024-10-11T20:01:27.702379663+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T20:01:27.702872425+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T20:01:34.788249744+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T20:01:34.788291526+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T20:01:35.957065209+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T20:01:37.553149433+05:30","level":"INFO","msg":"stream: closing","id":"hygbib1b"}
+{"time":"2024-10-11T20:01:37.553169971+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"hygbib1b"}}
+{"time":"2024-10-11T20:01:37.553184325+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"hygbib1b"}}
+{"time":"2024-10-11T20:01:37.553214292+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"hygbib1b"}}
+{"time":"2024-10-11T20:01:37.553261677+05:30","level":"INFO","msg":"stream: closed","id":"hygbib1b"}

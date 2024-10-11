@@ -1,0 +1,18 @@
+{"time":"2024-10-11T19:57:14.264924471+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T19:57:14.26493892+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_195714-91mfels9/logs/debug-core.log"}
+{"time":"2024-10-11T19:57:14.274355047+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T19:57:14.276082411+05:30","level":"INFO","msg":"created new stream","id":"91mfels9"}
+{"time":"2024-10-11T19:57:14.276096234+05:30","level":"INFO","msg":"stream: started","id":"91mfels9"}
+{"time":"2024-10-11T19:57:14.276113425+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"91mfels9"}}
+{"time":"2024-10-11T19:57:14.276104552+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"91mfels9"}}
+{"time":"2024-10-11T19:57:14.276134175+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"91mfels9"}}
+{"time":"2024-10-11T19:57:14.651153371+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T19:57:14.651997391+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T19:57:21.328443755+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T19:57:21.32848002+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T19:57:22.496560885+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T19:57:24.005688585+05:30","level":"INFO","msg":"stream: closing","id":"91mfels9"}
+{"time":"2024-10-11T19:57:24.005699921+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"91mfels9"}}
+{"time":"2024-10-11T19:57:24.005714201+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"91mfels9"}}
+{"time":"2024-10-11T19:57:24.005754179+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"91mfels9"}}
+{"time":"2024-10-11T19:57:24.005758052+05:30","level":"INFO","msg":"stream: closed","id":"91mfels9"}

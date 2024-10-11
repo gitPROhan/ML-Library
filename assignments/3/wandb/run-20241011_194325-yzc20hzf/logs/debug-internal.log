@@ -1,0 +1,19 @@
+{"time":"2024-10-11T19:43:25.406116615+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T19:43:25.406130119+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_194325-yzc20hzf/logs/debug-core.log"}
+{"time":"2024-10-11T19:43:25.423148828+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T19:43:25.426237816+05:30","level":"INFO","msg":"created new stream","id":"yzc20hzf"}
+{"time":"2024-10-11T19:43:25.42627279+05:30","level":"INFO","msg":"stream: started","id":"yzc20hzf"}
+{"time":"2024-10-11T19:43:25.426313535+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"yzc20hzf"}}
+{"time":"2024-10-11T19:43:25.426366716+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"yzc20hzf"}}
+{"time":"2024-10-11T19:43:25.426318769+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"yzc20hzf"}}
+{"time":"2024-10-11T19:43:25.875958764+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T19:43:25.876942951+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T19:43:25.988350749+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T19:43:25.988540291+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T19:43:27.889915197+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T19:43:28.700775637+05:30","level":"INFO","msg":"stream: closing","id":"yzc20hzf"}
+{"time":"2024-10-11T19:43:28.700834272+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"yzc20hzf"}}
+{"time":"2024-10-11T19:43:28.700872477+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"yzc20hzf"}}
+{"time":"2024-10-11T19:43:28.700901211+05:30","level":"ERROR","msg":"sender: received Exit record more than once, ignoring"}
+{"time":"2024-10-11T19:43:28.701721165+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"yzc20hzf"}}
+{"time":"2024-10-11T19:43:28.701731748+05:30","level":"INFO","msg":"stream: closed","id":"yzc20hzf"}

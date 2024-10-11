@@ -231,7 +231,107 @@ def tune_hyperparameters_wine():
 
 
 def analyze_hyperparameters_effects():
-    print("Analysis done in wandb")
+    wandb.init()
+    X = processed_wine_data.iloc[:, :-1].values
+    y = processed_wine_data.iloc[:, -1].values
+    X_train, y_train, X_val, y_val, X_test, y_test = split_data(X, y, 80, 10)
+    encoder = OneHotEncoder(sparse=False)
+    y_train_one_hot = encoder.fit_transform(y_train.reshape(-1, 1))
+    y_val_one_hot = encoder.transform(y_val.reshape(-1, 1))
+    y_test_one_hot = encoder.transform(y_test.reshape(-1, 1))
+
+    activation_variants = {}
+    for activation in ["sigmoid", "tanh", "relu", "linear"]:
+        mlp = MLP(
+            n_input=X_train.shape[1],
+            n_neurons_per_layer=[32, 64],
+            n_output=y_train_one_hot.shape[1],
+            learning_rate=0.01,
+            activation_functions=[activation, activation],
+            optimizer="mini-batch",
+            batch_size=16,
+            epochs=200,
+        )
+        mlp.fit(X_train, y_train_one_hot, X_val, y_val_one_hot)
+        activation_variants[activation] = mlp.history["loss"]
+    plt.figure(figsize=(10, 6))
+    for activation, loss_history in activation_variants.items():
+        plt.plot(
+            np.arange(1, len(loss_history) + 1),
+            loss_history,
+            label=f"{activation} Activation",
+        )
+    plt.title("Loss vs Epochs for Different Activation Functions")
+    plt.xlabel("Epochs")
+    plt.ylabel("Loss")
+    plt.legend()
+    plt.grid(True)
+    path = os.path.join(figures_dir, "hyperparameter_analysis/activation.png")
+    plt.savefig(path)
+    plt.tight_layout()
+    plt.show()
+
+    lr_variants = {}
+    for lr in [0.01, 0.05, 0.1, 0.005]:
+        mlp = MLP(
+            n_input=X_train.shape[1],
+            n_neurons_per_layer=[32, 64],
+            n_output=y_train_one_hot.shape[1],
+            learning_rate=lr,
+            activation_functions=["sigmoid", "sigmoid"],
+            optimizer="mini-batch",
+            batch_size=16,
+            epochs=200,
+        )
+        mlp.fit(X_train, y_train_one_hot, X_val, y_val_one_hot)
+        lr_variants[lr] = mlp.history["loss"]
+    plt.figure(figsize=(10, 6))
+    for lr, loss_history in lr_variants.items():
+        plt.plot(
+            np.arange(1, len(loss_history) + 1),
+            loss_history,
+            label=f"{lr} Learning Rate",
+        )
+    plt.title("Loss vs Epochs for Different Learning Rates")
+    plt.xlabel("Epochs")
+    plt.ylabel("Loss")
+    plt.legend()
+    plt.grid(True)
+    path = os.path.join(figures_dir, "hyperparameter_analysis/learning_rate.png")
+    plt.savefig(path)
+    plt.tight_layout()
+    plt.show()
+
+    batch_variants = {}
+    for batch in [8, 16, 32, 64]:
+        mlp = MLP(
+            n_input=X_train.shape[1],
+            n_neurons_per_layer=[32, 64],
+            n_output=y_train_one_hot.shape[1],
+            learning_rate=0.01,
+            activation_functions=["sigmoid", "sigmoid"],
+            optimizer="mini-batch",
+            batch_size=batch,
+            epochs=200,
+        )
+        mlp.fit(X_train, y_train_one_hot, X_val, y_val_one_hot)
+        batch_variants[batch] = mlp.history["loss"]
+    plt.figure(figsize=(10, 6))
+    for batch, loss_history in batch_variants.items():
+        plt.plot(
+            np.arange(1, len(loss_history) + 1),
+            loss_history,
+            label=f"{batch} Batch Size",
+        )
+    plt.title("Loss vs Epochs for Different Batch Sizes")
+    plt.xlabel("Epochs")
+    plt.ylabel("Loss")
+    plt.legend()
+    plt.grid(True)
+    path = os.path.join(figures_dir, "hyperparameter_analysis/batch_size.png")
+    plt.savefig(path)
+    plt.tight_layout()
+    plt.show()
 
 
 def analysis_and_preprocessing_advertisement(df):
@@ -327,6 +427,7 @@ def calculate_metrics_multilabel(y_true, y_pred):
 
 
 def classify_advertisement_data():
+    wandb.init()
     X = processed_advertisement_data.iloc[:, :-8].values
     y = processed_advertisement_data.iloc[:, -8:].values
     X_train, y_train, X_val, y_val, X_test, y_test = split_data(X, y, 80, 10)
@@ -348,6 +449,72 @@ def classify_advertisement_data():
     metrics = calculate_metrics_multilabel(y_val, y_pred)
     for key, value in metrics.items():
         print(f"{key}: {value:.4f}")
+
+
+def train_model_advertisement():
+    wandb.init()
+    config = wandb.config
+    X = processed_advertisement_data.iloc[:, :-8].values
+    y = processed_advertisement_data.iloc[:, -8:].values
+    X_train, y_train, X_val, y_val, X_test, y_test = split_data(X, y, 80, 10)
+    mlp = MLPClassifierMultiLabel(
+        n_input=X_train.shape[1],
+        n_neurons_per_layer=config.n_neurons_per_layer,
+        n_output=y_train.shape[1],
+        learning_rate=config.learning_rate,
+        activation_functions=config.activation_functions,
+        optimizer=config.optimizer,
+        epochs=100,
+    )
+    mlp.fit(X_train, y_train, X_val, y_val)
+    y_pred = mlp.predict(X_val)
+    correct_predictions = np.sum(np.all(y_pred == y_val, axis=1))
+    total_samples = y_val.shape[0]
+    accuracy = (correct_predictions / total_samples) * 100
+    print(f"Accuracy: {accuracy:.4f}")
+    metrics = calculate_metrics_multilabel(y_val, y_pred)
+    for key, value in metrics.items():
+        print(f"{key}: {value:.4f}")
+
+
+def save_params_advertisement(sweep_id):
+    api = wandb.Api()
+    sweep_runs = api.runs(
+        path="rohanshridhar1-iiit-hyderabad/mlp_classification_multilabel_hyperparameter_tuning",
+        filters={"sweep": sweep_id},
+    )
+    best_run = sorted(sweep_runs, key=lambda run: run.summary["val_acc"], reverse=True)[
+        0
+    ]
+    best_params = best_run.config
+    with open("best_model_params_advertisement.txt", "w") as f:
+        f.write("Best Model Hyperparameters:\n")
+        for key, value in best_params.items():
+            f.write(f"{key}: {value}\n")
+    print("Best sweep model parameters saved to best_model_params_advertisement.txt")
+
+
+def tune_hyperparameters_advertisement():
+    sweep_config = {
+        "method": "grid",
+        "metric": {
+            "name": "val_acc",
+            "goal": "maximize",
+        },
+        "parameters": {
+            "learning_rate": {"values": [0.5, 0.1, 0.05]},
+            "n_neurons_per_layer": {"values": [[48, 16], [16, 32], [48, 48]]},
+            "activation_functions": {
+                "values": [["sigmoid", "sigmoid"], ["relu", "relu"], ["tanh", "tanh"]]
+            },
+            "optimizer": {"values": ["sgd", "batch", "mini-batch"]},
+        },
+    }
+    sweep_id = wandb.sweep(
+        sweep_config, project="mlp_classification_multilabel_hyperparameter_tuning"
+    )
+    wandb.agent(sweep_id, function=train_model_advertisement)
+    save_params_advertisement(sweep_id)
 
 
 def analysis_and_preprocessing_housing(housing_data):
@@ -415,6 +582,7 @@ def perform_regression_housing(df):
     ss_residual = np.sum(errors**2)
     r2 = 1 - (ss_residual / ss_total)
     print(f"Metrics: MSE: {mse}, MAE: {mae}, RMSE: {rmse}, R2: {r2}")
+    model.gradient_check(X_test, y_test)
 
 
 def train_model_housing():
@@ -673,7 +841,7 @@ def mlp_on_reduced(df):
         activation_functions=["tanh", "tanh"],
         optimizer="mini-batch",
         batch_size=32,
-        epochs=500,
+        epochs=1000,
     )
     mlp.fit(X_train, y_train_one_hot, X_val, y_val_one_hot)
     y_pred_test = mlp.predict(X_test)
@@ -696,11 +864,12 @@ if __name__ == "__main__":
     # analyze_hyperparameters_effects()
     # analysis_and_preprocessing_advertisement(advertisement_data)
     # classify_advertisement_data()
+    # tune_hyperparameters_advertisement()
     # analysis_and_preprocessing_housing(housing_data)
-    # perform_regression_housing(processed_housing_data)
+    perform_regression_housing(processed_housing_data)
     # tune_hyperparameters_housing()
     # preprocessing_diabetes(diabetes_data)
     # perform_regression_diabetes(processed_diabetes_data)
     # autoencode_spotify(spotify_data)
     # knn_on_reduced(processed_spotify_data)
-    mlp_on_reduced(processed_spotify_data)
+    # mlp_on_reduced(processed_spotify_data)

@@ -1,0 +1,18 @@
+{"time":"2024-10-11T19:56:09.630284968+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T19:56:09.630300979+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_195609-sti22tt6/logs/debug-core.log"}
+{"time":"2024-10-11T19:56:09.642579827+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T19:56:09.643764238+05:30","level":"INFO","msg":"created new stream","id":"sti22tt6"}
+{"time":"2024-10-11T19:56:09.643790363+05:30","level":"INFO","msg":"stream: started","id":"sti22tt6"}
+{"time":"2024-10-11T19:56:09.643803141+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"sti22tt6"}}
+{"time":"2024-10-11T19:56:09.643842734+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"sti22tt6"}}
+{"time":"2024-10-11T19:56:09.643850831+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"sti22tt6"}}
+{"time":"2024-10-11T19:56:10.034484183+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T19:56:10.034986632+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T19:56:17.204377672+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T19:56:17.20442023+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T19:56:18.453753364+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T19:56:20.002447565+05:30","level":"INFO","msg":"stream: closing","id":"sti22tt6"}
+{"time":"2024-10-11T19:56:20.002470438+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"sti22tt6"}}
+{"time":"2024-10-11T19:56:20.002508906+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"sti22tt6"}}
+{"time":"2024-10-11T19:56:20.002529483+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"sti22tt6"}}
+{"time":"2024-10-11T19:56:20.002578535+05:30","level":"INFO","msg":"stream: closed","id":"sti22tt6"}

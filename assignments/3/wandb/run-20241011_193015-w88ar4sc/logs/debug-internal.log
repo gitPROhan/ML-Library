@@ -1,0 +1,13 @@
+{"time":"2024-10-11T19:30:15.737119813+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T19:30:15.73713496+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_193015-w88ar4sc/logs/debug-core.log"}
+{"time":"2024-10-11T19:30:15.748925242+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T19:30:15.752371298+05:30","level":"INFO","msg":"created new stream","id":"w88ar4sc"}
+{"time":"2024-10-11T19:30:15.752456997+05:30","level":"INFO","msg":"stream: started","id":"w88ar4sc"}
+{"time":"2024-10-11T19:30:15.752516701+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"w88ar4sc"}}
+{"time":"2024-10-11T19:30:15.752565546+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"w88ar4sc"}}
+{"time":"2024-10-11T19:30:15.75262+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"w88ar4sc"}}
+{"time":"2024-10-11T19:30:16.146140133+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T19:30:16.152125747+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T19:33:39.067387239+05:30","level":"INFO","msg":"stream: closing","id":"w88ar4sc"}
+{"time":"2024-10-11T19:33:39.06741033+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T19:33:39.06751047+05:30","level":"INFO","msg":"Stopped system monitor"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-11T19:57:34.899500564+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T19:57:34.899513925+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_195734-31vizswg/logs/debug-core.log"}
+{"time":"2024-10-11T19:57:34.909904093+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T19:57:34.9123848+05:30","level":"INFO","msg":"created new stream","id":"31vizswg"}
+{"time":"2024-10-11T19:57:34.912404192+05:30","level":"INFO","msg":"stream: started","id":"31vizswg"}
+{"time":"2024-10-11T19:57:34.912422053+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"31vizswg"}}
+{"time":"2024-10-11T19:57:34.912446919+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"31vizswg"}}
+{"time":"2024-10-11T19:57:34.912454491+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"31vizswg"}}
+{"time":"2024-10-11T19:57:35.309055867+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T19:57:35.310272068+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T19:57:36.072908067+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T19:57:36.072997436+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T19:57:37.443189561+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T19:57:38.932466812+05:30","level":"INFO","msg":"stream: closing","id":"31vizswg"}
+{"time":"2024-10-11T19:57:38.932493846+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"31vizswg"}}
+{"time":"2024-10-11T19:57:38.932546657+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"31vizswg"}}
+{"time":"2024-10-11T19:57:38.932591692+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"31vizswg"}}
+{"time":"2024-10-11T19:57:38.932645425+05:30","level":"INFO","msg":"stream: closed","id":"31vizswg"}

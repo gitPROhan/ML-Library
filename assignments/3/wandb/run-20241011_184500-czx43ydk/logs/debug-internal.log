@@ -1,0 +1,18 @@
+{"time":"2024-10-11T18:45:00.25001354+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T18:45:00.25002931+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_184500-czx43ydk/logs/debug-core.log"}
+{"time":"2024-10-11T18:45:00.270299718+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T18:45:00.273586781+05:30","level":"INFO","msg":"created new stream","id":"czx43ydk"}
+{"time":"2024-10-11T18:45:00.27363105+05:30","level":"INFO","msg":"stream: started","id":"czx43ydk"}
+{"time":"2024-10-11T18:45:00.273688193+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"czx43ydk"}}
+{"time":"2024-10-11T18:45:00.273747783+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"czx43ydk"}}
+{"time":"2024-10-11T18:45:00.273707828+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"czx43ydk"}}
+{"time":"2024-10-11T18:45:00.68732617+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T18:45:00.687928284+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T18:45:10.311121492+05:30","level":"INFO","msg":"stream: closing","id":"czx43ydk"}
+{"time":"2024-10-11T18:45:10.311146304+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T18:45:10.311185837+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T18:45:12.601861831+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T18:45:13.545045289+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"czx43ydk"}}
+{"time":"2024-10-11T18:45:13.545145077+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"czx43ydk"}}
+{"time":"2024-10-11T18:45:13.545160149+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"czx43ydk"}}
+{"time":"2024-10-11T18:45:13.545370358+05:30","level":"INFO","msg":"stream: closed","id":"czx43ydk"}

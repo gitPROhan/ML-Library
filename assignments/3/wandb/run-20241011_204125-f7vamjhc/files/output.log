@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 869, in <module>
+    perform_regression_housing(processed_housing_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 574, in perform_regression_housing
+    model.fit(X_train, y_train, X_val, y_val)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 202, in fit
+    self.update_weights(grads)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 173, in update_weights
+    self.weights[i] -= self.learning_rate * dw
+TypeError: can't multiply sequence by non-int of type 'float'
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 869, in <module>
+    perform_regression_housing(processed_housing_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 574, in perform_regression_housing
+    model.fit(X_train, y_train, X_val, y_val)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 202, in fit
+    self.update_weights(grads)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 173, in update_weights
+    self.weights[i] -= self.learning_rate * dw
+TypeError: can't multiply sequence by non-int of type 'float'

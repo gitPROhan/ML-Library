@@ -37,7 +37,7 @@ activation_functions: ['sigmoid', 'sigmoid']
 
 ### EVALUATING THE SINGLE-LABEL CLASSIFICATION MODEL  
 
-The metrics for the best model on the dataset are as follows:-  
+The metrics for the best model on the test set are as follows:-  
 Accuracy: 60.86956521739131  
 Precision_micro: 60.86956521739131  
 Precision_macro: 33.05403556771546  
@@ -56,11 +56,37 @@ Layer 3 - Bias Gradients Check: Relative Difference = 2.3976598247221066e-08
 
 ### ANALYZING HYPERPARAMETERS EFFECTS  
 
+#### Effect of Non Linearity  
+
+![](figures/hyperparameter_analysis/activation.png)  
+
+#### Effect of Learning Rate  
+
+![](figures/hyperparameter_analysis/learning_rate.png)  
+
+#### Effect of Batch Size  
+
+![](figures/hyperparameter_analysis/batch_size.png)  
+
+#### Observations  
+
+Activation Function: ReLU performs the best in terms of convergence speed and final loss, while linear and sigmoid perform slightly poorly.  
+
+Learning Rate: A learning rate of 0.1 provides the quickest convergence but is prone to instability, while 0.01 offers smooth and stable convergence at a slower pace.  
+
+Batch Size: Smaller batch sizes (like 8 and 16) lead to faster convergence, while larger batch sizes slow down the training process.  
+
 ### MULTI-LABEL CLASSIFICATION  
 
 The data has been preprocessed and stored in '../../data/interim/advertisement_processed.csv'.  
 
-Metrics obtained for the best model for multi-label classification are as follows:-  
+Hyperparameter tuning has been performed using wandb. Following is the link to the wandb sweep:-  
+
+https://wandb.ai/rohanshridhar1-iiit-hyderabad/mlp_classification_multilabel_hyperparameter_tuning/sweeps/1145v6lz?nw=nwuserrohanshridhar1  
+
+The parameters for the best model are stored in 'best_model_params_advertisement.txt'.  
+
+Metrics obtained for the best model on the test set are as follows:-  
 
 Accuracy: 4.0000  
 micro_precision: 1.0000  
@@ -72,6 +98,8 @@ macro_f1: 0.3936
 hamming_loss: 0.9600  
 
 ### ANALYSIS  
+
+
 
 ## MLP REGRESSION  
 
@@ -109,11 +137,14 @@ activation_functions: ['tanh', 'tanh']
 
 ### EVALUATING THE MODEL  
 
-The metrics obtained on running the best model on the test dataset are as follows:-  
+The metrics obtained on running the best model on the test set are as follows:-  
 
 Metrics: MSE: 12.839868463485518, MAE: 2.7657287508561064, RMSE: 3.583276219255992, R2: 0.32134181392399386  
 
 ### MSE vs BCE  
+
+MSE = (1/n) * Σ(y_i - ŷ_i)²  
+BCE = -(1/n) * Σ[y_i * log(ŷ_i) + (1 - y_i) * log(1 - ŷ_i)]  
 
 The plot for MSE vs epochs is as follows:-  
 ![](figures/loss_vs_epochs(MSE).png)  
@@ -123,6 +154,35 @@ The plot for BCE vs epochs is as follows:-
 
 MSE = 0.22914248659916248  
 BCE: 0.6703372096098774  
+
+#### Observations:  
+##### MSE Model:  
+Both training and validation loss start high and decrease rapidly in the first 25-50 epochs.  
+The curves are smooth, indicating stable learning.  
+Both losses plateau after about 75-100 epochs, suggesting convergence.  
+Final loss values are around 0.20-0.21.  
+No signs of overfitting, as validation loss doesn't increase.  
+
+##### BCE Model:  
+Initial loss values are much higher (around 12 for training, 10.5 for validation).  
+The decrease in loss is more dramatic and occurs in distinct steps.  
+Training loss (green) starts higher but ends up slightly lower than validation loss (red).  
+Convergence occurs around 75-100 epochs, similar to the MSE model.  
+Final loss values are approximately 0.75-0.8.  
+Some fluctuations in the validation loss early on, but it stabilizes later.  
+
+##### Key Differences:  
+Scale: BCE loss starts and ends at much higher values than MSE loss.  
+Curve shape: BCE shows step-like decreases, while MSE is smoother.  
+Training vs Validation: In MSE, training loss remains higher; in BCE, it ends lower than validation loss.  
+Stability: BCE shows more fluctuations, especially in validation loss.  
+
+##### Convergence observations:  
+Both models converge around 75-100 epochs.  
+Neither shows clear signs of overfitting.  
+BCE model seems to have more distinct learning phases, while MSE learns more gradually.  
+Both models show good convergence, with losses stabilizing in later epochs.  
+These differences likely stem from the nature of the loss functions.  
 
 ### ANALYSIS  
 
@@ -142,15 +202,37 @@ Recall_macro: 19.05737717893824
 f1_micro: 0.21395141519946512  
 f1_macro: 0.1904952711166461  
 
+The metrics on performing KNN after doing PCA (Assignment-2) were as follows:-  
+Accuracy: 23.590372186316024  
+Precision_micro: 23.590372186316024  
+Precision_macro: 23.312748271708056  
+Recall_micro: 23.590372186316024  
+Recall_macro: 21.86859060653421  
+f1_micro: 0.23590372186316022  
+f1_macro: 0.22567589209388444  
+
+The metrics on performing KNN on the entire dataset (Assignment-1) were as follows:-  
+Accuracy: 30.655226209048365  
+Precision_micro: 30.655226209048365  
+Precision_macro: 29.68902832856857  
+Recall_micro: 30.655226209048365  
+Recall_macro: 28.356908257521802  
+f1_micro: 0.30655226209048364  
+f1_macro: 0.2900768260736197  
+
+The accuracy on reducing using MLP and then performing KNN is less than that of performing KNN on the entire dataset because some information has been lost in dimensionality reduction.  
+The accuracy is slightly less (almost equal) to that of reduction via PCA. The slight difference might be due to dominating linear relationships in the dataset. (PCA is linear, so it might perform better in such datasets, whereas autoencoder would perform better where there are complex, non-linear relations.)  
+
 ### MLP Classification  
 
 The metrics obtained on classifying the reduced dataset using MLP are as follows:-  
 
-Accuracy: 27.910863509749305  
-Precision_micro: 27.910863509749305  
-Precision_macro: 24.12938766831329  
-Recall_micro: 27.910863509749305  
-Recall_macro: 24.884615673731957  
-f1_micro: 0.279108635097493  
-f1_macro: 0.24501183238520913  
+Accuracy: 28.668523676880227  
+Precision_micro: 28.668523676880227  
+Precision_macro: 25.304615134309927  
+Recall_micro: 28.668523676880227  
+Recall_macro: 25.770855976333536  
+f1_micro: 0.2866852367688023  
+f1_macro: 0.25535607522843085  
 
+The accuracy is higher than that obtained on performing KNN because in classification, the neural network can model nonlinear decision boundaries. It is also less sensitive to noise and more effecient for large datasets. KNN's random means initialization also causes an impact, which may decrease the accuracy.  

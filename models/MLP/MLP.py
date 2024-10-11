@@ -52,10 +52,9 @@ class MLP:
         self.weights = []
         self.biases = []
 
-        # Initialize weights with He or Xavier initialization
         self.weights.append(
             np.random.randn(self.n_input, self.n_neurons_per_layer[0])
-            * np.sqrt(2.0 / self.n_input)  # He initialization
+            * np.sqrt(2.0 / self.n_input)
         )
         self.biases.append(np.zeros((1, self.n_neurons_per_layer[0])))
 
@@ -64,13 +63,13 @@ class MLP:
                 np.random.randn(
                     self.n_neurons_per_layer[i - 1], self.n_neurons_per_layer[i]
                 )
-                * np.sqrt(2.0 / self.n_neurons_per_layer[i - 1])  # He initialization
+                * np.sqrt(2.0 / self.n_neurons_per_layer[i - 1])
             )
             self.biases.append(np.zeros((1, self.n_neurons_per_layer[i])))
 
         self.weights.append(
             np.random.randn(self.n_neurons_per_layer[-1], self.n_output)
-            * np.sqrt(1.0 / self.n_neurons_per_layer[-1])  # Xavier initialization
+            * np.sqrt(1.0 / self.n_neurons_per_layer[-1])
         )
         self.biases.append(np.zeros((1, self.n_output)))
 
@@ -128,15 +127,12 @@ class MLP:
         return z_norm
 
     def back_propagation(self, X, y):
-        m = y.shape[0]
+        m = X.shape[0]
         dz = self.a[-1] - y
-
         grads = []
-
         dw = np.dot(self.a[-2].T, dz) / m
         db = np.sum(dz, axis=0, keepdims=True) / m
         grads.append((dw, db))
-
         for i in reversed(range(self.n_hidden_layers)):
             dz = np.dot(dz, self.weights[i + 1].T) * self.activation_derivative(
                 self.a[i + 1], self.activation_functions[i]
@@ -144,7 +140,6 @@ class MLP:
             dw = np.dot(self.a[i].T, dz) / m
             db = np.sum(dz, axis=0, keepdims=True) / m
             grads.append((dw, db))
-
         return list(reversed(grads))
 
     def update_weights(self, grads):
@@ -472,16 +467,38 @@ class MLPClassifierMultiLabel:
                 grads = self.back_propagation(X_batch, y_batch)
                 self.update_weights(grads)
 
+            y_pred_train = self.predict(X_train)
+            correct_predictions_train = np.sum(np.all(y_pred_train == y_train, axis=1))
+            train_acc = (correct_predictions_train / y_train.shape[0]) * 100
+
             train_loss = self.binary_cross_entropy(
                 y_train, self.forward_propagation(X_train)
             )
             self.history["loss"].append(train_loss)
 
+            wandb.log(
+                {
+                    "train_loss": train_loss,
+                    "train_acc": train_acc,
+                }
+            )
+
             if X_val is not None:
                 val_loss = self.binary_cross_entropy(
                     y_val, self.forward_propagation(X_val)
                 )
+
+                y_pred_val = self.predict(X_val)
+                correct_predictions_val = np.sum(np.all(y_pred_val == y_val, axis=1))
+                val_acc = (correct_predictions_val / y_val.shape[0]) * 100
+
                 self.history["val_loss"].append(val_loss)
+                wandb.log(
+                    {
+                        "val_loss": val_loss,
+                        "val_acc": val_acc,
+                    }
+                )
                 print(
                     f"Epoch {epoch+1}/{self.epochs}, Train Loss: {train_loss:.4f}, Val Loss: {val_loss:.4f}"
                 )
