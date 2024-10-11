@@ -58,4 +58,99 @@ Layer 3 - Bias Gradients Check: Relative Difference = 2.3976598247221066e-08
 
 ### MULTI-LABEL CLASSIFICATION  
 
+The data has been preprocessed and stored in '../../data/interim/advertisement_processed.csv'.  
+
+Metrics obtained for the best model for multi-label classification are as follows:-  
+
+Accuracy: 4.0000  
+micro_precision: 1.0000  
+micro_recall: 0.0400  
+micro_f1: 0.0769  
+macro_precision: 0.5061  
+macro_recall: 0.3220  
+macro_f1: 0.3936  
+hamming_loss: 0.9600  
+
+### ANALYSIS  
+
+## MLP REGRESSION  
+
+### DATA PREPROCESSING  
+
+The statistics of the dataset are as follows:-  
+
+           CRIM          ZN      INDUS      CHAS       NOX        RM  ...        RAD         TAX    PTRATIO           B      LSTAT       MEDV
+mean   3.611874   11.211934  11.083992  0.069959  0.554695  6.284634  ...   9.549407  408.237154  18.455534  356.674032  12.715432  22.532806
+std    8.720192   23.388876   6.835896  0.255340  0.115878  0.702617  ...   8.707259  168.537116   2.164946   91.294864   7.155871   9.197104
+min    0.006320    0.000000   0.460000  0.000000  0.385000  3.561000  ...   1.000000  187.000000  12.600000    0.320000   1.730000   5.000000
+max   88.976200  100.000000  27.740000  1.000000  0.871000  8.780000  ...  24.000000  711.000000  22.000000  396.900000  37.970000  50.000000  
+
+The graphs for distributions of the attributes in the dataset have been plotted and saved in 'figures/housing'.  
+
+The graph for the distribution of the label 'MEDV' is as follows:-  
+![](figures/housing/MEDV_distribution.png)  
+
+The data has been processed and saved in '../../data/interim/HousingData_processed.csv'.  
+
+### HYPERPARAMETER TUNING  
+
+Link to wandb sweep - 'https://wandb.ai/rohanshridhar1-iiit-hyderabad/mlp_regression_hyperparameter_tuning/sweeps/d6lloofc?nw=nwuserrohanshridhar1'  
+
+All the metrics have been logged and reported in wandb.  
+The table has also been generated in wandb. The exported CSV file which lists the hyperparameters tested and their corresponding metrics is saved as 'hyperparameter_tuning_results.csv'.  
+
+The parameters for the best model have been stored in 'best_model_params_housing.txt'.  
+
+The parameters stored are as follows:-  
+optimizer: mini-batch  
+learning_rate: 0.001  
+n_neurons_per_layer: [16, 16]  
+activation_functions: ['tanh', 'tanh']    
+
+### EVALUATING THE MODEL  
+
+The metrics obtained on running the best model on the test dataset are as follows:-  
+
+Metrics: MSE: 12.839868463485518, MAE: 2.7657287508561064, RMSE: 3.583276219255992, R2: 0.32134181392399386  
+
+### MSE vs BCE  
+
+The plot for MSE vs epochs is as follows:-  
+![](figures/loss_vs_epochs(MSE).png)  
+
+The plot for BCE vs epochs is as follows:-  
+![](figures/loss_vs_epochs(BCE).png)  
+
+MSE = 0.22914248659916248  
+BCE: 0.6703372096098774  
+
+### ANALYSIS  
+
+## AUTOENCODERS  
+
+### AUTOENCODER + KNN  
+
+The dataset has been reduced to 6 dimensions (from PCA from previous assignment) and stored in '../data/interim/spotify_reduced_autoencoder.csv'.  
+
+Running the KNN model on the reduced dataset gives the following metrics:-  
+
+Accuracy: 21.395141519946513  
+Precision_micro: 21.395141519946513  
+Precision_macro: 19.041683508888404  
+Recall_micro: 21.395141519946513  
+Recall_macro: 19.05737717893824  
+f1_micro: 0.21395141519946512  
+f1_macro: 0.1904952711166461  
+
+### MLP Classification  
+
+The metrics obtained on classifying the reduced dataset using MLP are as follows:-  
+
+Accuracy: 27.910863509749305  
+Precision_micro: 27.910863509749305  
+Precision_macro: 24.12938766831329  
+Recall_micro: 27.910863509749305  
+Recall_macro: 24.884615673731957  
+f1_micro: 0.279108635097493  
+f1_macro: 0.24501183238520913  
 

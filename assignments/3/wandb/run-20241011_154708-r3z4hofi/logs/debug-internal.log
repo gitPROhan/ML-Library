@@ -1,0 +1,12 @@
+{"time":"2024-10-11T15:47:08.022430794+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T15:47:08.022457149+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_154708-r3z4hofi/logs/debug-core.log"}
+{"time":"2024-10-11T15:47:08.023957121+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T15:47:08.028545851+05:30","level":"INFO","msg":"created new stream","id":"r3z4hofi"}
+{"time":"2024-10-11T15:47:08.028583464+05:30","level":"INFO","msg":"stream: started","id":"r3z4hofi"}
+{"time":"2024-10-11T15:47:08.028666582+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"r3z4hofi"}}
+{"time":"2024-10-11T15:47:08.028610732+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"r3z4hofi"}}
+{"time":"2024-10-11T15:47:08.028663535+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"r3z4hofi"}}
+{"time":"2024-10-11T15:47:08.030323861+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": dial tcp: lookup api.wandb.ai on 127.0.0.53:53: server misbehaving"}
+{"time":"2024-10-11T15:47:10.091551159+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": dial tcp: lookup api.wandb.ai on 127.0.0.53:53: server misbehaving"}
+{"time":"2024-10-11T15:47:14.967861332+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": dial tcp: lookup api.wandb.ai on 127.0.0.53:53: server misbehaving"}
+{"time":"2024-10-11T15:47:19.999851204+05:30","level":"INFO","msg":"stream: closing","id":"r3z4hofi"}

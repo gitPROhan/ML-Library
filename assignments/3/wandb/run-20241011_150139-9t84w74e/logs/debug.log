@@ -1,0 +1,26 @@
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_setup.py:_flush():79] Configure stats pid to 37890
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_setup.py:_flush():79] Loading settings from /home/rohan/.config/wandb/settings
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_setup.py:_flush():79] Loading settings from /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/settings
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'assignments/3/a3.py', 'program_abspath': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py', 'program': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py'}
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_init.py:_log_setup():532] Logging user logs to /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_150139-9t84w74e/logs/debug.log
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_init.py:_log_setup():533] Logging internal logs to /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_150139-9t84w74e/logs/debug-internal.log
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_init.py:init():617] calling init triggers
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_init.py:init():667] starting backend
+2024-10-11 15:01:39,571 INFO    MainThread:37890 [wandb_init.py:init():671] sending inform_init request
+2024-10-11 15:01:39,572 INFO    MainThread:37890 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-11 15:01:39,572 INFO    MainThread:37890 [wandb_init.py:init():684] backend started and connected
+2024-10-11 15:01:39,574 INFO    MainThread:37890 [wandb_init.py:init():779] updated telemetry
+2024-10-11 15:01:39,577 INFO    MainThread:37890 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-11 15:01:40,052 INFO    MainThread:37890 [wandb_init.py:init():863] starting run threads in backend
+2024-10-11 15:01:40,124 INFO    MainThread:37890 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-11 15:01:40,125 INFO    MainThread:37890 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-11 15:01:40,125 INFO    MainThread:37890 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-11 15:01:40,125 INFO    MainThread:37890 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-11 15:01:40,126 INFO    MainThread:37890 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-11 15:01:46,874 WARNING MsgRouterThr:37890 [router.py:message_loop():77] message_loop has been closed

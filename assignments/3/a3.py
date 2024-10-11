@@ -39,6 +39,8 @@ spotify_dataset_path = "../../data/interim/spotify_normalized.csv"
 spotify_data = pd.read_csv(spotify_dataset_path)
 processed_spotify_dataset_path = "../../data/interim/spotify_reduced_autoencoder.csv"
 processed_spotify_data = pd.read_csv(processed_spotify_dataset_path)
+spotify_normalized_path = "../../data/interim/spotify_normalized.csv"
+spotify_normalized = pd.read_csv(spotify_normalized_path)
 
 MLP_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/MLP"))
 
@@ -227,6 +229,7 @@ def tune_hyperparameters_wine():
     wandb.agent(sweep_id, function=train_model_wine)
     save_params_wine(sweep_id)
 
+
 def analyze_hyperparameters_effects():
     print("Analysis done in wandb")
 
@@ -404,8 +407,14 @@ def perform_regression_housing(df):
     model.fit(X_train, y_train, X_val, y_val)
     y_pred = model.predict(X_test).reshape(-1, 1)
     # y_pred = scaler_y.inverse_transform(y_pred.reshape(-1, 1))
-    print("Test MSE:", np.mean((y_test - y_pred) ** 2))
-    model.gradient_check(X_test, y_test)
+    errors = y_test - y_pred
+    mse = np.mean(errors**2)
+    mae = np.mean(np.abs(errors))
+    rmse = np.sqrt(mse)
+    ss_total = np.sum((y_test - np.mean(y_test)) ** 2)
+    ss_residual = np.sum(errors**2)
+    r2 = 1 - (ss_residual / ss_total)
+    print(f"Metrics: MSE: {mse}, MAE: {mae}, RMSE: {rmse}, R2: {r2}")
 
 
 def train_model_housing():
@@ -574,9 +583,14 @@ def perform_regression_diabetes(df):
     )
 
     model_bce.fit(X_train, y_train, X_val, y_val)
-    y_pred_bce = model_mse.predict(X_test).reshape(-1, 1)
+    y_pred_bce = model_bce.predict(X_test).reshape(-1, 1)
     y_pred_thresholded_bce = (y_pred_bce >= 0.5).astype(int)
-    bce = np.mean((y_test - y_pred_bce) ** 2)
+    bce = -np.mean(
+        np.sum(
+            y_test * np.log(y_pred_bce) + (1 - y_test) * np.log(1 - y_pred_bce),
+            axis=1,
+        )
+    )
     print(f"BCE: {bce}")
     accuracy_bce = np.mean(y_pred_thresholded_bce == y_test) * 100
     print(f"Accuracy for BCE model: {accuracy_bce:.2f}%")
@@ -607,7 +621,7 @@ def autoencode_spotify(df):
         latent_size=latent_size,
         hidden_layers=[64, 32],
         learning_rate=0.01,
-        epochs=100,
+        epochs=500,
         batch_size=32,
     )
     autoencoder.fit(features, X_val=None)
@@ -653,19 +667,17 @@ def mlp_on_reduced(df):
     y_test_one_hot = encoder.transform(y_test.reshape(-1, 1))
     mlp = MLP(
         n_input=X_train.shape[1],
-        n_neurons_per_layer=[8],
+        n_neurons_per_layer=[64, 32],
         n_output=y_train_one_hot.shape[1],
-        learning_rate=0.1,
-        activation_functions=["relu", "relu"],
+        learning_rate=0.01,
+        activation_functions=["tanh", "tanh"],
         optimizer="mini-batch",
-        batch_size=16,
-        epochs=100,
+        batch_size=32,
+        epochs=500,
     )
     mlp.fit(X_train, y_train_one_hot, X_val, y_val_one_hot)
     y_pred_test = mlp.predict(X_test)
     y_pred_test = encoder.categories_[0][y_pred_test]
-    # print(y_test.shape)
-    # print(y_pred_test.shape)
     metrics_class = Metrics()
     metrics = metrics_class.calculate_metrics(y_test, y_pred_test)
     print("Accuracy:", metrics["accuracy"])
@@ -679,9 +691,9 @@ def mlp_on_reduced(df):
 
 if __name__ == "__main__":
     # analysis_and_preprocessing_wine()
-    classify_wine_data()
+    # classify_wine_data()
     # tune_hyperparameters_wine()
-    analyze_hyperparameters_effects()
+    # analyze_hyperparameters_effects()
     # analysis_and_preprocessing_advertisement(advertisement_data)
     # classify_advertisement_data()
     # analysis_and_preprocessing_housing(housing_data)
@@ -691,4 +703,4 @@ if __name__ == "__main__":
     # perform_regression_diabetes(processed_diabetes_data)
     # autoencode_spotify(spotify_data)
     # knn_on_reduced(processed_spotify_data)
-    # mlp_on_reduced(processed_spotify_data)
+    mlp_on_reduced(processed_spotify_data)

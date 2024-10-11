@@ -24,7 +24,7 @@ class AutoEncoder:
             + [latent_size]
             + list(reversed(hidden_layers)),
             n_output=input_size,
-            optimizer="sgd",
+            optimizer="mini-batch",
             task="regression",
             learning_rate=learning_rate,
             epochs=epochs,
