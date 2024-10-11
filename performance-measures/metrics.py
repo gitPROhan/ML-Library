@@ -1,5 +1,6 @@
 import numpy as np
 
+
 class Metrics:
     def calculate_metrics(self, y_true, y_pred):
         accuracy = self.accuracy(y_true, y_pred)

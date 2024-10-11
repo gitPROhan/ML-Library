@@ -1,0 +1,18 @@
+{"time":"2024-10-10T15:27:36.587674091+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T15:27:36.5876816+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_152736-o1242dxi/logs/debug-core.log"}
+{"time":"2024-10-10T15:27:36.59666003+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T15:27:36.599645874+05:30","level":"INFO","msg":"created new stream","id":"o1242dxi"}
+{"time":"2024-10-10T15:27:36.599679543+05:30","level":"INFO","msg":"stream: started","id":"o1242dxi"}
+{"time":"2024-10-10T15:27:36.599694567+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"o1242dxi"}}
+{"time":"2024-10-10T15:27:36.599691184+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"o1242dxi"}}
+{"time":"2024-10-10T15:27:36.599707992+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"o1242dxi"}}
+{"time":"2024-10-10T15:27:37.093336114+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T15:27:37.093885262+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T15:27:38.047750183+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T15:27:38.047797281+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T15:27:39.231623783+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T15:27:40.744365497+05:30","level":"INFO","msg":"stream: closing","id":"o1242dxi"}
+{"time":"2024-10-10T15:27:40.744377777+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"o1242dxi"}}
+{"time":"2024-10-10T15:27:40.744396189+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"o1242dxi"}}
+{"time":"2024-10-10T15:27:40.744452206+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"o1242dxi"}}
+{"time":"2024-10-10T15:27:40.74445696+05:30","level":"INFO","msg":"stream: closed","id":"o1242dxi"}

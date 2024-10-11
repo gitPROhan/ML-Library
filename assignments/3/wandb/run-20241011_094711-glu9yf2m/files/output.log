@@ -1,0 +1,34 @@
+/home/rohan/.local/lib/python3.10/site-packages/sklearn/preprocessing/_encoders.py:868: FutureWarning: `sparse` was renamed to `sparse_output` in version 1.2 and will be removed in 1.4. `sparse_output` is ignored unless you leave `sparse` to its default value.
+  warnings.warn(
+Epoch 1/200, Train Loss: 4.9275, Val Loss: 4.9195
+Epoch 2/200, Train Loss: 4.9119, Val Loss: 4.9042
+Epoch 3/200, Train Loss: 4.8975, Val Loss: 4.8902
+Epoch 4/200, Train Loss: 4.8842, Val Loss: 4.8772
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 673, in <module>
+    mlp_on_reduced(processed_spotify_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 653, in mlp_on_reduced
+    mlp.fit(X_train, y_train_one_hot, X_val, y_val_one_hot)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 208, in fit
+    val_pred = self.predict(X_val)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 260, in predict
+    output = self.forward_propagation(X)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 115, in forward_propagation
+    a_i = self.activation_function(z_i, self.activation_functions[i])
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 81, in activation_function
+    return np.tanh(z)
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 673, in <module>
+    mlp_on_reduced(processed_spotify_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 653, in mlp_on_reduced
+    mlp.fit(X_train, y_train_one_hot, X_val, y_val_one_hot)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 208, in fit
+    val_pred = self.predict(X_val)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 260, in predict
+    output = self.forward_propagation(X)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 115, in forward_propagation
+    a_i = self.activation_function(z_i, self.activation_functions[i])
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 81, in activation_function
+    return np.tanh(z)
+KeyboardInterrupt

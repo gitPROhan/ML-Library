@@ -1,0 +1,18 @@
+{"time":"2024-10-08T15:07:35.54185441+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T15:07:35.542127091+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_150735-bl863akb/logs/debug-core.log"}
+{"time":"2024-10-08T15:07:35.542375554+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T15:07:35.546132764+05:30","level":"INFO","msg":"created new stream","id":"bl863akb"}
+{"time":"2024-10-08T15:07:35.546764805+05:30","level":"INFO","msg":"stream: started","id":"bl863akb"}
+{"time":"2024-10-08T15:07:35.546833205+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"bl863akb"}}
+{"time":"2024-10-08T15:07:35.54683627+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"bl863akb"}}
+{"time":"2024-10-08T15:07:35.546860861+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"bl863akb"}}
+{"time":"2024-10-08T15:07:36.262751417+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T15:07:36.26346238+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T15:07:38.278942527+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T15:07:38.279021287+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T15:07:39.436415068+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T15:07:40.828737848+05:30","level":"INFO","msg":"stream: closing","id":"bl863akb"}
+{"time":"2024-10-08T15:07:40.828769228+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"bl863akb"}}
+{"time":"2024-10-08T15:07:40.828798363+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"bl863akb"}}
+{"time":"2024-10-08T15:07:40.828868212+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"bl863akb"}}
+{"time":"2024-10-08T15:07:40.828978373+05:30","level":"INFO","msg":"stream: closed","id":"bl863akb"}

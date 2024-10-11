@@ -1,0 +1,18 @@
+{"time":"2024-10-08T20:25:11.815919995+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T20:25:11.815966282+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_202511-hirj03bb/logs/debug-core.log"}
+{"time":"2024-10-08T20:25:11.82280725+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T20:25:11.830452302+05:30","level":"INFO","msg":"created new stream","id":"hirj03bb"}
+{"time":"2024-10-08T20:25:11.830510451+05:30","level":"INFO","msg":"stream: started","id":"hirj03bb"}
+{"time":"2024-10-08T20:25:11.830557179+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"hirj03bb"}}
+{"time":"2024-10-08T20:25:11.83062959+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"hirj03bb"}}
+{"time":"2024-10-08T20:25:11.830602309+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"hirj03bb"}}
+{"time":"2024-10-08T20:25:12.843900709+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T20:25:12.847129266+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T20:25:31.148979492+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T20:25:31.149112352+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T20:25:33.447761264+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T20:25:35.644606386+05:30","level":"INFO","msg":"stream: closing","id":"hirj03bb"}
+{"time":"2024-10-08T20:25:35.644645317+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"hirj03bb"}}
+{"time":"2024-10-08T20:25:35.644714051+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"hirj03bb"}}
+{"time":"2024-10-08T20:25:35.644739688+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"hirj03bb"}}
+{"time":"2024-10-08T20:25:35.644855585+05:30","level":"INFO","msg":"stream: closed","id":"hirj03bb"}

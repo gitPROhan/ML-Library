@@ -1,0 +1,225 @@
+/home/rohan/.local/lib/python3.10/site-packages/sklearn/preprocessing/_encoders.py:868: FutureWarning: `sparse` was renamed to `sparse_output` in version 1.2 and will be removed in 1.4. `sparse_output` is ignored unless you leave `sparse` to its default value.
+  warnings.warn(
+Epoch 1/200, Train Loss: 1.7579, Val Loss: 1.7680
+Epoch 2/200, Train Loss: 1.6616, Val Loss: 1.6812
+Epoch 3/200, Train Loss: 1.5880, Val Loss: 1.6152
+Epoch 4/200, Train Loss: 1.5301, Val Loss: 1.5634
+Epoch 5/200, Train Loss: 1.4830, Val Loss: 1.5215
+Epoch 6/200, Train Loss: 1.4438, Val Loss: 1.4864
+Epoch 7/200, Train Loss: 1.4101, Val Loss: 1.4562
+Epoch 8/200, Train Loss: 1.3807, Val Loss: 1.4295
+Epoch 9/200, Train Loss: 1.3546, Val Loss: 1.4055
+Epoch 10/200, Train Loss: 1.3311, Val Loss: 1.3835
+Epoch 11/200, Train Loss: 1.3097, Val Loss: 1.3632
+Epoch 12/200, Train Loss: 1.2900, Val Loss: 1.3443
+Epoch 13/200, Train Loss: 1.2718, Val Loss: 1.3264
+Epoch 14/200, Train Loss: 1.2549, Val Loss: 1.3094
+Epoch 15/200, Train Loss: 1.2390, Val Loss: 1.2934
+Epoch 16/200, Train Loss: 1.2242, Val Loss: 1.2780
+Epoch 17/200, Train Loss: 1.2103, Val Loss: 1.2633
+Epoch 18/200, Train Loss: 1.1971, Val Loss: 1.2492
+Epoch 19/200, Train Loss: 1.1847, Val Loss: 1.2357
+Epoch 20/200, Train Loss: 1.1730, Val Loss: 1.2227
+Epoch 21/200, Train Loss: 1.1619, Val Loss: 1.2102
+Epoch 22/200, Train Loss: 1.1514, Val Loss: 1.1982
+Epoch 23/200, Train Loss: 1.1414, Val Loss: 1.1866
+Epoch 24/200, Train Loss: 1.1319, Val Loss: 1.1755
+Epoch 25/200, Train Loss: 1.1228, Val Loss: 1.1647
+Epoch 26/200, Train Loss: 1.1143, Val Loss: 1.1544
+Epoch 27/200, Train Loss: 1.1061, Val Loss: 1.1444
+Epoch 28/200, Train Loss: 1.0983, Val Loss: 1.1348
+Epoch 29/200, Train Loss: 1.0909, Val Loss: 1.1255
+Epoch 30/200, Train Loss: 1.0838, Val Loss: 1.1166
+Epoch 31/200, Train Loss: 1.0770, Val Loss: 1.1080
+Epoch 32/200, Train Loss: 1.0706, Val Loss: 1.0997
+Epoch 33/200, Train Loss: 1.0644, Val Loss: 1.0917
+Epoch 34/200, Train Loss: 1.0585, Val Loss: 1.0840
+Epoch 35/200, Train Loss: 1.0529, Val Loss: 1.0765
+Epoch 36/200, Train Loss: 1.0475, Val Loss: 1.0694
+Epoch 37/200, Train Loss: 1.0423, Val Loss: 1.0625
+Epoch 38/200, Train Loss: 1.0374, Val Loss: 1.0558
+Epoch 39/200, Train Loss: 1.0326, Val Loss: 1.0493
+Epoch 40/200, Train Loss: 1.0281, Val Loss: 1.0431
+Epoch 41/200, Train Loss: 1.0237, Val Loss: 1.0371
+Epoch 42/200, Train Loss: 1.0195, Val Loss: 1.0313
+Epoch 43/200, Train Loss: 1.0154, Val Loss: 1.0257
+Epoch 44/200, Train Loss: 1.0115, Val Loss: 1.0203
+Epoch 45/200, Train Loss: 1.0077, Val Loss: 1.0151
+Epoch 46/200, Train Loss: 1.0041, Val Loss: 1.0101
+Epoch 47/200, Train Loss: 1.0006, Val Loss: 1.0052
+Epoch 48/200, Train Loss: 0.9973, Val Loss: 1.0005
+Epoch 49/200, Train Loss: 0.9940, Val Loss: 0.9959
+Epoch 50/200, Train Loss: 0.9909, Val Loss: 0.9915
+Epoch 51/200, Train Loss: 0.9878, Val Loss: 0.9872
+Epoch 52/200, Train Loss: 0.9849, Val Loss: 0.9831
+Epoch 53/200, Train Loss: 0.9820, Val Loss: 0.9791
+Epoch 54/200, Train Loss: 0.9792, Val Loss: 0.9752
+Epoch 55/200, Train Loss: 0.9766, Val Loss: 0.9714
+Epoch 56/200, Train Loss: 0.9740, Val Loss: 0.9678
+Epoch 57/200, Train Loss: 0.9714, Val Loss: 0.9642
+Epoch 58/200, Train Loss: 0.9690, Val Loss: 0.9608
+Epoch 59/200, Train Loss: 0.9666, Val Loss: 0.9575
+Epoch 60/200, Train Loss: 0.9643, Val Loss: 0.9543
+Epoch 61/200, Train Loss: 0.9620, Val Loss: 0.9512
+Epoch 62/200, Train Loss: 0.9598, Val Loss: 0.9481
+Epoch 63/200, Train Loss: 0.9577, Val Loss: 0.9452
+Epoch 64/200, Train Loss: 0.9556, Val Loss: 0.9423
+Epoch 65/200, Train Loss: 0.9536, Val Loss: 0.9396
+Epoch 66/200, Train Loss: 0.9516, Val Loss: 0.9369
+Epoch 67/200, Train Loss: 0.9497, Val Loss: 0.9343
+Epoch 68/200, Train Loss: 0.9478, Val Loss: 0.9317
+Epoch 69/200, Train Loss: 0.9460, Val Loss: 0.9293
+Epoch 70/200, Train Loss: 0.9442, Val Loss: 0.9269
+Epoch 71/200, Train Loss: 0.9424, Val Loss: 0.9246
+Epoch 72/200, Train Loss: 0.9407, Val Loss: 0.9223
+Epoch 73/200, Train Loss: 0.9390, Val Loss: 0.9201
+Epoch 74/200, Train Loss: 0.9374, Val Loss: 0.9180
+Epoch 75/200, Train Loss: 0.9358, Val Loss: 0.9159
+Epoch 76/200, Train Loss: 0.9342, Val Loss: 0.9139
+Epoch 77/200, Train Loss: 0.9326, Val Loss: 0.9119
+Epoch 78/200, Train Loss: 0.9311, Val Loss: 0.9100
+Epoch 79/200, Train Loss: 0.9297, Val Loss: 0.9081
+Epoch 80/200, Train Loss: 0.9282, Val Loss: 0.9063
+Epoch 81/200, Train Loss: 0.9268, Val Loss: 0.9045
+Epoch 82/200, Train Loss: 0.9254, Val Loss: 0.9028
+Epoch 83/200, Train Loss: 0.9240, Val Loss: 0.9012
+Epoch 84/200, Train Loss: 0.9227, Val Loss: 0.8995
+Epoch 85/200, Train Loss: 0.9213, Val Loss: 0.8979
+Epoch 86/200, Train Loss: 0.9200, Val Loss: 0.8964
+Epoch 87/200, Train Loss: 0.9188, Val Loss: 0.8949
+Epoch 88/200, Train Loss: 0.9175, Val Loss: 0.8934
+Epoch 89/200, Train Loss: 0.9163, Val Loss: 0.8920
+Epoch 90/200, Train Loss: 0.9150, Val Loss: 0.8906
+Epoch 91/200, Train Loss: 0.9139, Val Loss: 0.8893
+Epoch 92/200, Train Loss: 0.9127, Val Loss: 0.8880
+Epoch 93/200, Train Loss: 0.9115, Val Loss: 0.8867
+Epoch 94/200, Train Loss: 0.9104, Val Loss: 0.8854
+Epoch 95/200, Train Loss: 0.9093, Val Loss: 0.8842
+Epoch 96/200, Train Loss: 0.9082, Val Loss: 0.8830
+Epoch 97/200, Train Loss: 0.9071, Val Loss: 0.8819
+Epoch 98/200, Train Loss: 0.9060, Val Loss: 0.8807
+Epoch 99/200, Train Loss: 0.9049, Val Loss: 0.8796
+Epoch 100/200, Train Loss: 0.9039, Val Loss: 0.8785
+Epoch 101/200, Train Loss: 0.9029, Val Loss: 0.8775
+Epoch 102/200, Train Loss: 0.9018, Val Loss: 0.8765
+Epoch 103/200, Train Loss: 0.9008, Val Loss: 0.8755
+Epoch 104/200, Train Loss: 0.8998, Val Loss: 0.8745
+Epoch 105/200, Train Loss: 0.8989, Val Loss: 0.8736
+Epoch 106/200, Train Loss: 0.8979, Val Loss: 0.8726
+Epoch 107/200, Train Loss: 0.8969, Val Loss: 0.8717
+Epoch 108/200, Train Loss: 0.8960, Val Loss: 0.8708
+Epoch 109/200, Train Loss: 0.8951, Val Loss: 0.8700
+Epoch 110/200, Train Loss: 0.8941, Val Loss: 0.8691
+Epoch 111/200, Train Loss: 0.8932, Val Loss: 0.8683
+Epoch 112/200, Train Loss: 0.8923, Val Loss: 0.8675
+Epoch 113/200, Train Loss: 0.8914, Val Loss: 0.8667
+Epoch 114/200, Train Loss: 0.8906, Val Loss: 0.8660
+Epoch 115/200, Train Loss: 0.8897, Val Loss: 0.8652
+Epoch 116/200, Train Loss: 0.8888, Val Loss: 0.8645
+Epoch 117/200, Train Loss: 0.8880, Val Loss: 0.8638
+Epoch 118/200, Train Loss: 0.8871, Val Loss: 0.8631
+Epoch 119/200, Train Loss: 0.8863, Val Loss: 0.8624
+Epoch 120/200, Train Loss: 0.8855, Val Loss: 0.8617
+Epoch 121/200, Train Loss: 0.8846, Val Loss: 0.8611
+Epoch 122/200, Train Loss: 0.8838, Val Loss: 0.8604
+Epoch 123/200, Train Loss: 0.8830, Val Loss: 0.8598
+Epoch 124/200, Train Loss: 0.8822, Val Loss: 0.8592
+Epoch 125/200, Train Loss: 0.8814, Val Loss: 0.8586
+Epoch 126/200, Train Loss: 0.8806, Val Loss: 0.8580
+Epoch 127/200, Train Loss: 0.8799, Val Loss: 0.8575
+Epoch 128/200, Train Loss: 0.8791, Val Loss: 0.8569
+Epoch 129/200, Train Loss: 0.8783, Val Loss: 0.8564
+Epoch 130/200, Train Loss: 0.8776, Val Loss: 0.8558
+Epoch 131/200, Train Loss: 0.8768, Val Loss: 0.8553
+Epoch 132/200, Train Loss: 0.8761, Val Loss: 0.8548
+Epoch 133/200, Train Loss: 0.8753, Val Loss: 0.8543
+Epoch 134/200, Train Loss: 0.8746, Val Loss: 0.8538
+Epoch 135/200, Train Loss: 0.8739, Val Loss: 0.8534
+Epoch 136/200, Train Loss: 0.8731, Val Loss: 0.8529
+Epoch 137/200, Train Loss: 0.8724, Val Loss: 0.8524
+Epoch 138/200, Train Loss: 0.8717, Val Loss: 0.8520
+Epoch 139/200, Train Loss: 0.8710, Val Loss: 0.8515
+Epoch 140/200, Train Loss: 0.8703, Val Loss: 0.8511
+Epoch 141/200, Train Loss: 0.8696, Val Loss: 0.8507
+Epoch 142/200, Train Loss: 0.8689, Val Loss: 0.8503
+Epoch 143/200, Train Loss: 0.8682, Val Loss: 0.8499
+Epoch 144/200, Train Loss: 0.8675, Val Loss: 0.8495
+Epoch 145/200, Train Loss: 0.8668, Val Loss: 0.8491
+Epoch 146/200, Train Loss: 0.8661, Val Loss: 0.8487
+Epoch 147/200, Train Loss: 0.8655, Val Loss: 0.8484
+Epoch 148/200, Train Loss: 0.8648, Val Loss: 0.8480
+Epoch 149/200, Train Loss: 0.8641, Val Loss: 0.8477
+Epoch 150/200, Train Loss: 0.8635, Val Loss: 0.8473
+Epoch 151/200, Train Loss: 0.8628, Val Loss: 0.8470
+Epoch 152/200, Train Loss: 0.8621, Val Loss: 0.8467
+Epoch 153/200, Train Loss: 0.8615, Val Loss: 0.8463
+Epoch 154/200, Train Loss: 0.8608, Val Loss: 0.8460
+Epoch 155/200, Train Loss: 0.8602, Val Loss: 0.8457
+Epoch 156/200, Train Loss: 0.8595, Val Loss: 0.8454
+Epoch 157/200, Train Loss: 0.8589, Val Loss: 0.8451
+Epoch 158/200, Train Loss: 0.8583, Val Loss: 0.8448
+Epoch 159/200, Train Loss: 0.8576, Val Loss: 0.8445
+Epoch 160/200, Train Loss: 0.8570, Val Loss: 0.8443
+Epoch 161/200, Train Loss: 0.8564, Val Loss: 0.8440
+Epoch 162/200, Train Loss: 0.8558, Val Loss: 0.8437
+Epoch 163/200, Train Loss: 0.8551, Val Loss: 0.8435
+Epoch 164/200, Train Loss: 0.8545, Val Loss: 0.8432
+Epoch 165/200, Train Loss: 0.8539, Val Loss: 0.8429
+Epoch 166/200, Train Loss: 0.8533, Val Loss: 0.8427
+Epoch 167/200, Train Loss: 0.8527, Val Loss: 0.8425
+Epoch 168/200, Train Loss: 0.8521, Val Loss: 0.8422
+Epoch 169/200, Train Loss: 0.8515, Val Loss: 0.8420
+Epoch 170/200, Train Loss: 0.8509, Val Loss: 0.8418
+Epoch 171/200, Train Loss: 0.8503, Val Loss: 0.8415
+Epoch 172/200, Train Loss: 0.8497, Val Loss: 0.8413
+Epoch 173/200, Train Loss: 0.8491, Val Loss: 0.8411
+Epoch 174/200, Train Loss: 0.8485, Val Loss: 0.8409
+Epoch 175/200, Train Loss: 0.8479, Val Loss: 0.8407
+Epoch 176/200, Train Loss: 0.8473, Val Loss: 0.8405
+Epoch 177/200, Train Loss: 0.8467, Val Loss: 0.8403
+Epoch 178/200, Train Loss: 0.8461, Val Loss: 0.8401
+Epoch 179/200, Train Loss: 0.8455, Val Loss: 0.8399
+Epoch 180/200, Train Loss: 0.8450, Val Loss: 0.8397
+Epoch 181/200, Train Loss: 0.8444, Val Loss: 0.8396
+Epoch 182/200, Train Loss: 0.8438, Val Loss: 0.8394
+Epoch 183/200, Train Loss: 0.8432, Val Loss: 0.8392
+Epoch 184/200, Train Loss: 0.8427, Val Loss: 0.8390
+Epoch 185/200, Train Loss: 0.8421, Val Loss: 0.8389
+Epoch 186/200, Train Loss: 0.8415, Val Loss: 0.8387
+Epoch 187/200, Train Loss: 0.8409, Val Loss: 0.8386
+Epoch 188/200, Train Loss: 0.8404, Val Loss: 0.8384
+Epoch 189/200, Train Loss: 0.8398, Val Loss: 0.8382
+Epoch 190/200, Train Loss: 0.8393, Val Loss: 0.8381
+Epoch 191/200, Train Loss: 0.8387, Val Loss: 0.8379
+Epoch 192/200, Train Loss: 0.8381, Val Loss: 0.8378
+Epoch 193/200, Train Loss: 0.8376, Val Loss: 0.8377
+Epoch 194/200, Train Loss: 0.8370, Val Loss: 0.8375
+Epoch 195/200, Train Loss: 0.8365, Val Loss: 0.8374
+Epoch 196/200, Train Loss: 0.8359, Val Loss: 0.8373
+Epoch 197/200, Train Loss: 0.8354, Val Loss: 0.8371
+Epoch 198/200, Train Loss: 0.8348, Val Loss: 0.8370
+Epoch 199/200, Train Loss: 0.8343, Val Loss: 0.8369
+Epoch 200/200, Train Loss: 0.8337, Val Loss: 0.8368
+Accuracy : 55.65
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 471, in <module>
+    gradient_check()
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 146, in gradient_check
+    mlp.gradient_check(X_train, y_train)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 270, in gradient_check
+    self.forward_propagation(X)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 111, in forward_propagation
+    z_i = np.dot(self.a[-1], self.weights[i]) + self.biases[i]
+  File "<__array_function__ internals>", line 200, in dot
+ValueError: shapes (5,5) and (10,5) not aligned: 5 (dim 1) != 10 (dim 0)
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 471, in <module>
+    gradient_check()
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 146, in gradient_check
+    mlp.gradient_check(X_train, y_train)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 270, in gradient_check
+    self.forward_propagation(X)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 111, in forward_propagation
+    z_i = np.dot(self.a[-1], self.weights[i]) + self.biases[i]
+  File "<__array_function__ internals>", line 200, in dot
+ValueError: shapes (5,5) and (10,5) not aligned: 5 (dim 1) != 10 (dim 0)

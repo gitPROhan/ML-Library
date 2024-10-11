@@ -1,0 +1,18 @@
+{"time":"2024-10-08T19:21:23.331328347+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T19:21:23.331360489+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_192123-vwtzpito/logs/debug-core.log"}
+{"time":"2024-10-08T19:21:23.349519884+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T19:21:23.355706527+05:30","level":"INFO","msg":"created new stream","id":"vwtzpito"}
+{"time":"2024-10-08T19:21:23.355756654+05:30","level":"INFO","msg":"stream: started","id":"vwtzpito"}
+{"time":"2024-10-08T19:21:23.355817152+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"vwtzpito"}}
+{"time":"2024-10-08T19:21:23.355859683+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"vwtzpito"}}
+{"time":"2024-10-08T19:21:23.355834287+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"vwtzpito"}}
+{"time":"2024-10-08T19:21:23.9359862+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T19:21:23.937720843+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T19:21:26.319208681+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T19:21:26.319346033+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T19:21:27.616633947+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T19:21:29.19838001+05:30","level":"INFO","msg":"stream: closing","id":"vwtzpito"}
+{"time":"2024-10-08T19:21:29.198424854+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"vwtzpito"}}
+{"time":"2024-10-08T19:21:29.198472054+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"vwtzpito"}}
+{"time":"2024-10-08T19:21:29.198470538+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"vwtzpito"}}
+{"time":"2024-10-08T19:21:29.198650212+05:30","level":"INFO","msg":"stream: closed","id":"vwtzpito"}

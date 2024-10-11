@@ -1,0 +1,36 @@
+/home/rohan/.local/lib/python3.10/site-packages/sklearn/preprocessing/_encoders.py:868: FutureWarning: `sparse` was renamed to `sparse_output` in version 1.2 and will be removed in 1.4. `sparse_output` is ignored unless you leave `sparse` to its default value.
+  warnings.warn(
+Epoch 1/100, Train Loss: 3.9645, Val Loss: 3.9527
+Epoch 2/100, Train Loss: 3.9104, Val Loss: 3.9007
+Epoch 3/100, Train Loss: 3.8986, Val Loss: 3.8849
+Epoch 4/100, Train Loss: 3.9078, Val Loss: 3.8997
+Epoch 5/100, Train Loss: 3.9147, Val Loss: 3.9053
+Epoch 6/100, Train Loss: 3.8906, Val Loss: 3.8775
+Epoch 7/100, Train Loss: 3.8911, Val Loss: 3.8794
+Epoch 8/100, Train Loss: 3.8927, Val Loss: 3.8794
+Epoch 9/100, Train Loss: 3.8939, Val Loss: 3.8825
+Epoch 10/100, Train Loss: 3.8997, Val Loss: 3.8866
+Epoch 11/100, Train Loss: 3.8987, Val Loss: 3.8864
+Epoch 12/100, Train Loss: 3.9058, Val Loss: 3.8954
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 674, in <module>
+    mlp_on_reduced(processed_spotify_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 654, in mlp_on_reduced
+    mlp.fit(X_train, y_train_one_hot, X_val, y_val_one_hot)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 181, in fit
+    grads = self.back_propagation(X_batch, y_batch)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 144, in back_propagation
+    dw = np.dot(self.a[i].T, dz) / m
+  File "<__array_function__ internals>", line 200, in dot
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 674, in <module>
+    mlp_on_reduced(processed_spotify_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 654, in mlp_on_reduced
+    mlp.fit(X_train, y_train_one_hot, X_val, y_val_one_hot)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 181, in fit
+    grads = self.back_propagation(X_batch, y_batch)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 144, in back_propagation
+    dw = np.dot(self.a[i].T, dz) / m
+  File "<__array_function__ internals>", line 200, in dot
+KeyboardInterrupt

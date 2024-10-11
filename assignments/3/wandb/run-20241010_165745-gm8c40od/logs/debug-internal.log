@@ -1,0 +1,18 @@
+{"time":"2024-10-10T16:57:45.226509004+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T16:57:45.226525287+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_165745-gm8c40od/logs/debug-core.log"}
+{"time":"2024-10-10T16:57:45.233565882+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T16:57:45.235382351+05:30","level":"INFO","msg":"created new stream","id":"gm8c40od"}
+{"time":"2024-10-10T16:57:45.235396705+05:30","level":"INFO","msg":"stream: started","id":"gm8c40od"}
+{"time":"2024-10-10T16:57:45.235411346+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"gm8c40od"}}
+{"time":"2024-10-10T16:57:45.23543821+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"gm8c40od"}}
+{"time":"2024-10-10T16:57:45.23543368+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"gm8c40od"}}
+{"time":"2024-10-10T16:57:45.611236075+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T16:57:45.611622638+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T16:57:46.720879102+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T16:57:46.72092093+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T16:57:47.921365146+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T16:57:49.44687925+05:30","level":"INFO","msg":"stream: closing","id":"gm8c40od"}
+{"time":"2024-10-10T16:57:49.446903046+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"gm8c40od"}}
+{"time":"2024-10-10T16:57:49.446936228+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"gm8c40od"}}
+{"time":"2024-10-10T16:57:49.446959115+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"gm8c40od"}}
+{"time":"2024-10-10T16:57:49.447012063+05:30","level":"INFO","msg":"stream: closed","id":"gm8c40od"}

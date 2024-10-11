@@ -1,0 +1,18 @@
+{"time":"2024-10-08T15:07:47.544800758+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T15:07:47.544851738+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_150747-ttmoempx/logs/debug-core.log"}
+{"time":"2024-10-08T15:07:47.54509933+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T15:07:47.548827899+05:30","level":"INFO","msg":"created new stream","id":"ttmoempx"}
+{"time":"2024-10-08T15:07:47.548886492+05:30","level":"INFO","msg":"stream: started","id":"ttmoempx"}
+{"time":"2024-10-08T15:07:47.548911759+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ttmoempx"}}
+{"time":"2024-10-08T15:07:47.548948221+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ttmoempx"}}
+{"time":"2024-10-08T15:07:47.548957431+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ttmoempx"}}
+{"time":"2024-10-08T15:07:48.188825414+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T15:07:48.189258096+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T15:07:51.391098008+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T15:07:51.39119341+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T15:07:52.731817809+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T15:07:54.224534963+05:30","level":"INFO","msg":"stream: closing","id":"ttmoempx"}
+{"time":"2024-10-08T15:07:54.224587131+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ttmoempx"}}
+{"time":"2024-10-08T15:07:54.2246501+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ttmoempx"}}
+{"time":"2024-10-08T15:07:54.224714887+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ttmoempx"}}
+{"time":"2024-10-08T15:07:54.225206105+05:30","level":"INFO","msg":"stream: closed","id":"ttmoempx"}

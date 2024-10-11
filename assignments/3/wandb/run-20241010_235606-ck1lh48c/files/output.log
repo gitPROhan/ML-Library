@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 547, in <module>
+    perform_regression_housing(processed_housing_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 394, in perform_regression_housing
+    model.fit(X_train, y_train, X_val, y_val)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 223, in fit
+    "val_acc": val_acc,
+UnboundLocalError: local variable 'val_acc' referenced before assignment
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 547, in <module>
+    perform_regression_housing(processed_housing_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 394, in perform_regression_housing
+    model.fit(X_train, y_train, X_val, y_val)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 223, in fit
+    "val_acc": val_acc,
+UnboundLocalError: local variable 'val_acc' referenced before assignment

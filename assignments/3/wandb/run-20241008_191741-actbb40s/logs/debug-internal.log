@@ -1,0 +1,18 @@
+{"time":"2024-10-08T19:17:41.746277092+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T19:17:41.74635618+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_191741-actbb40s/logs/debug-core.log"}
+{"time":"2024-10-08T19:17:41.756655087+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T19:17:41.762568091+05:30","level":"INFO","msg":"created new stream","id":"actbb40s"}
+{"time":"2024-10-08T19:17:41.762620897+05:30","level":"INFO","msg":"stream: started","id":"actbb40s"}
+{"time":"2024-10-08T19:17:41.762670747+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"actbb40s"}}
+{"time":"2024-10-08T19:17:41.762694715+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"actbb40s"}}
+{"time":"2024-10-08T19:17:41.762688274+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"actbb40s"}}
+{"time":"2024-10-08T19:17:42.27331062+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T19:17:42.276485152+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T19:18:01.797608497+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T19:18:01.797720659+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T19:18:03.218978319+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T19:18:04.626771826+05:30","level":"INFO","msg":"stream: closing","id":"actbb40s"}
+{"time":"2024-10-08T19:18:04.62679731+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"actbb40s"}}
+{"time":"2024-10-08T19:18:04.626847161+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"actbb40s"}}
+{"time":"2024-10-08T19:18:04.62684534+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"actbb40s"}}
+{"time":"2024-10-08T19:18:04.626982736+05:30","level":"INFO","msg":"stream: closed","id":"actbb40s"}

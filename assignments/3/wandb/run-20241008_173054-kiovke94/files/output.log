@@ -1,0 +1,3 @@
+Create sweep with ID: sehkfxmd
+Sweep URL: https://wandb.ai/rohanshridhar1-iiit-hyderabad/mlp_hyperparameter_tuning/sweeps/sehkfxmd
+[34m[1mwandb[0m: [33mWARNING[0m Calling wandb.login() after wandb.init() has no effect.

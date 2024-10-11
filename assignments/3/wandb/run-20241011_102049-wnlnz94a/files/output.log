@@ -1,0 +1,10 @@
+/home/rohan/.local/lib/python3.10/site-packages/sklearn/preprocessing/_encoders.py:868: FutureWarning: `sparse` was renamed to `sparse_output` in version 1.2 and will be removed in 1.4. `sparse_output` is ignored unless you leave `sparse` to its default value.
+  warnings.warn(
+Epoch 1/1, Train Loss: 3.8085, Val Loss: 3.8004
+Accuracy: 10.406685236768801
+Precision_micro: 10.406685236768801
+Precision_macro: 5.710579990130218
+Recall_micro: 10.406685236768801
+Recall_macro: 8.910226861359236
+f1_micro: 0.10406685236768802
+f1_macro: 0.06960294837191602

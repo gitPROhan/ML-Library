@@ -1,0 +1,68 @@
+2024-10-08 18:06:05,753 INFO    MainThread:19858 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-08 18:06:05,754 INFO    MainThread:19858 [wandb_setup.py:_flush():79] Configure stats pid to 19858
+2024-10-08 18:06:05,754 INFO    MainThread:19858 [wandb_setup.py:_flush():79] Loading settings from /home/rohan/.config/wandb/settings
+2024-10-08 18:06:05,754 INFO    MainThread:19858 [wandb_setup.py:_flush():79] Loading settings from /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/settings
+2024-10-08 18:06:05,754 INFO    MainThread:19858 [wandb_setup.py:_flush():79] Loading settings from environment variables: {}
+2024-10-08 18:06:05,754 INFO    MainThread:19858 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-08 18:06:05,754 INFO    MainThread:19858 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'assignments/3/a3.py', 'program_abspath': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py', 'program': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py'}
+2024-10-08 18:06:05,754 INFO    MainThread:19858 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-08 18:06:05,754 INFO    MainThread:19858 [wandb_init.py:_log_setup():532] Logging user logs to /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_180605-nh3xj1k1/logs/debug.log
+2024-10-08 18:06:05,754 INFO    MainThread:19858 [wandb_init.py:_log_setup():533] Logging internal logs to /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_180605-nh3xj1k1/logs/debug-internal.log
+2024-10-08 18:06:05,754 INFO    MainThread:19858 [wandb_init.py:init():617] calling init triggers
+2024-10-08 18:06:05,754 INFO    MainThread:19858 [wandb_init.py:init():624] wandb.init called with sweep_config: {}
+config: {}
+2024-10-08 18:06:05,754 INFO    MainThread:19858 [wandb_init.py:init():667] starting backend
+2024-10-08 18:06:05,754 INFO    MainThread:19858 [wandb_init.py:init():671] sending inform_init request
+2024-10-08 18:06:05,759 INFO    MainThread:19858 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-08 18:06:05,760 INFO    MainThread:19858 [wandb_init.py:init():684] backend started and connected
+2024-10-08 18:06:05,769 INFO    MainThread:19858 [wandb_init.py:init():779] updated telemetry
+2024-10-08 18:06:05,775 INFO    MainThread:19858 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-08 18:06:06,378 INFO    MainThread:19858 [wandb_init.py:init():863] starting run threads in backend
+2024-10-08 18:06:06,620 INFO    MainThread:19858 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-08 18:06:06,620 INFO    MainThread:19858 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-08 18:06:06,621 INFO    MainThread:19858 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-08 18:06:06,621 INFO    MainThread:19858 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-08 18:06:06,624 INFO    MainThread:19858 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-08 18:06:07,286 INFO    MainThread:19858 [pyagent.py:run():322] Starting sweep agent: entity=None, project=None, count=None
+2024-10-08 18:06:08,312 WARNING MsgRouterThr:19858 [router.py:message_loop():77] message_loop has been closed
+2024-10-08 18:06:11,282 INFO    Thread-4 (_run_job):19858 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-08 18:06:11,282 INFO    Thread-4 (_run_job):19858 [wandb_setup.py:_flush():79] Configure stats pid to 19858
+2024-10-08 18:06:11,282 INFO    Thread-4 (_run_job):19858 [wandb_setup.py:_flush():79] Loading settings from /home/rohan/.config/wandb/settings
+2024-10-08 18:06:11,282 INFO    Thread-4 (_run_job):19858 [wandb_setup.py:_flush():79] Loading settings from /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/settings
+2024-10-08 18:06:11,283 INFO    Thread-4 (_run_job):19858 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_classification_hyperparameter_tuning', 'entity': 'rohanshridhar1-iiit-hyderabad', 'root_dir': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3', 'sweep_id': 'v9qk862e', 'run_id': 'kobi463d', 'sweep_param_path': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/sweep-v9qk862e/config-kobi463d.yaml'}
+2024-10-08 18:06:11,283 INFO    Thread-4 (_run_job):19858 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-08 18:06:11,283 INFO    Thread-4 (_run_job):19858 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'assignments/3/a3.py', 'program_abspath': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py', 'program': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py'}
+2024-10-08 18:06:11,283 INFO    Thread-4 (_run_job):19858 [wandb_init.py:_log_setup():532] Logging user logs to /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_180611-kobi463d/logs/debug.log
+2024-10-08 18:06:11,283 INFO    Thread-4 (_run_job):19858 [wandb_init.py:_log_setup():533] Logging internal logs to /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_180611-kobi463d/logs/debug-internal.log
+2024-10-08 18:06:11,284 INFO    Thread-4 (_run_job):19858 [wandb_init.py:init():617] calling init triggers
+2024-10-08 18:06:11,284 INFO    Thread-4 (_run_job):19858 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_functions': 'sigmoid', 'learning_rate': 0.01, 'n_neurons_per_layer': [32, 64], 'optimizer': 'sgd'}
+config: {}
+2024-10-08 18:06:11,284 INFO    Thread-4 (_run_job):19858 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-08 18:06:11,284 ERROR   Thread-4 (_run_job):19858 [wandb_init.py:init():1262] error in wandb.init()
+Traceback (most recent call last):
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 1252, in init
+    return wi.init()
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 663, in init
+    with telemetry.context() as tel:
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/telemetry.py", line 42, in __exit__
+    self._run._telemetry_callback(self._obj)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 806, in _telemetry_callback
+    self._telemetry_flush()
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 819, in _telemetry_flush
+    self._backend.interface._publish_telemetry(self._telemetry_obj)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 101, in _publish_telemetry
+    self._publish(rec)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 51, in _publish
+    self._sock_client.send_record_publish(record)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/sock_client.py", line 225, in send_record_publish
+    self.send_server_request(server_req)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/sock_client.py", line 157, in send_server_request
+    self._send_message(msg)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/sock_client.py", line 154, in _send_message
+    self._sendall_with_error_handle(header + data)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/sock_client.py", line 132, in _sendall_with_error_handle
+    sent = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2024-10-08 18:06:11,687 INFO    Thread-4 (_run_job):19858 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/nh3xj1k1
+2024-10-08 18:06:14,451 INFO    Thread-6 (_run_job):19858 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/nh3xj1k1
+2024-10-08 18:06:24,897 INFO    Thread-7 (_run_job):19858 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/nh3xj1k1

@@ -1,0 +1,76 @@
+/home/rohan/.local/lib/python3.10/site-packages/sklearn/preprocessing/_encoders.py:868: FutureWarning: `sparse` was renamed to `sparse_output` in version 1.2 and will be removed in 1.4. `sparse_output` is ignored unless you leave `sparse` to its default value.
+  warnings.warn(
+Epoch 1/200, Train Loss: 1.2010, Val Loss: 1.0330
+Epoch 2/200, Train Loss: 1.1925, Val Loss: 1.0081
+Epoch 3/200, Train Loss: 1.0218, Val Loss: 0.9997
+Epoch 4/200, Train Loss: 0.9826, Val Loss: 0.8447
+Epoch 5/200, Train Loss: 0.9636, Val Loss: 0.8459
+Epoch 6/200, Train Loss: 0.9195, Val Loss: 0.8547
+Epoch 7/200, Train Loss: 0.9833, Val Loss: 0.8000
+Epoch 8/200, Train Loss: 0.9343, Val Loss: 0.8296
+Epoch 9/200, Train Loss: 0.8809, Val Loss: 0.8689
+Epoch 10/200, Train Loss: 0.8719, Val Loss: 0.8380
+Epoch 11/200, Train Loss: 0.9642, Val Loss: 0.9873
+Epoch 12/200, Train Loss: 0.8588, Val Loss: 0.9292
+Epoch 13/200, Train Loss: 0.9154, Val Loss: 0.9240
+Epoch 14/200, Train Loss: 0.8955, Val Loss: 0.9258
+Epoch 15/200, Train Loss: 0.8417, Val Loss: 0.9634
+Epoch 16/200, Train Loss: 0.8585, Val Loss: 0.9194
+Epoch 17/200, Train Loss: 0.8320, Val Loss: 0.9355
+Epoch 18/200, Train Loss: 0.8406, Val Loss: 0.9548
+Epoch 19/200, Train Loss: 0.8386, Val Loss: 0.9899
+Epoch 20/200, Train Loss: 0.8858, Val Loss: 1.1413
+Epoch 21/200, Train Loss: 0.8443, Val Loss: 1.0472
+Epoch 22/200, Train Loss: 0.8153, Val Loss: 0.9502
+Epoch 23/200, Train Loss: 0.8636, Val Loss: 1.0157
+Epoch 24/200, Train Loss: 0.8206, Val Loss: 1.0518
+Epoch 25/200, Train Loss: 0.7983, Val Loss: 1.0088
+Epoch 26/200, Train Loss: 0.8502, Val Loss: 0.9768
+Epoch 27/200, Train Loss: 0.7663, Val Loss: 1.0557
+Epoch 28/200, Train Loss: 0.7872, Val Loss: 1.1272
+Epoch 29/200, Train Loss: 0.8009, Val Loss: 0.9295
+Epoch 30/200, Train Loss: 0.7561, Val Loss: 1.0142
+Epoch 31/200, Train Loss: 0.7485, Val Loss: 1.0060
+Epoch 32/200, Train Loss: 0.7966, Val Loss: 1.2108
+Epoch 33/200, Train Loss: 0.7761, Val Loss: 1.0590
+Epoch 34/200, Train Loss: 0.8296, Val Loss: 0.9463
+Epoch 35/200, Train Loss: 0.7621, Val Loss: 1.1131
+Epoch 36/200, Train Loss: 0.7511, Val Loss: 1.2702
+Epoch 37/200, Train Loss: 0.7265, Val Loss: 1.0461
+Epoch 38/200, Train Loss: 0.8921, Val Loss: 1.2720
+Epoch 39/200, Train Loss: 0.8698, Val Loss: 0.9939
+Epoch 40/200, Train Loss: 0.8610, Val Loss: 1.1118
+Epoch 41/200, Train Loss: 0.8446, Val Loss: 1.1753
+Epoch 42/200, Train Loss: 0.7863, Val Loss: 1.0585
+Epoch 43/200, Train Loss: 0.7412, Val Loss: 1.1240
+Epoch 44/200, Train Loss: 0.8040, Val Loss: 0.9866
+Epoch 45/200, Train Loss: 0.8166, Val Loss: 1.0784
+Epoch 46/200, Train Loss: 0.9242, Val Loss: 1.1178
+Epoch 47/200, Train Loss: 0.7347, Val Loss: 1.3904
+Epoch 48/200, Train Loss: 0.7530, Val Loss: 1.3267
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 209, in <module>
+    classify_wine_data()
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 110, in classify_wine_data
+    mlp.fit(X_train, y_train_one_hot, X_val, y_val_one_hot)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 139, in fit
+    grads = self.back_propagation(X_batch, y_batch)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 98, in back_propagation
+    db = np.sum(dz, axis=0, keepdims=True) / m
+  File "<__array_function__ internals>", line 180, in sum
+  File "/home/rohan/.local/lib/python3.10/site-packages/numpy/core/fromnumeric.py", line 2183, in _sum_dispatcher
+    def _sum_dispatcher(a, axis=None, dtype=None, out=None, keepdims=None,
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 209, in <module>
+    classify_wine_data()
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 110, in classify_wine_data
+    mlp.fit(X_train, y_train_one_hot, X_val, y_val_one_hot)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 139, in fit
+    grads = self.back_propagation(X_batch, y_batch)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 98, in back_propagation
+    db = np.sum(dz, axis=0, keepdims=True) / m
+  File "<__array_function__ internals>", line 180, in sum
+  File "/home/rohan/.local/lib/python3.10/site-packages/numpy/core/fromnumeric.py", line 2183, in _sum_dispatcher
+    def _sum_dispatcher(a, axis=None, dtype=None, out=None, keepdims=None,
+KeyboardInterrupt

@@ -1,0 +1,18 @@
+{"time":"2024-10-08T15:06:28.951142213+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T15:06:28.951184802+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_150628-cfbqetx1/logs/debug-core.log"}
+{"time":"2024-10-08T15:06:28.951437495+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T15:06:28.95473287+05:30","level":"INFO","msg":"created new stream","id":"cfbqetx1"}
+{"time":"2024-10-08T15:06:28.954791567+05:30","level":"INFO","msg":"stream: started","id":"cfbqetx1"}
+{"time":"2024-10-08T15:06:28.954833117+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"cfbqetx1"}}
+{"time":"2024-10-08T15:06:28.954873702+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"cfbqetx1"}}
+{"time":"2024-10-08T15:06:28.954817133+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"cfbqetx1"}}
+{"time":"2024-10-08T15:06:29.434321245+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T15:06:29.434785234+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T15:06:31.376171015+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T15:06:31.376321127+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T15:06:32.540645109+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T15:06:34.001789053+05:30","level":"INFO","msg":"stream: closing","id":"cfbqetx1"}
+{"time":"2024-10-08T15:06:34.00183315+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"cfbqetx1"}}
+{"time":"2024-10-08T15:06:34.001872336+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"cfbqetx1"}}
+{"time":"2024-10-08T15:06:34.001932326+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"cfbqetx1"}}
+{"time":"2024-10-08T15:06:34.00220327+05:30","level":"INFO","msg":"stream: closed","id":"cfbqetx1"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-10T15:31:45.801443522+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T15:31:45.801456012+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_153145-1bgmpvsd/logs/debug-core.log"}
+{"time":"2024-10-10T15:31:45.893871094+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T15:31:45.898906432+05:30","level":"INFO","msg":"created new stream","id":"1bgmpvsd"}
+{"time":"2024-10-10T15:31:45.898925998+05:30","level":"INFO","msg":"stream: started","id":"1bgmpvsd"}
+{"time":"2024-10-10T15:31:45.898949531+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"1bgmpvsd"}}
+{"time":"2024-10-10T15:31:45.898965717+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"1bgmpvsd"}}
+{"time":"2024-10-10T15:31:45.898987126+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"1bgmpvsd"}}
+{"time":"2024-10-10T15:31:46.317216483+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T15:31:46.318067204+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T15:31:47.624437413+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T15:31:47.624740795+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T15:31:48.803412763+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T15:31:50.322991027+05:30","level":"INFO","msg":"stream: closing","id":"1bgmpvsd"}
+{"time":"2024-10-10T15:31:50.323003442+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"1bgmpvsd"}}
+{"time":"2024-10-10T15:31:50.323022564+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"1bgmpvsd"}}
+{"time":"2024-10-10T15:31:50.32304815+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"1bgmpvsd"}}
+{"time":"2024-10-10T15:31:50.323075569+05:30","level":"INFO","msg":"stream: closed","id":"1bgmpvsd"}

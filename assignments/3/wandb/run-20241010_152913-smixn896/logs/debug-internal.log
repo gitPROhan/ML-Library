@@ -1,0 +1,18 @@
+{"time":"2024-10-10T15:29:13.251215732+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T15:29:13.251229681+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_152913-smixn896/logs/debug-core.log"}
+{"time":"2024-10-10T15:29:13.266424296+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T15:29:13.269140466+05:30","level":"INFO","msg":"created new stream","id":"smixn896"}
+{"time":"2024-10-10T15:29:13.269167538+05:30","level":"INFO","msg":"stream: started","id":"smixn896"}
+{"time":"2024-10-10T15:29:13.269174282+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"smixn896"}}
+{"time":"2024-10-10T15:29:13.269216997+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"smixn896"}}
+{"time":"2024-10-10T15:29:13.269179954+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"smixn896"}}
+{"time":"2024-10-10T15:29:13.63985735+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T15:29:13.640547368+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T15:29:14.477059083+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T15:29:14.47741008+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T15:29:15.692554559+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T15:29:17.20819431+05:30","level":"INFO","msg":"stream: closing","id":"smixn896"}
+{"time":"2024-10-10T15:29:17.208211834+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"smixn896"}}
+{"time":"2024-10-10T15:29:17.208229731+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"smixn896"}}
+{"time":"2024-10-10T15:29:17.208229866+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"smixn896"}}
+{"time":"2024-10-10T15:29:17.20831008+05:30","level":"INFO","msg":"stream: closed","id":"smixn896"}

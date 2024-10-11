@@ -1,0 +1,18 @@
+{"time":"2024-10-08T15:11:33.938027974+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T15:11:33.938073119+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_151133-cmcdx1k1/logs/debug-core.log"}
+{"time":"2024-10-08T15:11:33.938342288+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T15:11:33.941793705+05:30","level":"INFO","msg":"created new stream","id":"cmcdx1k1"}
+{"time":"2024-10-08T15:11:33.941843797+05:30","level":"INFO","msg":"stream: started","id":"cmcdx1k1"}
+{"time":"2024-10-08T15:11:33.9418717+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"cmcdx1k1"}}
+{"time":"2024-10-08T15:11:33.941895105+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"cmcdx1k1"}}
+{"time":"2024-10-08T15:11:33.941908349+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"cmcdx1k1"}}
+{"time":"2024-10-08T15:11:34.454589394+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T15:11:34.455052158+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T15:11:35.98647453+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T15:11:35.986542745+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T15:11:37.610070297+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T15:11:39.109207884+05:30","level":"INFO","msg":"stream: closing","id":"cmcdx1k1"}
+{"time":"2024-10-08T15:11:39.109257355+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"cmcdx1k1"}}
+{"time":"2024-10-08T15:11:39.109357656+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"cmcdx1k1"}}
+{"time":"2024-10-08T15:11:39.109300039+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"cmcdx1k1"}}
+{"time":"2024-10-08T15:11:39.109661185+05:30","level":"INFO","msg":"stream: closed","id":"cmcdx1k1"}

@@ -1,0 +1,3 @@
+Create sweep with ID: 2w54grqy
+Sweep URL: https://wandb.ai/rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/sweeps/2w54grqy
+[34m[1mwandb[0m: [33mWARNING[0m Calling wandb.login() after wandb.init() has no effect.

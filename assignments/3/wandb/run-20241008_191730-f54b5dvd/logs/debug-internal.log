@@ -1,0 +1,18 @@
+{"time":"2024-10-08T19:17:30.995679848+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T19:17:30.995723962+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_191730-f54b5dvd/logs/debug-core.log"}
+{"time":"2024-10-08T19:17:31.019246358+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T19:17:31.02316446+05:30","level":"INFO","msg":"created new stream","id":"f54b5dvd"}
+{"time":"2024-10-08T19:17:31.02321164+05:30","level":"INFO","msg":"stream: started","id":"f54b5dvd"}
+{"time":"2024-10-08T19:17:31.023289065+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"f54b5dvd"}}
+{"time":"2024-10-08T19:17:31.023377345+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"f54b5dvd"}}
+{"time":"2024-10-08T19:17:31.02334707+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"f54b5dvd"}}
+{"time":"2024-10-08T19:17:31.466565265+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T19:17:31.468212626+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T19:17:35.682811934+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T19:17:35.682976232+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T19:17:37.174348613+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T19:17:38.75741794+05:30","level":"INFO","msg":"stream: closing","id":"f54b5dvd"}
+{"time":"2024-10-08T19:17:38.757459436+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"f54b5dvd"}}
+{"time":"2024-10-08T19:17:38.757520579+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"f54b5dvd"}}
+{"time":"2024-10-08T19:17:38.757662027+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"f54b5dvd"}}
+{"time":"2024-10-08T19:17:38.757728641+05:30","level":"INFO","msg":"stream: closed","id":"f54b5dvd"}

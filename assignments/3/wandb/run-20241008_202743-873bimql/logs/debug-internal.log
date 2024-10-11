@@ -1,0 +1,18 @@
+{"time":"2024-10-08T20:27:43.457016886+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T20:27:43.457057678+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_202743-873bimql/logs/debug-core.log"}
+{"time":"2024-10-08T20:27:43.465628085+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T20:27:43.471799078+05:30","level":"INFO","msg":"created new stream","id":"873bimql"}
+{"time":"2024-10-08T20:27:43.47186993+05:30","level":"INFO","msg":"stream: started","id":"873bimql"}
+{"time":"2024-10-08T20:27:43.471917908+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"873bimql"}}
+{"time":"2024-10-08T20:27:43.471945805+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"873bimql"}}
+{"time":"2024-10-08T20:27:43.471901763+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"873bimql"}}
+{"time":"2024-10-08T20:27:44.593413776+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T20:27:44.597110796+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T20:27:47.365916747+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T20:27:47.366118885+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T20:27:51.069884825+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T20:27:54.413690574+05:30","level":"INFO","msg":"stream: closing","id":"873bimql"}
+{"time":"2024-10-08T20:27:54.413740849+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"873bimql"}}
+{"time":"2024-10-08T20:27:54.413821271+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"873bimql"}}
+{"time":"2024-10-08T20:27:54.413887929+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"873bimql"}}
+{"time":"2024-10-08T20:27:54.414128519+05:30","level":"INFO","msg":"stream: closed","id":"873bimql"}

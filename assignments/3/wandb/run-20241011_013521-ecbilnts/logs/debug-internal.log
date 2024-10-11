@@ -1,0 +1,18 @@
+{"time":"2024-10-11T01:35:21.150196363+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:35:21.150211117+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_013521-ecbilnts/logs/debug-core.log"}
+{"time":"2024-10-11T01:35:21.160936472+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:35:21.162781031+05:30","level":"INFO","msg":"created new stream","id":"ecbilnts"}
+{"time":"2024-10-11T01:35:21.162800549+05:30","level":"INFO","msg":"stream: started","id":"ecbilnts"}
+{"time":"2024-10-11T01:35:21.162804172+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ecbilnts"}}
+{"time":"2024-10-11T01:35:21.162809574+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ecbilnts"}}
+{"time":"2024-10-11T01:35:21.162817688+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ecbilnts"}}
+{"time":"2024-10-11T01:35:21.567793202+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:35:21.56922818+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:35:21.67853457+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:35:21.678710208+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:35:27.371913234+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:35:28.721706309+05:30","level":"INFO","msg":"stream: closing","id":"ecbilnts"}
+{"time":"2024-10-11T01:35:28.721733668+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ecbilnts"}}
+{"time":"2024-10-11T01:35:28.721770833+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ecbilnts"}}
+{"time":"2024-10-11T01:35:28.721802222+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ecbilnts"}}
+{"time":"2024-10-11T01:35:28.721856655+05:30","level":"INFO","msg":"stream: closed","id":"ecbilnts"}

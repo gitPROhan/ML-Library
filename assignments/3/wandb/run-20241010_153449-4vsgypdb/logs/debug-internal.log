@@ -1,0 +1,18 @@
+{"time":"2024-10-10T15:34:49.580731841+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T15:34:49.580757207+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_153449-4vsgypdb/logs/debug-core.log"}
+{"time":"2024-10-10T15:34:49.586073215+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T15:34:49.588605591+05:30","level":"INFO","msg":"created new stream","id":"4vsgypdb"}
+{"time":"2024-10-10T15:34:49.588632219+05:30","level":"INFO","msg":"stream: started","id":"4vsgypdb"}
+{"time":"2024-10-10T15:34:49.588652051+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"4vsgypdb"}}
+{"time":"2024-10-10T15:34:49.588666246+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"4vsgypdb"}}
+{"time":"2024-10-10T15:34:49.588688557+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"4vsgypdb"}}
+{"time":"2024-10-10T15:34:49.956691656+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T15:34:49.957069127+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T15:34:51.420377271+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T15:34:51.420424609+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T15:34:53.322993531+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T15:34:54.972306568+05:30","level":"INFO","msg":"stream: closing","id":"4vsgypdb"}
+{"time":"2024-10-10T15:34:54.972327559+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"4vsgypdb"}}
+{"time":"2024-10-10T15:34:54.972353015+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"4vsgypdb"}}
+{"time":"2024-10-10T15:34:54.972393718+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"4vsgypdb"}}
+{"time":"2024-10-10T15:34:54.972430561+05:30","level":"INFO","msg":"stream: closed","id":"4vsgypdb"}

@@ -1,0 +1,21 @@
+{"time":"2024-10-08T15:08:17.568540829+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T15:08:17.568584815+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_150817-qe0s0jo0/logs/debug-core.log"}
+{"time":"2024-10-08T15:08:17.568835998+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T15:08:17.572203472+05:30","level":"INFO","msg":"created new stream","id":"qe0s0jo0"}
+{"time":"2024-10-08T15:08:17.572260538+05:30","level":"INFO","msg":"stream: started","id":"qe0s0jo0"}
+{"time":"2024-10-08T15:08:17.572288422+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"qe0s0jo0"}}
+{"time":"2024-10-08T15:08:17.572335261+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"qe0s0jo0"}}
+{"time":"2024-10-08T15:08:17.572311479+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"qe0s0jo0"}}
+{"time":"2024-10-08T15:08:18.308130622+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T15:08:18.308602543+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T15:08:20.284239762+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T15:08:20.284339594+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T15:08:39.354998664+05:30","level":"INFO","msg":"api: retrying HTTP error","status":500,"url":"https://api.wandb.ai/files/rohanshridhar1-iiit-hyderabad/mlp_hyperparameter_tuning/qe0s0jo0/file_stream"}
+{"time":"2024-10-08T15:08:50.285999507+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": context deadline exceeded"}
+{"time":"2024-10-08T15:09:22.409982367+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2024-10-08T15:09:38.643709979+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T15:09:40.199150137+05:30","level":"INFO","msg":"stream: closing","id":"qe0s0jo0"}
+{"time":"2024-10-08T15:09:40.199198767+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"qe0s0jo0"}}
+{"time":"2024-10-08T15:09:40.199256407+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"qe0s0jo0"}}
+{"time":"2024-10-08T15:09:40.199294115+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"qe0s0jo0"}}
+{"time":"2024-10-08T15:09:40.199428438+05:30","level":"INFO","msg":"stream: closed","id":"qe0s0jo0"}

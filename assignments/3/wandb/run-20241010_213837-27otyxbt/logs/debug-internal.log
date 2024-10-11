@@ -1,0 +1,19 @@
+{"time":"2024-10-10T21:38:37.198898343+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T21:38:37.198968906+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_213837-27otyxbt/logs/debug-core.log"}
+{"time":"2024-10-10T21:38:37.23843042+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T21:38:37.24318979+05:30","level":"INFO","msg":"created new stream","id":"27otyxbt"}
+{"time":"2024-10-10T21:38:37.243234227+05:30","level":"INFO","msg":"stream: started","id":"27otyxbt"}
+{"time":"2024-10-10T21:38:37.243280935+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"27otyxbt"}}
+{"time":"2024-10-10T21:38:37.243292083+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"27otyxbt"}}
+{"time":"2024-10-10T21:38:37.243255175+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"27otyxbt"}}
+{"time":"2024-10-10T21:38:37.625831519+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T21:38:37.627007365+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T21:38:38.345641281+05:30","level":"INFO","msg":"api: retrying HTTP error","status":502,"url":"https://api.wandb.ai/graphql"}
+{"time":"2024-10-10T21:38:38.406317763+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T21:38:38.406348682+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T21:38:44.183670592+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T21:38:45.741725475+05:30","level":"INFO","msg":"stream: closing","id":"27otyxbt"}
+{"time":"2024-10-10T21:38:45.741756941+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"27otyxbt"}}
+{"time":"2024-10-10T21:38:45.741804168+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"27otyxbt"}}
+{"time":"2024-10-10T21:38:45.741832234+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"27otyxbt"}}
+{"time":"2024-10-10T21:38:45.741907145+05:30","level":"INFO","msg":"stream: closed","id":"27otyxbt"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-10T15:35:21.860218518+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T15:35:21.860233174+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_153521-uka8lmg2/logs/debug-core.log"}
+{"time":"2024-10-10T15:35:21.891384246+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T15:35:21.8934183+05:30","level":"INFO","msg":"created new stream","id":"uka8lmg2"}
+{"time":"2024-10-10T15:35:21.893440582+05:30","level":"INFO","msg":"stream: started","id":"uka8lmg2"}
+{"time":"2024-10-10T15:35:21.893487838+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"uka8lmg2"}}
+{"time":"2024-10-10T15:35:21.893527376+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"uka8lmg2"}}
+{"time":"2024-10-10T15:35:21.893468611+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"uka8lmg2"}}
+{"time":"2024-10-10T15:35:22.273891105+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T15:35:22.290517399+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T15:35:23.257621675+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T15:35:23.257691739+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T15:35:25.397100532+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T15:35:26.918864589+05:30","level":"INFO","msg":"stream: closing","id":"uka8lmg2"}
+{"time":"2024-10-10T15:35:26.918878656+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"uka8lmg2"}}
+{"time":"2024-10-10T15:35:26.918892665+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"uka8lmg2"}}
+{"time":"2024-10-10T15:35:26.918955592+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"uka8lmg2"}}
+{"time":"2024-10-10T15:35:26.918963614+05:30","level":"INFO","msg":"stream: closed","id":"uka8lmg2"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-08T21:22:00.488296895+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T21:22:00.488317374+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_212200-3k1lpm3j/logs/debug-core.log"}
+{"time":"2024-10-08T21:22:00.496714479+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T21:22:00.503387554+05:30","level":"INFO","msg":"created new stream","id":"3k1lpm3j"}
+{"time":"2024-10-08T21:22:00.503716208+05:30","level":"INFO","msg":"stream: started","id":"3k1lpm3j"}
+{"time":"2024-10-08T21:22:00.503846941+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"3k1lpm3j"}}
+{"time":"2024-10-08T21:22:00.504233234+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"3k1lpm3j"}}
+{"time":"2024-10-08T21:22:00.504335409+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"3k1lpm3j"}}
+{"time":"2024-10-08T21:22:00.908276314+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T21:22:00.909968833+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T21:22:02.769694599+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T21:22:02.769817286+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T21:22:04.088785963+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T21:22:05.610568015+05:30","level":"INFO","msg":"stream: closing","id":"3k1lpm3j"}
+{"time":"2024-10-08T21:22:05.610633237+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"3k1lpm3j"}}
+{"time":"2024-10-08T21:22:05.610781221+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"3k1lpm3j"}}
+{"time":"2024-10-08T21:22:05.610749164+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"3k1lpm3j"}}
+{"time":"2024-10-08T21:22:05.611084563+05:30","level":"INFO","msg":"stream: closed","id":"3k1lpm3j"}

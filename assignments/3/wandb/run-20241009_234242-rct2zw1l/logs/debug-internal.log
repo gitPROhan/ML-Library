@@ -1,0 +1,19 @@
+{"time":"2024-10-09T23:42:42.078597627+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T23:42:42.078652704+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241009_234242-rct2zw1l/logs/debug-core.log"}
+{"time":"2024-10-09T23:42:42.083788042+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T23:42:42.091956941+05:30","level":"INFO","msg":"created new stream","id":"rct2zw1l"}
+{"time":"2024-10-09T23:42:42.092044453+05:30","level":"INFO","msg":"stream: started","id":"rct2zw1l"}
+{"time":"2024-10-09T23:42:42.09211503+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"rct2zw1l"}}
+{"time":"2024-10-09T23:42:42.092120157+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"rct2zw1l"}}
+{"time":"2024-10-09T23:42:42.092186229+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"rct2zw1l"}}
+{"time":"2024-10-09T23:42:42.538604405+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T23:42:42.540330549+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T23:42:43.536422175+05:30","level":"INFO","msg":"stream: closing","id":"rct2zw1l"}
+{"time":"2024-10-09T23:42:43.536495674+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T23:42:43.536566601+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T23:42:47.616620221+05:30","level":"ERROR","msg":"open /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241009_234242-rct2zw1l/files/requirements.txt: no such file or directory","task":"DefaultUploadTask{FileKind: 1, Path: /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241009_234242-rct2zw1l/files/requirements.txt, Name: requirements.txt, Url: https://storage.googleapis.com/wandb-production.appspot.com/rohanshridhar1-iiit-hyderabad/smai-m24-assignments-gitPROhan-assignments_3/rct2zw1l/requirements.txt?Expires=1728583967&GoogleAccessId=gorilla-files-url-signer-man%40wandb-production.iam.gserviceaccount.com&Signature=HlwKD9pd42tNNsn0Q3afjqKcAafCaiq%2Bznl0AFkTdI41AShbbjvKap24uXATZghWUJUB51J4L6JjQXEz7MlcR0dsI%2Fs7mIjW81vUiUl%2FQrTacLtyAunlekPj3sovv4REsGx9IVW0tIBOsEfo%2BYz5hIO7UeGQmJsIfi%2F1FVnv7mkijNzqq5HzAKD41XEt2MQpZ%2BuT7kmAXpoNEAzNbmGxjRFpfBDKpxTaKVNwR0Afy%2Fc7qPKDaNvho8pUR8xn3fNmFMRGirafztoRelGOd%2B1Wx44gk1GaQmtzBusxrChDSYFMHzjrVchSPZg%2FaulBD1BKyC9mKkx3oVzyKhRQDB7IGQ%3D%3D, Size: 0}"}
+{"time":"2024-10-09T23:42:47.617253024+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T23:42:48.207349266+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"rct2zw1l"}}
+{"time":"2024-10-09T23:42:48.207493666+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"rct2zw1l"}}
+{"time":"2024-10-09T23:42:48.20747472+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"rct2zw1l"}}
+{"time":"2024-10-09T23:42:48.207659436+05:30","level":"INFO","msg":"stream: closed","id":"rct2zw1l"}

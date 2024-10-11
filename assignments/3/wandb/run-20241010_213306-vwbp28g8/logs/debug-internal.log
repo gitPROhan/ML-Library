@@ -1,0 +1,18 @@
+{"time":"2024-10-10T21:33:07.00049961+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T21:33:07.000514509+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_213306-vwbp28g8/logs/debug-core.log"}
+{"time":"2024-10-10T21:33:07.008925496+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T21:33:07.012204721+05:30","level":"INFO","msg":"created new stream","id":"vwbp28g8"}
+{"time":"2024-10-10T21:33:07.012250346+05:30","level":"INFO","msg":"stream: started","id":"vwbp28g8"}
+{"time":"2024-10-10T21:33:07.012260904+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"vwbp28g8"}}
+{"time":"2024-10-10T21:33:07.012274674+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"vwbp28g8"}}
+{"time":"2024-10-10T21:33:07.012286767+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"vwbp28g8"}}
+{"time":"2024-10-10T21:33:07.476505346+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T21:33:07.477350559+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T21:33:08.63599435+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T21:33:08.636035398+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T21:33:09.888468145+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T21:33:11.522763176+05:30","level":"INFO","msg":"stream: closing","id":"vwbp28g8"}
+{"time":"2024-10-10T21:33:11.522786695+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"vwbp28g8"}}
+{"time":"2024-10-10T21:33:11.522829119+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"vwbp28g8"}}
+{"time":"2024-10-10T21:33:11.522858698+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"vwbp28g8"}}
+{"time":"2024-10-10T21:33:11.523012431+05:30","level":"INFO","msg":"stream: closed","id":"vwbp28g8"}

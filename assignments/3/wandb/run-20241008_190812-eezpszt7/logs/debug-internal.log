@@ -1,0 +1,18 @@
+{"time":"2024-10-08T19:08:12.106526732+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T19:08:12.106564744+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_190812-eezpszt7/logs/debug-core.log"}
+{"time":"2024-10-08T19:08:12.11322739+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T19:08:12.118169447+05:30","level":"INFO","msg":"created new stream","id":"eezpszt7"}
+{"time":"2024-10-08T19:08:12.119058999+05:30","level":"INFO","msg":"stream: started","id":"eezpszt7"}
+{"time":"2024-10-08T19:08:12.119092574+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"eezpszt7"}}
+{"time":"2024-10-08T19:08:12.119155205+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"eezpszt7"}}
+{"time":"2024-10-08T19:08:12.119112361+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"eezpszt7"}}
+{"time":"2024-10-08T19:08:13.29546711+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T19:08:13.297041839+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T19:08:15.565593019+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T19:08:15.565691638+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T19:08:17.106389335+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T19:08:19.055109121+05:30","level":"INFO","msg":"stream: closing","id":"eezpszt7"}
+{"time":"2024-10-08T19:08:19.05515116+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"eezpszt7"}}
+{"time":"2024-10-08T19:08:19.055189337+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"eezpszt7"}}
+{"time":"2024-10-08T19:08:19.055288369+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"eezpszt7"}}
+{"time":"2024-10-08T19:08:19.055473889+05:30","level":"INFO","msg":"stream: closed","id":"eezpszt7"}

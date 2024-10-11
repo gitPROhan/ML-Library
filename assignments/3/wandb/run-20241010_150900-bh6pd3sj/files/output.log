@@ -1,0 +1,48 @@
+Training AutoEncoder...
+Epoch 1/100, Train Loss: 0.0131
+Epoch 2/100, Train Loss: 0.0117
+Epoch 3/100, Train Loss: 0.0110
+Epoch 4/100, Train Loss: 0.0105
+Epoch 5/100, Train Loss: 0.0101
+Epoch 6/100, Train Loss: 0.0098
+Epoch 7/100, Train Loss: 0.0095
+Epoch 8/100, Train Loss: 0.0092
+Epoch 9/100, Train Loss: 0.0090
+Epoch 10/100, Train Loss: 0.0088
+Epoch 11/100, Train Loss: 0.0087
+Epoch 12/100, Train Loss: 0.0086
+Epoch 13/100, Train Loss: 0.0085
+Epoch 14/100, Train Loss: 0.0084
+Epoch 15/100, Train Loss: 0.0083
+Epoch 16/100, Train Loss: 0.0083
+Epoch 17/100, Train Loss: 0.0082
+Epoch 18/100, Train Loss: 0.0082
+Epoch 19/100, Train Loss: 0.0081
+Epoch 20/100, Train Loss: 0.0081
+Epoch 21/100, Train Loss: 0.0080
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 446, in <module>
+    autoencode_spotify(spotify_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 425, in autoencode_spotify
+    autoencoder.fit(features, X_val=None)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/AutoEncoders/AutoEncoders.py", line 59, in fit
+    for i in range(self.autoencoder.n_hidden_layers // 2 + 1):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 536, in fit
+    y_train, self.forward_propagation(X_train)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 456, in forward_propagation
+    z_i = np.dot(self.a[-1], self.weights[i]) + self.biases[i]
+  File "<__array_function__ internals>", line 200, in dot
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 446, in <module>
+    autoencode_spotify(spotify_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 425, in autoencode_spotify
+    autoencoder.fit(features, X_val=None)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/AutoEncoders/AutoEncoders.py", line 59, in fit
+    for i in range(self.autoencoder.n_hidden_layers // 2 + 1):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 536, in fit
+    y_train, self.forward_propagation(X_train)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 456, in forward_propagation
+    z_i = np.dot(self.a[-1], self.weights[i]) + self.biases[i]
+  File "<__array_function__ internals>", line 200, in dot
+KeyboardInterrupt

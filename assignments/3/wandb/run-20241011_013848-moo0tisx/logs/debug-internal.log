@@ -1,0 +1,19 @@
+{"time":"2024-10-11T01:38:48.334217565+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:38:48.334237486+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_013848-moo0tisx/logs/debug-core.log"}
+{"time":"2024-10-11T01:38:48.342117825+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:38:48.344091508+05:30","level":"INFO","msg":"created new stream","id":"moo0tisx"}
+{"time":"2024-10-11T01:38:48.344108618+05:30","level":"INFO","msg":"stream: started","id":"moo0tisx"}
+{"time":"2024-10-11T01:38:48.344130546+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"moo0tisx"}}
+{"time":"2024-10-11T01:38:48.344169337+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"moo0tisx"}}
+{"time":"2024-10-11T01:38:48.344147934+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"moo0tisx"}}
+{"time":"2024-10-11T01:38:48.767210473+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:38:48.768371072+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:38:48.882683652+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:38:48.882863644+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:38:51.572802153+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:38:51.855036104+05:30","level":"INFO","msg":"stream: closing","id":"moo0tisx"}
+{"time":"2024-10-11T01:38:51.855081495+05:30","level":"ERROR","msg":"sender: received Exit record more than once, ignoring"}
+{"time":"2024-10-11T01:38:51.924915775+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"moo0tisx"}}
+{"time":"2024-10-11T01:38:51.92507944+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"moo0tisx"}}
+{"time":"2024-10-11T01:38:51.925054388+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"moo0tisx"}}
+{"time":"2024-10-11T01:38:51.925331862+05:30","level":"INFO","msg":"stream: closed","id":"moo0tisx"}

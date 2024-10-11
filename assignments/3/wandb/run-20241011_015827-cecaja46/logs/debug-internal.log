@@ -1,0 +1,18 @@
+{"time":"2024-10-11T01:58:27.446818035+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:58:27.446836518+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_015827-cecaja46/logs/debug-core.log"}
+{"time":"2024-10-11T01:58:27.455839823+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:58:27.458721639+05:30","level":"INFO","msg":"created new stream","id":"cecaja46"}
+{"time":"2024-10-11T01:58:27.458891917+05:30","level":"INFO","msg":"stream: started","id":"cecaja46"}
+{"time":"2024-10-11T01:58:27.458839824+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"cecaja46"}}
+{"time":"2024-10-11T01:58:27.458982682+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"cecaja46"}}
+{"time":"2024-10-11T01:58:27.458940418+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"cecaja46"}}
+{"time":"2024-10-11T01:58:27.814624802+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:58:27.815471945+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:58:28.620093537+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:58:28.620225794+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:58:30.570115167+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:58:32.056286604+05:30","level":"INFO","msg":"stream: closing","id":"cecaja46"}
+{"time":"2024-10-11T01:58:32.056305571+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"cecaja46"}}
+{"time":"2024-10-11T01:58:32.056337233+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"cecaja46"}}
+{"time":"2024-10-11T01:58:32.056367173+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"cecaja46"}}
+{"time":"2024-10-11T01:58:32.056397178+05:30","level":"INFO","msg":"stream: closed","id":"cecaja46"}

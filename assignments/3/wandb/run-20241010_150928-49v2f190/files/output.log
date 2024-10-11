@@ -1,0 +1,41 @@
+Training AutoEncoder...
+Epoch 1/100, Train Loss: 0.2743
+Epoch 2/100, Train Loss: 0.2462
+Epoch 3/100, Train Loss: 0.2269
+Epoch 4/100, Train Loss: 0.2120
+Epoch 5/100, Train Loss: 0.1997
+Epoch 6/100, Train Loss: 0.1890
+Epoch 7/100, Train Loss: 0.1793
+Epoch 8/100, Train Loss: 0.1704
+Epoch 9/100, Train Loss: 0.1621
+Epoch 10/100, Train Loss: 0.1543
+Epoch 11/100, Train Loss: 0.1468
+Epoch 12/100, Train Loss: 0.1397
+Epoch 13/100, Train Loss: 0.1330
+Epoch 14/100, Train Loss: 0.1265
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 446, in <module>
+    autoencode_spotify(spotify_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 425, in autoencode_spotify
+    autoencoder.fit(features, X_val=None)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/AutoEncoders/AutoEncoders.py", line 50, in fit
+    self.autoencoder.fit(X_train, X_train, X_val, X_val, early_stopping, patience)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 525, in fit
+    self.forward_propagation(X_batch)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 456, in forward_propagation
+    z_i = np.dot(self.a[-1], self.weights[i]) + self.biases[i]
+  File "<__array_function__ internals>", line 200, in dot
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 446, in <module>
+    autoencode_spotify(spotify_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 425, in autoencode_spotify
+    autoencoder.fit(features, X_val=None)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/AutoEncoders/AutoEncoders.py", line 50, in fit
+    self.autoencoder.fit(X_train, X_train, X_val, X_val, early_stopping, patience)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 525, in fit
+    self.forward_propagation(X_batch)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 456, in forward_propagation
+    z_i = np.dot(self.a[-1], self.weights[i]) + self.biases[i]
+  File "<__array_function__ internals>", line 200, in dot
+KeyboardInterrupt

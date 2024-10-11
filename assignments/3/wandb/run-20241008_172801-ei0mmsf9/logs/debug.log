@@ -1,0 +1,47 @@
+2024-10-08 17:28:01,304 INFO    Thread-4 (_run_job):13695 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-08 17:28:01,304 INFO    Thread-4 (_run_job):13695 [wandb_setup.py:_flush():79] Configure stats pid to 13695
+2024-10-08 17:28:01,304 INFO    Thread-4 (_run_job):13695 [wandb_setup.py:_flush():79] Loading settings from /home/rohan/.config/wandb/settings
+2024-10-08 17:28:01,304 INFO    Thread-4 (_run_job):13695 [wandb_setup.py:_flush():79] Loading settings from /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/settings
+2024-10-08 17:28:01,304 INFO    Thread-4 (_run_job):13695 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_hyperparameter_tuning', 'entity': 'rohanshridhar1-iiit-hyderabad', 'root_dir': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3', 'sweep_id': 'ezbkyqcd', 'run_id': 'ei0mmsf9', 'sweep_param_path': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/sweep-ezbkyqcd/config-ei0mmsf9.yaml'}
+2024-10-08 17:28:01,305 INFO    Thread-4 (_run_job):13695 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-08 17:28:01,305 INFO    Thread-4 (_run_job):13695 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'assignments/3/a3.py', 'program_abspath': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py', 'program': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py'}
+2024-10-08 17:28:01,305 INFO    Thread-4 (_run_job):13695 [wandb_init.py:_log_setup():532] Logging user logs to /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_172801-ei0mmsf9/logs/debug.log
+2024-10-08 17:28:01,305 INFO    Thread-4 (_run_job):13695 [wandb_init.py:_log_setup():533] Logging internal logs to /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_172801-ei0mmsf9/logs/debug-internal.log
+2024-10-08 17:28:01,305 INFO    Thread-4 (_run_job):13695 [wandb_init.py:init():617] calling init triggers
+2024-10-08 17:28:01,306 INFO    Thread-4 (_run_job):13695 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'hidden_neurons': [32, 64], 'learning_rate': 0.01, 'optimizer': 'sgd'}
+config: {}
+2024-10-08 17:28:01,306 INFO    Thread-4 (_run_job):13695 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-08 17:28:01,306 ERROR   Thread-4 (_run_job):13695 [wandb_init.py:init():1262] error in wandb.init()
+Traceback (most recent call last):
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 1252, in init
+    return wi.init()
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 663, in init
+    with telemetry.context() as tel:
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/telemetry.py", line 42, in __exit__
+    self._run._telemetry_callback(self._obj)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 806, in _telemetry_callback
+    self._telemetry_flush()
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 819, in _telemetry_flush
+    self._backend.interface._publish_telemetry(self._telemetry_obj)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 101, in _publish_telemetry
+    self._publish(rec)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 51, in _publish
+    self._sock_client.send_record_publish(record)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/sock_client.py", line 225, in send_record_publish
+    self.send_server_request(server_req)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/sock_client.py", line 157, in send_server_request
+    self._send_message(msg)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/sock_client.py", line 154, in _send_message
+    self._sendall_with_error_handle(header + data)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/sock_client.py", line 132, in _sendall_with_error_handle
+    sent = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2024-10-08 17:28:01,710 INFO    Thread-4 (_run_job):13695 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/z4be9pck
+2024-10-08 17:28:12,129 INFO    Thread-6 (_run_job):13695 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/z4be9pck
+2024-10-08 17:28:22,598 INFO    Thread-7 (_run_job):13695 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/z4be9pck
+2024-10-08 17:28:23,731 INFO    Thread-8 (_run_job):13695 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/z4be9pck
+2024-10-08 17:28:29,153 INFO    Thread-9 (_run_job):13695 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/z4be9pck
+2024-10-08 17:28:39,571 INFO    Thread-10 (_run_job):13695 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/z4be9pck
+2024-10-08 17:28:50,078 INFO    Thread-11 (_run_job):13695 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/z4be9pck
+2024-10-08 17:29:00,593 INFO    Thread-12 (_run_job):13695 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/z4be9pck
+2024-10-08 17:29:01,919 INFO    Thread-13 (_run_job):13695 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/z4be9pck

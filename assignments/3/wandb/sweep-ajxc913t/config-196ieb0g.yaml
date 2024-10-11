@@ -1,0 +1,8 @@
+wandb_version: 1
+
+activation_function:
+  value: relu
+learning_rate:
+  value: 0.016678576720746692
+optimizer:
+  value: batch

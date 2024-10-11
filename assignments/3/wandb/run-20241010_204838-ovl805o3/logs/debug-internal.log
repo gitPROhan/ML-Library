@@ -1,0 +1,18 @@
+{"time":"2024-10-10T20:48:38.719319062+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T20:48:38.71933125+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_204838-ovl805o3/logs/debug-core.log"}
+{"time":"2024-10-10T20:48:38.735398599+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T20:48:38.739860152+05:30","level":"INFO","msg":"created new stream","id":"ovl805o3"}
+{"time":"2024-10-10T20:48:38.739911082+05:30","level":"INFO","msg":"stream: started","id":"ovl805o3"}
+{"time":"2024-10-10T20:48:38.739918169+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ovl805o3"}}
+{"time":"2024-10-10T20:48:38.73993835+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ovl805o3"}}
+{"time":"2024-10-10T20:48:38.739970103+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ovl805o3"}}
+{"time":"2024-10-10T20:48:39.283952486+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T20:48:39.285123605+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T20:48:42.007964185+05:30","level":"INFO","msg":"stream: closing","id":"ovl805o3"}
+{"time":"2024-10-10T20:48:42.007983101+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T20:48:42.008057024+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T20:48:43.261708439+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T20:48:43.801154328+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ovl805o3"}}
+{"time":"2024-10-10T20:48:43.801283796+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ovl805o3"}}
+{"time":"2024-10-10T20:48:43.801242941+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ovl805o3"}}
+{"time":"2024-10-10T20:48:43.801499507+05:30","level":"INFO","msg":"stream: closed","id":"ovl805o3"}

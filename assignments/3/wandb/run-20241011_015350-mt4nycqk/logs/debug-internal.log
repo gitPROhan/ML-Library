@@ -1,0 +1,18 @@
+{"time":"2024-10-11T01:53:50.682156459+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:53:50.682165802+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_015350-mt4nycqk/logs/debug-core.log"}
+{"time":"2024-10-11T01:53:50.697665437+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:53:50.698937673+05:30","level":"INFO","msg":"created new stream","id":"mt4nycqk"}
+{"time":"2024-10-11T01:53:50.698954959+05:30","level":"INFO","msg":"stream: started","id":"mt4nycqk"}
+{"time":"2024-10-11T01:53:50.698984169+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mt4nycqk"}}
+{"time":"2024-10-11T01:53:50.699005585+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mt4nycqk"}}
+{"time":"2024-10-11T01:53:50.699001105+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"mt4nycqk"}}
+{"time":"2024-10-11T01:53:51.058205389+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:53:51.059199968+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:53:51.83448158+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:53:51.83459373+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:53:53.756675592+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:53:55.263453922+05:30","level":"INFO","msg":"stream: closing","id":"mt4nycqk"}
+{"time":"2024-10-11T01:53:55.263518746+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mt4nycqk"}}
+{"time":"2024-10-11T01:53:55.2635795+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mt4nycqk"}}
+{"time":"2024-10-11T01:53:55.263632605+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"mt4nycqk"}}
+{"time":"2024-10-11T01:53:55.263723758+05:30","level":"INFO","msg":"stream: closed","id":"mt4nycqk"}

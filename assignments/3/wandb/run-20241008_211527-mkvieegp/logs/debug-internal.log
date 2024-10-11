@@ -1,0 +1,18 @@
+{"time":"2024-10-08T21:15:27.75018648+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T21:15:27.750212154+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_211527-mkvieegp/logs/debug-core.log"}
+{"time":"2024-10-08T21:15:27.75961648+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T21:15:27.766325524+05:30","level":"INFO","msg":"created new stream","id":"mkvieegp"}
+{"time":"2024-10-08T21:15:27.766382437+05:30","level":"INFO","msg":"stream: started","id":"mkvieegp"}
+{"time":"2024-10-08T21:15:27.766439937+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mkvieegp"}}
+{"time":"2024-10-08T21:15:27.766528929+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mkvieegp"}}
+{"time":"2024-10-08T21:15:27.766463763+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"mkvieegp"}}
+{"time":"2024-10-08T21:15:28.197440269+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T21:15:28.19889229+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T21:15:31.031756902+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T21:15:31.031855577+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T21:15:32.250636291+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T21:15:33.772565719+05:30","level":"INFO","msg":"stream: closing","id":"mkvieegp"}
+{"time":"2024-10-08T21:15:33.772589211+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mkvieegp"}}
+{"time":"2024-10-08T21:15:33.772611482+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mkvieegp"}}
+{"time":"2024-10-08T21:15:33.772677073+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"mkvieegp"}}
+{"time":"2024-10-08T21:15:33.772758981+05:30","level":"INFO","msg":"stream: closed","id":"mkvieegp"}

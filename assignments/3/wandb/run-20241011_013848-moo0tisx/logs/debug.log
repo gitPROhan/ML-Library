@@ -1,0 +1,31 @@
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_setup.py:_flush():79] Configure stats pid to 74352
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_setup.py:_flush():79] Loading settings from /home/rohan/.config/wandb/settings
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_setup.py:_flush():79] Loading settings from /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/settings
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_regression_hyperparameter_tuning', 'entity': 'rohanshridhar1-iiit-hyderabad', 'root_dir': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3', 'run_id': 'moo0tisx', 'sweep_param_path': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/sweep-k9jtd1dq/config-moo0tisx.yaml', 'sweep_id': 'k9jtd1dq'}
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'assignments/3/a3.py', 'program_abspath': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py', 'program': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py'}
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_setup.py:_flush():79] Applying login settings: {}
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_init.py:_log_setup():532] Logging user logs to /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_013848-moo0tisx/logs/debug.log
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_init.py:_log_setup():533] Logging internal logs to /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_013848-moo0tisx/logs/debug-internal.log
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_init.py:init():617] calling init triggers
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_functions': ['sigmoid', 'sigmoid'], 'learning_rate': 0.0005, 'n_neurons_per_layer': [16, 8], 'optimizer': 'batch'}
+config: {}
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_init.py:init():667] starting backend
+2024-10-11 01:38:48,329 INFO    Thread-5 (_run_job):74352 [wandb_init.py:init():671] sending inform_init request
+2024-10-11 01:38:48,332 INFO    Thread-5 (_run_job):74352 [backend.py:_multiprocessing_setup():104] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2024-10-11 01:38:48,332 INFO    Thread-5 (_run_job):74352 [wandb_init.py:init():684] backend started and connected
+2024-10-11 01:38:48,337 INFO    Thread-5 (_run_job):74352 [wandb_run.py:_config_callback():1394] config_cb None None {'activation_functions': ['sigmoid', 'sigmoid'], 'learning_rate': 0.0005, 'n_neurons_per_layer': [16, 8], 'optimizer': 'batch'}
+2024-10-11 01:38:48,337 INFO    Thread-5 (_run_job):74352 [wandb_init.py:init():779] updated telemetry
+2024-10-11 01:38:48,340 INFO    Thread-5 (_run_job):74352 [wandb_init.py:init():812] communicating run to backend with 90.0 second timeout
+2024-10-11 01:38:48,764 INFO    Thread-5 (_run_job):74352 [wandb_init.py:init():863] starting run threads in backend
+2024-10-11 01:38:48,838 INFO    Thread-5 (_run_job):74352 [wandb_run.py:_console_start():2465] atexit reg
+2024-10-11 01:38:48,839 INFO    Thread-5 (_run_job):74352 [wandb_run.py:_redirect():2313] redirect: wrap_raw
+2024-10-11 01:38:48,839 INFO    Thread-5 (_run_job):74352 [wandb_run.py:_redirect():2378] Wrapping output streams.
+2024-10-11 01:38:48,839 INFO    Thread-5 (_run_job):74352 [wandb_run.py:_redirect():2403] Redirects installed.
+2024-10-11 01:38:48,839 INFO    Thread-5 (_run_job):74352 [wandb_init.py:init():907] run started, returning control to user process
+2024-10-11 01:38:48,839 INFO    Thread-5 (_run_job):74352 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_regression_hyperparameter_tuning/moo0tisx
+2024-10-11 01:38:48,839 INFO    Thread-5 (_run_job):74352 [wandb_run.py:_atexit_cleanup():2428] got exitcode: 1
+2024-10-11 01:38:48,839 INFO    Thread-5 (_run_job):74352 [wandb_run.py:_restore():2410] restore
+2024-10-11 01:38:48,839 INFO    Thread-5 (_run_job):74352 [wandb_run.py:_restore():2416] restore done
+2024-10-11 01:38:51,855 WARNING MsgRouterThr:74352 [router.py:message_loop():77] message_loop has been closed

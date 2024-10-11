@@ -1,0 +1,18 @@
+{"time":"2024-10-10T21:37:26.33068315+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T21:37:26.330697933+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_213726-phg2gw26/logs/debug-core.log"}
+{"time":"2024-10-10T21:37:26.337183562+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T21:37:26.338749338+05:30","level":"INFO","msg":"created new stream","id":"phg2gw26"}
+{"time":"2024-10-10T21:37:26.338766721+05:30","level":"INFO","msg":"stream: started","id":"phg2gw26"}
+{"time":"2024-10-10T21:37:26.33877165+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"phg2gw26"}}
+{"time":"2024-10-10T21:37:26.338781961+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"phg2gw26"}}
+{"time":"2024-10-10T21:37:26.338788342+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"phg2gw26"}}
+{"time":"2024-10-10T21:37:26.725128013+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T21:37:26.72631979+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T21:37:27.507489626+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T21:37:27.507569196+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T21:37:29.417389126+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T21:37:31.088455+05:30","level":"INFO","msg":"stream: closing","id":"phg2gw26"}
+{"time":"2024-10-10T21:37:31.088467835+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"phg2gw26"}}
+{"time":"2024-10-10T21:37:31.088491612+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"phg2gw26"}}
+{"time":"2024-10-10T21:37:31.088497236+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"phg2gw26"}}
+{"time":"2024-10-10T21:37:31.088568674+05:30","level":"INFO","msg":"stream: closed","id":"phg2gw26"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-11T10:19:54.636500303+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T10:19:54.636557319+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_101954-rks58ioi/logs/debug-core.log"}
+{"time":"2024-10-11T10:19:54.656929336+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T10:19:54.661543178+05:30","level":"INFO","msg":"created new stream","id":"rks58ioi"}
+{"time":"2024-10-11T10:19:54.661625388+05:30","level":"INFO","msg":"stream: started","id":"rks58ioi"}
+{"time":"2024-10-11T10:19:54.661629034+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"rks58ioi"}}
+{"time":"2024-10-11T10:19:54.661685122+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"rks58ioi"}}
+{"time":"2024-10-11T10:19:54.661710388+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"rks58ioi"}}
+{"time":"2024-10-11T10:19:55.107187154+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T10:19:55.108933548+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T10:19:57.132019234+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T10:19:57.132147941+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T10:19:57.131771898+05:30","level":"INFO","msg":"stream: closing","id":"rks58ioi"}
+{"time":"2024-10-11T10:20:13.065446655+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T10:20:13.411952398+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"rks58ioi"}}
+{"time":"2024-10-11T10:20:13.412114078+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"rks58ioi"}}
+{"time":"2024-10-11T10:20:13.412101319+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"rks58ioi"}}
+{"time":"2024-10-11T10:20:13.412342322+05:30","level":"INFO","msg":"stream: closed","id":"rks58ioi"}

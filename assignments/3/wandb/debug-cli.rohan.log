@@ -1,0 +1,26 @@
+2024-10-08 15:00:15 INFO Running runs: []
+2024-10-08 15:00:16 INFO Agent received command: run
+2024-10-08 15:00:16 INFO Agent starting run with config:
+	activation_function: relu
+	learning_rate: 0.01580486740163237
+	optimizer: mini-batch
+2024-10-08 15:00:16 INFO About to run command: /usr/bin/env python train.py --activation_function=relu --learning_rate=0.01580486740163237 --optimizer=mini-batch
+2024-10-08 15:00:21 INFO Running runs: ['zim642cy']
+2024-10-08 15:00:21 INFO Cleaning up finished run: zim642cy
+2024-10-08 15:00:22 INFO Agent received command: run
+2024-10-08 15:00:22 INFO Agent starting run with config:
+	activation_function: tanh
+	learning_rate: 0.015684238277758597
+	optimizer: mini-batch
+2024-10-08 15:00:22 INFO About to run command: /usr/bin/env python train.py --activation_function=tanh --learning_rate=0.015684238277758597 --optimizer=mini-batch
+2024-10-08 15:00:27 INFO Running runs: ['0vy3whn4']
+2024-10-08 15:00:27 INFO Cleaning up finished run: 0vy3whn4
+2024-10-08 15:00:27 INFO Agent received command: run
+2024-10-08 15:00:27 INFO Agent starting run with config:
+	activation_function: relu
+	learning_rate: 0.016678576720746692
+	optimizer: batch
+2024-10-08 15:00:27 INFO About to run command: /usr/bin/env python train.py --activation_function=relu --learning_rate=0.016678576720746692 --optimizer=batch
+2024-10-08 15:00:32 INFO Running runs: ['196ieb0g']
+2024-10-08 15:00:32 ERROR Detected 3 failed runs in the first 60 seconds, shutting down.
+2024-10-08 15:00:32 INFO To disable this check set WANDB_AGENT_DISABLE_FLAPPING=true

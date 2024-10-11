@@ -1,0 +1,18 @@
+{"time":"2024-10-10T16:53:51.084510073+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T16:53:51.084525285+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_165351-ev1fhmal/logs/debug-core.log"}
+{"time":"2024-10-10T16:53:51.097458271+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T16:53:51.099702467+05:30","level":"INFO","msg":"created new stream","id":"ev1fhmal"}
+{"time":"2024-10-10T16:53:51.099743671+05:30","level":"INFO","msg":"stream: started","id":"ev1fhmal"}
+{"time":"2024-10-10T16:53:51.099790629+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ev1fhmal"}}
+{"time":"2024-10-10T16:53:51.099767185+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ev1fhmal"}}
+{"time":"2024-10-10T16:53:51.099759363+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ev1fhmal"}}
+{"time":"2024-10-10T16:53:51.466099953+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T16:53:51.466762903+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T16:53:52.638903714+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T16:53:52.63895121+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T16:53:53.84536225+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T16:53:55.400700432+05:30","level":"INFO","msg":"stream: closing","id":"ev1fhmal"}
+{"time":"2024-10-10T16:53:55.400726539+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ev1fhmal"}}
+{"time":"2024-10-10T16:53:55.400761137+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ev1fhmal"}}
+{"time":"2024-10-10T16:53:55.400809563+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ev1fhmal"}}
+{"time":"2024-10-10T16:53:55.400881178+05:30","level":"INFO","msg":"stream: closed","id":"ev1fhmal"}

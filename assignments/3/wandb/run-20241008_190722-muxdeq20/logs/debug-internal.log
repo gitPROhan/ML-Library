@@ -1,0 +1,18 @@
+{"time":"2024-10-08T19:07:22.925946947+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T19:07:22.925988155+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_190722-muxdeq20/logs/debug-core.log"}
+{"time":"2024-10-08T19:07:22.93464491+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T19:07:22.941935944+05:30","level":"INFO","msg":"created new stream","id":"muxdeq20"}
+{"time":"2024-10-08T19:07:22.942006307+05:30","level":"INFO","msg":"stream: started","id":"muxdeq20"}
+{"time":"2024-10-08T19:07:22.942026201+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"muxdeq20"}}
+{"time":"2024-10-08T19:07:22.942067952+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"muxdeq20"}}
+{"time":"2024-10-08T19:07:22.942053529+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"muxdeq20"}}
+{"time":"2024-10-08T19:07:23.9136945+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T19:07:23.915348462+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T19:07:26.543569425+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T19:07:26.543652147+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T19:07:28.167234216+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T19:07:30.420981814+05:30","level":"INFO","msg":"stream: closing","id":"muxdeq20"}
+{"time":"2024-10-08T19:07:30.421045499+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"muxdeq20"}}
+{"time":"2024-10-08T19:07:30.421081+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"muxdeq20"}}
+{"time":"2024-10-08T19:07:30.421141189+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"muxdeq20"}}
+{"time":"2024-10-08T19:07:30.421232461+05:30","level":"INFO","msg":"stream: closed","id":"muxdeq20"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-08T20:15:23.774996551+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T20:15:23.775037119+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_201523-lvfgv0fx/logs/debug-core.log"}
+{"time":"2024-10-08T20:15:23.781138382+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T20:15:23.78873193+05:30","level":"INFO","msg":"created new stream","id":"lvfgv0fx"}
+{"time":"2024-10-08T20:15:23.788815609+05:30","level":"INFO","msg":"stream: started","id":"lvfgv0fx"}
+{"time":"2024-10-08T20:15:23.788847962+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"lvfgv0fx"}}
+{"time":"2024-10-08T20:15:23.78884926+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"lvfgv0fx"}}
+{"time":"2024-10-08T20:15:23.788894023+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"lvfgv0fx"}}
+{"time":"2024-10-08T20:15:24.29695292+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T20:15:24.299288513+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T20:15:27.305530129+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T20:15:27.305767733+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T20:15:29.439352068+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T20:15:31.615393656+05:30","level":"INFO","msg":"stream: closing","id":"lvfgv0fx"}
+{"time":"2024-10-08T20:15:31.615438059+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"lvfgv0fx"}}
+{"time":"2024-10-08T20:15:31.615495253+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"lvfgv0fx"}}
+{"time":"2024-10-08T20:15:31.615527377+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"lvfgv0fx"}}
+{"time":"2024-10-08T20:15:31.615652172+05:30","level":"INFO","msg":"stream: closed","id":"lvfgv0fx"}

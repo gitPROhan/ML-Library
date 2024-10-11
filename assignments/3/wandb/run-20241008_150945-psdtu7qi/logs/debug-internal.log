@@ -1,0 +1,18 @@
+{"time":"2024-10-08T15:09:45.924419889+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T15:09:45.924468028+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_150945-psdtu7qi/logs/debug-core.log"}
+{"time":"2024-10-08T15:09:45.924766869+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T15:09:45.928393307+05:30","level":"INFO","msg":"created new stream","id":"psdtu7qi"}
+{"time":"2024-10-08T15:09:45.928452007+05:30","level":"INFO","msg":"stream: started","id":"psdtu7qi"}
+{"time":"2024-10-08T15:09:45.928546513+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"psdtu7qi"}}
+{"time":"2024-10-08T15:09:45.92855942+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"psdtu7qi"}}
+{"time":"2024-10-08T15:09:45.928533793+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"psdtu7qi"}}
+{"time":"2024-10-08T15:09:46.382780881+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T15:09:46.383788455+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T15:09:48.860762934+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T15:09:48.860889685+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T15:09:50.123317667+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T15:09:51.55157337+05:30","level":"INFO","msg":"stream: closing","id":"psdtu7qi"}
+{"time":"2024-10-08T15:09:51.551623012+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"psdtu7qi"}}
+{"time":"2024-10-08T15:09:51.551695432+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"psdtu7qi"}}
+{"time":"2024-10-08T15:09:51.551733956+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"psdtu7qi"}}
+{"time":"2024-10-08T15:09:51.551902236+05:30","level":"INFO","msg":"stream: closed","id":"psdtu7qi"}

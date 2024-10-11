@@ -1,0 +1,18 @@
+{"time":"2024-10-10T19:16:24.885041798+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T19:16:24.885074321+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_191624-ppvwhaf2/logs/debug-core.log"}
+{"time":"2024-10-10T19:16:24.961398421+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T19:16:24.965057382+05:30","level":"INFO","msg":"created new stream","id":"ppvwhaf2"}
+{"time":"2024-10-10T19:16:24.965119202+05:30","level":"INFO","msg":"stream: started","id":"ppvwhaf2"}
+{"time":"2024-10-10T19:16:24.965155018+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ppvwhaf2"}}
+{"time":"2024-10-10T19:16:24.965230866+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ppvwhaf2"}}
+{"time":"2024-10-10T19:16:24.9652824+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ppvwhaf2"}}
+{"time":"2024-10-10T19:16:26.546245284+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T19:16:26.546972016+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T19:16:30.366570633+05:30","level":"INFO","msg":"stream: closing","id":"ppvwhaf2"}
+{"time":"2024-10-10T19:16:30.366738792+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T19:16:30.366769838+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T19:16:31.639678558+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T19:16:32.169666652+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ppvwhaf2"}}
+{"time":"2024-10-10T19:16:32.169730793+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ppvwhaf2"}}
+{"time":"2024-10-10T19:16:32.169724734+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ppvwhaf2"}}
+{"time":"2024-10-10T19:16:32.169827041+05:30","level":"INFO","msg":"stream: closed","id":"ppvwhaf2"}

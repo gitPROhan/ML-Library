@@ -1,0 +1,13 @@
+{"time":"2024-10-10T16:52:52.085763267+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T16:52:52.085775918+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_165252-56e9rrvz/logs/debug-core.log"}
+{"time":"2024-10-10T16:52:52.104380119+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T16:52:52.106455228+05:30","level":"INFO","msg":"created new stream","id":"56e9rrvz"}
+{"time":"2024-10-10T16:52:52.106474598+05:30","level":"INFO","msg":"stream: started","id":"56e9rrvz"}
+{"time":"2024-10-10T16:52:52.106492962+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"56e9rrvz"}}
+{"time":"2024-10-10T16:52:52.106543547+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"56e9rrvz"}}
+{"time":"2024-10-10T16:52:52.106518483+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"56e9rrvz"}}
+{"time":"2024-10-10T16:52:52.518231658+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T16:52:52.519735559+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T16:52:53.236777465+05:30","level":"INFO","msg":"stream: closing","id":"56e9rrvz"}
+{"time":"2024-10-10T16:52:53.237582828+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T16:52:53.23807381+05:30","level":"INFO","msg":"Stopped system monitor"}

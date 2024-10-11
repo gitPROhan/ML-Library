@@ -1,0 +1,18 @@
+{"time":"2024-10-08T15:11:28.571913939+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T15:11:28.571931728+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_151128-fs24wnvz/logs/debug-core.log"}
+{"time":"2024-10-08T15:11:28.572079899+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T15:11:28.574051669+05:30","level":"INFO","msg":"created new stream","id":"fs24wnvz"}
+{"time":"2024-10-08T15:11:28.574080913+05:30","level":"INFO","msg":"stream: started","id":"fs24wnvz"}
+{"time":"2024-10-08T15:11:28.574106+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"fs24wnvz"}}
+{"time":"2024-10-08T15:11:28.574149475+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"fs24wnvz"}}
+{"time":"2024-10-08T15:11:28.574105857+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"fs24wnvz"}}
+{"time":"2024-10-08T15:11:29.065633175+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T15:11:29.0660439+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T15:11:31.210754978+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T15:11:31.210810036+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T15:11:32.404890913+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T15:11:33.791851765+05:30","level":"INFO","msg":"stream: closing","id":"fs24wnvz"}
+{"time":"2024-10-08T15:11:33.791894586+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"fs24wnvz"}}
+{"time":"2024-10-08T15:11:33.791933991+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"fs24wnvz"}}
+{"time":"2024-10-08T15:11:33.792000679+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"fs24wnvz"}}
+{"time":"2024-10-08T15:11:33.792138856+05:30","level":"INFO","msg":"stream: closed","id":"fs24wnvz"}

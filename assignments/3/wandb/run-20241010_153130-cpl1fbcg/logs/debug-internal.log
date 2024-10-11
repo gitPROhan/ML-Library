@@ -1,0 +1,18 @@
+{"time":"2024-10-10T15:31:30.270212439+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T15:31:30.27021988+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_153130-cpl1fbcg/logs/debug-core.log"}
+{"time":"2024-10-10T15:31:30.277776068+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T15:31:30.280988752+05:30","level":"INFO","msg":"created new stream","id":"cpl1fbcg"}
+{"time":"2024-10-10T15:31:30.281025687+05:30","level":"INFO","msg":"stream: started","id":"cpl1fbcg"}
+{"time":"2024-10-10T15:31:30.281069527+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"cpl1fbcg"}}
+{"time":"2024-10-10T15:31:30.281060113+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"cpl1fbcg"}}
+{"time":"2024-10-10T15:31:30.28106128+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"cpl1fbcg"}}
+{"time":"2024-10-10T15:31:30.67941519+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T15:31:30.679979189+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T15:31:32.124787925+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T15:31:32.124815594+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T15:31:33.363451534+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T15:31:34.895984248+05:30","level":"INFO","msg":"stream: closing","id":"cpl1fbcg"}
+{"time":"2024-10-10T15:31:34.896008542+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"cpl1fbcg"}}
+{"time":"2024-10-10T15:31:34.896027919+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"cpl1fbcg"}}
+{"time":"2024-10-10T15:31:34.896076153+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"cpl1fbcg"}}
+{"time":"2024-10-10T15:31:34.896102182+05:30","level":"INFO","msg":"stream: closed","id":"cpl1fbcg"}

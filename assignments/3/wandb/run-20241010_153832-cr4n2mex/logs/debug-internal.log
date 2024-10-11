@@ -1,0 +1,18 @@
+{"time":"2024-10-10T15:38:32.506502083+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T15:38:32.506514445+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_153832-cr4n2mex/logs/debug-core.log"}
+{"time":"2024-10-10T15:38:32.518814144+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T15:38:32.521021787+05:30","level":"INFO","msg":"created new stream","id":"cr4n2mex"}
+{"time":"2024-10-10T15:38:32.521040007+05:30","level":"INFO","msg":"stream: started","id":"cr4n2mex"}
+{"time":"2024-10-10T15:38:32.521045847+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"cr4n2mex"}}
+{"time":"2024-10-10T15:38:32.521083938+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"cr4n2mex"}}
+{"time":"2024-10-10T15:38:32.521062001+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"cr4n2mex"}}
+{"time":"2024-10-10T15:38:32.985231915+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T15:38:32.985939286+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T15:38:34.060477567+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T15:38:34.06052037+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T15:38:35.94309206+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T15:38:37.439188132+05:30","level":"INFO","msg":"stream: closing","id":"cr4n2mex"}
+{"time":"2024-10-10T15:38:37.439207138+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"cr4n2mex"}}
+{"time":"2024-10-10T15:38:37.439229027+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"cr4n2mex"}}
+{"time":"2024-10-10T15:38:37.43925075+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"cr4n2mex"}}
+{"time":"2024-10-10T15:38:37.439273162+05:30","level":"INFO","msg":"stream: closed","id":"cr4n2mex"}

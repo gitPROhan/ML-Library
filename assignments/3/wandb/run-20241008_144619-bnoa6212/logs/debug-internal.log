@@ -1,0 +1,18 @@
+{"time":"2024-10-08T14:46:19.868848556+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T14:46:19.868889711+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_144619-bnoa6212/logs/debug-core.log"}
+{"time":"2024-10-08T14:46:19.869143711+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T14:46:19.872811207+05:30","level":"INFO","msg":"created new stream","id":"bnoa6212"}
+{"time":"2024-10-08T14:46:19.872872261+05:30","level":"INFO","msg":"stream: started","id":"bnoa6212"}
+{"time":"2024-10-08T14:46:19.87294226+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"bnoa6212"}}
+{"time":"2024-10-08T14:46:19.872937756+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"bnoa6212"}}
+{"time":"2024-10-08T14:46:19.873001907+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"bnoa6212"}}
+{"time":"2024-10-08T14:46:20.496465946+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T14:46:20.496990435+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T14:46:23.872379902+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T14:46:23.872468911+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T14:46:25.018123318+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T14:46:26.560127033+05:30","level":"INFO","msg":"stream: closing","id":"bnoa6212"}
+{"time":"2024-10-08T14:46:26.560170192+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"bnoa6212"}}
+{"time":"2024-10-08T14:46:26.560221861+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"bnoa6212"}}
+{"time":"2024-10-08T14:46:26.56024098+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"bnoa6212"}}
+{"time":"2024-10-08T14:46:26.560421293+05:30","level":"INFO","msg":"stream: closed","id":"bnoa6212"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-09T23:40:05.912410483+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-09T23:40:05.912430668+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241009_234005-znaivesm/logs/debug-core.log"}
+{"time":"2024-10-09T23:40:05.936793166+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-09T23:40:05.942981082+05:30","level":"INFO","msg":"created new stream","id":"znaivesm"}
+{"time":"2024-10-09T23:40:05.943019576+05:30","level":"INFO","msg":"stream: started","id":"znaivesm"}
+{"time":"2024-10-09T23:40:05.943065979+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"znaivesm"}}
+{"time":"2024-10-09T23:40:05.943051719+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"znaivesm"}}
+{"time":"2024-10-09T23:40:05.943064829+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"znaivesm"}}
+{"time":"2024-10-09T23:40:06.530397649+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-09T23:40:06.532112114+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-09T23:40:08.380697595+05:30","level":"INFO","msg":"stream: closing","id":"znaivesm"}
+{"time":"2024-10-09T23:40:08.380758223+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-09T23:40:08.380837078+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-09T23:40:10.505741694+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-09T23:40:11.222184435+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"znaivesm"}}
+{"time":"2024-10-09T23:40:11.222284964+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"znaivesm"}}
+{"time":"2024-10-09T23:40:11.222265503+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"znaivesm"}}
+{"time":"2024-10-09T23:40:11.222507304+05:30","level":"INFO","msg":"stream: closed","id":"znaivesm"}

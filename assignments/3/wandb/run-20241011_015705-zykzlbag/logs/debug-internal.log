@@ -1,0 +1,18 @@
+{"time":"2024-10-11T01:57:05.606810796+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T01:57:05.606829311+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_015705-zykzlbag/logs/debug-core.log"}
+{"time":"2024-10-11T01:57:05.623280288+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T01:57:05.627502895+05:30","level":"INFO","msg":"created new stream","id":"zykzlbag"}
+{"time":"2024-10-11T01:57:05.627579353+05:30","level":"INFO","msg":"stream: started","id":"zykzlbag"}
+{"time":"2024-10-11T01:57:05.62758869+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"zykzlbag"}}
+{"time":"2024-10-11T01:57:05.62760728+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"zykzlbag"}}
+{"time":"2024-10-11T01:57:05.627606693+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"zykzlbag"}}
+{"time":"2024-10-11T01:57:06.020153417+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T01:57:06.021174646+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T01:57:06.785050811+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T01:57:06.785100536+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T01:57:08.696776502+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T01:57:10.178937344+05:30","level":"INFO","msg":"stream: closing","id":"zykzlbag"}
+{"time":"2024-10-11T01:57:10.178978461+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"zykzlbag"}}
+{"time":"2024-10-11T01:57:10.179037228+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"zykzlbag"}}
+{"time":"2024-10-11T01:57:10.179058746+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"zykzlbag"}}
+{"time":"2024-10-11T01:57:10.179176029+05:30","level":"INFO","msg":"stream: closed","id":"zykzlbag"}

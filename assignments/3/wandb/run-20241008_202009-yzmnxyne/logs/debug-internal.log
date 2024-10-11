@@ -1,0 +1,18 @@
+{"time":"2024-10-08T20:20:09.935867273+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T20:20:09.935910043+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_202009-yzmnxyne/logs/debug-core.log"}
+{"time":"2024-10-08T20:20:09.943410108+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T20:20:09.95119015+05:30","level":"INFO","msg":"created new stream","id":"yzmnxyne"}
+{"time":"2024-10-08T20:20:09.951261916+05:30","level":"INFO","msg":"stream: started","id":"yzmnxyne"}
+{"time":"2024-10-08T20:20:09.951291468+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"yzmnxyne"}}
+{"time":"2024-10-08T20:20:09.951342516+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"yzmnxyne"}}
+{"time":"2024-10-08T20:20:09.95136039+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"yzmnxyne"}}
+{"time":"2024-10-08T20:20:13.625066088+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T20:20:13.62666145+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T20:20:16.324292002+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T20:20:16.324428733+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T20:20:20.728489774+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T20:20:24.355284545+05:30","level":"INFO","msg":"stream: closing","id":"yzmnxyne"}
+{"time":"2024-10-08T20:20:24.355324481+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"yzmnxyne"}}
+{"time":"2024-10-08T20:20:24.355383333+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"yzmnxyne"}}
+{"time":"2024-10-08T20:20:24.355403712+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"yzmnxyne"}}
+{"time":"2024-10-08T20:20:24.355542612+05:30","level":"INFO","msg":"stream: closed","id":"yzmnxyne"}

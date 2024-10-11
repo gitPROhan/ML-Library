@@ -1,0 +1,18 @@
+{"time":"2024-10-11T10:45:10.375085112+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-11T10:45:10.375114615+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241011_104510-04rkiaai/logs/debug-core.log"}
+{"time":"2024-10-11T10:45:10.391365864+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-11T10:45:10.397292669+05:30","level":"INFO","msg":"created new stream","id":"04rkiaai"}
+{"time":"2024-10-11T10:45:10.397342464+05:30","level":"INFO","msg":"stream: started","id":"04rkiaai"}
+{"time":"2024-10-11T10:45:10.397389899+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"04rkiaai"}}
+{"time":"2024-10-11T10:45:10.397441951+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"04rkiaai"}}
+{"time":"2024-10-11T10:45:10.3974887+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"04rkiaai"}}
+{"time":"2024-10-11T10:45:10.983258993+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-11T10:45:10.984526676+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-11T10:45:14.265952507+05:30","level":"INFO","msg":"stream: closing","id":"04rkiaai"}
+{"time":"2024-10-11T10:45:14.265975816+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-11T10:45:14.266027288+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-11T10:45:15.833838826+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-11T10:45:16.41565566+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"04rkiaai"}}
+{"time":"2024-10-11T10:45:16.415716429+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"04rkiaai"}}
+{"time":"2024-10-11T10:45:16.415798356+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"04rkiaai"}}
+{"time":"2024-10-11T10:45:16.415988766+05:30","level":"INFO","msg":"stream: closed","id":"04rkiaai"}

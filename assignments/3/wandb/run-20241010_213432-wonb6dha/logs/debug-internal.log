@@ -1,0 +1,18 @@
+{"time":"2024-10-10T21:34:32.257374887+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T21:34:32.257382512+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_213432-wonb6dha/logs/debug-core.log"}
+{"time":"2024-10-10T21:34:32.267401936+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T21:34:32.268771063+05:30","level":"INFO","msg":"created new stream","id":"wonb6dha"}
+{"time":"2024-10-10T21:34:32.268782051+05:30","level":"INFO","msg":"stream: started","id":"wonb6dha"}
+{"time":"2024-10-10T21:34:32.268808601+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"wonb6dha"}}
+{"time":"2024-10-10T21:34:32.268853523+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"wonb6dha"}}
+{"time":"2024-10-10T21:34:32.268849685+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"wonb6dha"}}
+{"time":"2024-10-10T21:34:32.664707732+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T21:34:32.665992573+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T21:34:33.46263328+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T21:34:33.462722496+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T21:34:34.750881675+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T21:34:36.461678264+05:30","level":"INFO","msg":"stream: closing","id":"wonb6dha"}
+{"time":"2024-10-10T21:34:36.461699219+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"wonb6dha"}}
+{"time":"2024-10-10T21:34:36.461722936+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"wonb6dha"}}
+{"time":"2024-10-10T21:34:36.461745866+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"wonb6dha"}}
+{"time":"2024-10-10T21:34:36.461781769+05:30","level":"INFO","msg":"stream: closed","id":"wonb6dha"}

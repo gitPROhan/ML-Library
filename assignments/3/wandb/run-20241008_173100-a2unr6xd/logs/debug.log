@@ -1,0 +1,62 @@
+2024-10-08 17:31:00,094 INFO    Thread-4 (_run_job):14297 [wandb_setup.py:_flush():79] Current SDK version is 0.18.3
+2024-10-08 17:31:00,094 INFO    Thread-4 (_run_job):14297 [wandb_setup.py:_flush():79] Configure stats pid to 14297
+2024-10-08 17:31:00,094 INFO    Thread-4 (_run_job):14297 [wandb_setup.py:_flush():79] Loading settings from /home/rohan/.config/wandb/settings
+2024-10-08 17:31:00,094 INFO    Thread-4 (_run_job):14297 [wandb_setup.py:_flush():79] Loading settings from /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/settings
+2024-10-08 17:31:00,094 INFO    Thread-4 (_run_job):14297 [wandb_setup.py:_flush():79] Loading settings from environment variables: {'project': 'mlp_hyperparameter_tuning', 'entity': 'rohanshridhar1-iiit-hyderabad', 'root_dir': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3', 'sweep_id': 'sehkfxmd', 'run_id': 'a2unr6xd', 'sweep_param_path': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/sweep-sehkfxmd/config-a2unr6xd.yaml'}
+2024-10-08 17:31:00,095 INFO    Thread-4 (_run_job):14297 [wandb_setup.py:_flush():79] Applying setup settings: {'mode': None, '_disable_service': None}
+2024-10-08 17:31:00,095 INFO    Thread-4 (_run_job):14297 [wandb_setup.py:_flush():79] Inferring run settings from compute environment: {'program_relpath': 'assignments/3/a3.py', 'program_abspath': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py', 'program': '/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py'}
+2024-10-08 17:31:00,095 INFO    Thread-4 (_run_job):14297 [wandb_init.py:_log_setup():532] Logging user logs to /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_173100-a2unr6xd/logs/debug.log
+2024-10-08 17:31:00,095 INFO    Thread-4 (_run_job):14297 [wandb_init.py:_log_setup():533] Logging internal logs to /home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_173100-a2unr6xd/logs/debug-internal.log
+2024-10-08 17:31:00,095 INFO    Thread-4 (_run_job):14297 [wandb_init.py:init():617] calling init triggers
+2024-10-08 17:31:00,095 INFO    Thread-4 (_run_job):14297 [wandb_init.py:init():624] wandb.init called with sweep_config: {'activation_function': 'sigmoid', 'hidden_neurons': [32, 64], 'learning_rate': 0.01, 'optimizer': 'sgd'}
+config: {}
+2024-10-08 17:31:00,095 INFO    Thread-4 (_run_job):14297 [wandb_init.py:init():662] wandb.init() called when a run is still active
+2024-10-08 17:31:00,095 ERROR   Thread-4 (_run_job):14297 [wandb_init.py:init():1262] error in wandb.init()
+Traceback (most recent call last):
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 1252, in init
+    return wi.init()
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_init.py", line 663, in init
+    with telemetry.context() as tel:
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/telemetry.py", line 42, in __exit__
+    self._run._telemetry_callback(self._obj)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 806, in _telemetry_callback
+    self._telemetry_flush()
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 819, in _telemetry_flush
+    self._backend.interface._publish_telemetry(self._telemetry_obj)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/interface/interface_shared.py", line 101, in _publish_telemetry
+    self._publish(rec)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/interface/interface_sock.py", line 51, in _publish
+    self._sock_client.send_record_publish(record)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/sock_client.py", line 225, in send_record_publish
+    self.send_server_request(server_req)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/sock_client.py", line 157, in send_server_request
+    self._send_message(msg)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/sock_client.py", line 154, in _send_message
+    self._sendall_with_error_handle(header + data)
+  File "/home/rohan/.local/lib/python3.10/site-packages/wandb/sdk/lib/sock_client.py", line 132, in _sendall_with_error_handle
+    sent = self._sock.send(data)
+BrokenPipeError: [Errno 32] Broken pipe
+2024-10-08 17:31:00,502 INFO    Thread-4 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:31:02,967 INFO    Thread-6 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:31:13,378 INFO    Thread-7 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:31:23,958 INFO    Thread-8 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:31:34,382 INFO    Thread-9 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:31:35,702 INFO    Thread-10 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:31:46,147 INFO    Thread-11 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:31:56,585 INFO    Thread-12 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:32:07,163 INFO    Thread-13 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:32:08,600 INFO    Thread-14 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:32:19,016 INFO    Thread-15 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:32:29,486 INFO    Thread-16 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:32:39,941 INFO    Thread-17 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:32:42,694 INFO    Thread-18 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:32:53,122 INFO    Thread-19 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:33:03,567 INFO    Thread-20 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:33:14,045 INFO    Thread-21 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:33:15,464 INFO    Thread-22 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:33:25,909 INFO    Thread-23 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:33:27,960 INFO    Thread-24 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:33:38,405 INFO    Thread-25 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:33:48,832 INFO    Thread-26 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:33:50,089 INFO    Thread-27 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94
+2024-10-08 17:34:00,623 INFO    Thread-28 (_run_job):14297 [wandb_run.py:_finish():2164] finishing run rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/kiovke94

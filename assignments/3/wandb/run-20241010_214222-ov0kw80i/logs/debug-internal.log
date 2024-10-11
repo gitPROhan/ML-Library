@@ -1,0 +1,19 @@
+{"time":"2024-10-10T21:42:22.581260719+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T21:42:22.58127825+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_214222-ov0kw80i/logs/debug-core.log"}
+{"time":"2024-10-10T21:42:22.587914175+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T21:42:22.594269617+05:30","level":"INFO","msg":"created new stream","id":"ov0kw80i"}
+{"time":"2024-10-10T21:42:22.594345394+05:30","level":"INFO","msg":"stream: started","id":"ov0kw80i"}
+{"time":"2024-10-10T21:42:22.594386331+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ov0kw80i"}}
+{"time":"2024-10-10T21:42:22.594424904+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ov0kw80i"}}
+{"time":"2024-10-10T21:42:22.594372058+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ov0kw80i"}}
+{"time":"2024-10-10T21:42:23.005817118+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T21:42:23.006400654+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T21:42:23.783499288+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T21:42:23.783559761+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T21:42:54.363553805+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2024-10-10T21:42:57.519578138+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T21:42:58.878151407+05:30","level":"INFO","msg":"stream: closing","id":"ov0kw80i"}
+{"time":"2024-10-10T21:42:58.878177687+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ov0kw80i"}}
+{"time":"2024-10-10T21:42:58.878210922+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ov0kw80i"}}
+{"time":"2024-10-10T21:42:58.878219417+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ov0kw80i"}}
+{"time":"2024-10-10T21:42:58.878300842+05:30","level":"INFO","msg":"stream: closed","id":"ov0kw80i"}

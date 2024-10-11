@@ -1,0 +1,18 @@
+{"time":"2024-10-08T21:24:18.757701387+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T21:24:18.757743205+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_212418-phkowl7w/logs/debug-core.log"}
+{"time":"2024-10-08T21:24:18.771220294+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T21:24:18.778996357+05:30","level":"INFO","msg":"created new stream","id":"phkowl7w"}
+{"time":"2024-10-08T21:24:18.779148164+05:30","level":"INFO","msg":"stream: started","id":"phkowl7w"}
+{"time":"2024-10-08T21:24:18.779241429+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"phkowl7w"}}
+{"time":"2024-10-08T21:24:18.779266508+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"phkowl7w"}}
+{"time":"2024-10-08T21:24:18.779231043+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"phkowl7w"}}
+{"time":"2024-10-08T21:24:19.362119028+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T21:24:19.363504004+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T21:24:22.000741787+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T21:24:22.000847949+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T21:24:23.13849796+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T21:24:24.651910524+05:30","level":"INFO","msg":"stream: closing","id":"phkowl7w"}
+{"time":"2024-10-08T21:24:24.65196173+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"phkowl7w"}}
+{"time":"2024-10-08T21:24:24.651988264+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"phkowl7w"}}
+{"time":"2024-10-08T21:24:24.652052412+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"phkowl7w"}}
+{"time":"2024-10-08T21:24:24.652130442+05:30","level":"INFO","msg":"stream: closed","id":"phkowl7w"}

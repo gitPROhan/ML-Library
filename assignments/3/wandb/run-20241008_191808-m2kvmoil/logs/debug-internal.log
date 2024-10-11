@@ -1,0 +1,18 @@
+{"time":"2024-10-08T19:18:08.575055448+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T19:18:08.575107801+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_191808-m2kvmoil/logs/debug-core.log"}
+{"time":"2024-10-08T19:18:08.584590033+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T19:18:08.596045554+05:30","level":"INFO","msg":"created new stream","id":"m2kvmoil"}
+{"time":"2024-10-08T19:18:08.596198811+05:30","level":"INFO","msg":"stream: started","id":"m2kvmoil"}
+{"time":"2024-10-08T19:18:08.596282756+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"m2kvmoil"}}
+{"time":"2024-10-08T19:18:08.596250611+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"m2kvmoil"}}
+{"time":"2024-10-08T19:18:08.596271285+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"m2kvmoil"}}
+{"time":"2024-10-08T19:18:09.030711548+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T19:18:09.033552248+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T19:18:12.317920069+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T19:18:12.318041693+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T19:18:13.713093582+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T19:18:15.402588352+05:30","level":"INFO","msg":"stream: closing","id":"m2kvmoil"}
+{"time":"2024-10-08T19:18:15.402643496+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"m2kvmoil"}}
+{"time":"2024-10-08T19:18:15.402716312+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"m2kvmoil"}}
+{"time":"2024-10-08T19:18:15.402775832+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"m2kvmoil"}}
+{"time":"2024-10-08T19:18:15.402951853+05:30","level":"INFO","msg":"stream: closed","id":"m2kvmoil"}

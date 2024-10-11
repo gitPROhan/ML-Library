@@ -1,0 +1,18 @@
+{"time":"2024-10-10T15:32:55.693413398+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T15:32:55.693425756+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_153255-zyompa09/logs/debug-core.log"}
+{"time":"2024-10-10T15:32:55.708538172+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T15:32:55.709673035+05:30","level":"INFO","msg":"created new stream","id":"zyompa09"}
+{"time":"2024-10-10T15:32:55.709688664+05:30","level":"INFO","msg":"stream: started","id":"zyompa09"}
+{"time":"2024-10-10T15:32:55.709698017+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"zyompa09"}}
+{"time":"2024-10-10T15:32:55.709690943+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"zyompa09"}}
+{"time":"2024-10-10T15:32:55.709708388+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"zyompa09"}}
+{"time":"2024-10-10T15:32:56.75019007+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T15:32:56.750858949+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T15:32:58.125394114+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T15:32:58.125430393+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T15:32:59.305007701+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T15:33:00.849772203+05:30","level":"INFO","msg":"stream: closing","id":"zyompa09"}
+{"time":"2024-10-10T15:33:00.849812006+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"zyompa09"}}
+{"time":"2024-10-10T15:33:00.849855368+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"zyompa09"}}
+{"time":"2024-10-10T15:33:00.849931761+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"zyompa09"}}
+{"time":"2024-10-10T15:33:00.849998953+05:30","level":"INFO","msg":"stream: closed","id":"zyompa09"}

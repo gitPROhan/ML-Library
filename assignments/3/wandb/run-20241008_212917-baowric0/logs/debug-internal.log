@@ -1,0 +1,18 @@
+{"time":"2024-10-08T21:29:17.957058849+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T21:29:17.957104502+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_212917-baowric0/logs/debug-core.log"}
+{"time":"2024-10-08T21:29:17.978817977+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T21:29:17.982279716+05:30","level":"INFO","msg":"created new stream","id":"baowric0"}
+{"time":"2024-10-08T21:29:17.982325322+05:30","level":"INFO","msg":"stream: started","id":"baowric0"}
+{"time":"2024-10-08T21:29:17.982353104+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"baowric0"}}
+{"time":"2024-10-08T21:29:17.98241496+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"baowric0"}}
+{"time":"2024-10-08T21:29:17.982362544+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"baowric0"}}
+{"time":"2024-10-08T21:29:18.562494236+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T21:29:18.563963625+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T21:29:35.226922096+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T21:29:35.227068343+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T21:29:37.06928884+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T21:29:38.498663702+05:30","level":"INFO","msg":"stream: closing","id":"baowric0"}
+{"time":"2024-10-08T21:29:38.498696267+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"baowric0"}}
+{"time":"2024-10-08T21:29:38.498748545+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"baowric0"}}
+{"time":"2024-10-08T21:29:38.498802722+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"baowric0"}}
+{"time":"2024-10-08T21:29:38.498900589+05:30","level":"INFO","msg":"stream: closed","id":"baowric0"}

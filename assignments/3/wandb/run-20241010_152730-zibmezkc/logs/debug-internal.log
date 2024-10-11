@@ -1,0 +1,18 @@
+{"time":"2024-10-10T15:27:30.209238552+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T15:27:30.209254482+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_152730-zibmezkc/logs/debug-core.log"}
+{"time":"2024-10-10T15:27:30.216189133+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T15:27:30.218592032+05:30","level":"INFO","msg":"created new stream","id":"zibmezkc"}
+{"time":"2024-10-10T15:27:30.218618735+05:30","level":"INFO","msg":"stream: started","id":"zibmezkc"}
+{"time":"2024-10-10T15:27:30.21864459+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"zibmezkc"}}
+{"time":"2024-10-10T15:27:30.218706203+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"zibmezkc"}}
+{"time":"2024-10-10T15:27:30.218735111+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"zibmezkc"}}
+{"time":"2024-10-10T15:27:30.624875097+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T15:27:30.625993253+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T15:27:31.61325418+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T15:27:31.613294147+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T15:27:32.74842752+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T15:27:34.257359141+05:30","level":"INFO","msg":"stream: closing","id":"zibmezkc"}
+{"time":"2024-10-10T15:27:34.257406476+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"zibmezkc"}}
+{"time":"2024-10-10T15:27:34.257421394+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"zibmezkc"}}
+{"time":"2024-10-10T15:27:34.257440325+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"zibmezkc"}}
+{"time":"2024-10-10T15:27:34.257480126+05:30","level":"INFO","msg":"stream: closed","id":"zibmezkc"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-08T14:44:57.746661661+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-08T14:44:57.7467035+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241008_144457-gammevih/logs/debug-core.log"}
+{"time":"2024-10-08T14:44:57.746959706+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-08T14:44:57.75033856+05:30","level":"INFO","msg":"created new stream","id":"gammevih"}
+{"time":"2024-10-08T14:44:57.750392938+05:30","level":"INFO","msg":"stream: started","id":"gammevih"}
+{"time":"2024-10-08T14:44:57.750454693+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"gammevih"}}
+{"time":"2024-10-08T14:44:57.750459821+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"gammevih"}}
+{"time":"2024-10-08T14:44:57.750518727+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"gammevih"}}
+{"time":"2024-10-08T14:44:58.503693239+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-08T14:44:58.504078312+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-08T14:45:01.300172089+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-08T14:45:01.300244484+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-08T14:45:02.51296145+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-08T14:45:03.885567975+05:30","level":"INFO","msg":"stream: closing","id":"gammevih"}
+{"time":"2024-10-08T14:45:03.88561588+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"gammevih"}}
+{"time":"2024-10-08T14:45:03.885678582+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"gammevih"}}
+{"time":"2024-10-08T14:45:03.885699998+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"gammevih"}}
+{"time":"2024-10-08T14:45:03.885881336+05:30","level":"INFO","msg":"stream: closed","id":"gammevih"}

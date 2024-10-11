@@ -1,0 +1,18 @@
+{"time":"2024-10-10T22:11:19.95085817+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T22:11:19.950866641+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_221119-glcn8g21/logs/debug-core.log"}
+{"time":"2024-10-10T22:11:19.959908792+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T22:11:19.961938506+05:30","level":"INFO","msg":"created new stream","id":"glcn8g21"}
+{"time":"2024-10-10T22:11:19.961960136+05:30","level":"INFO","msg":"stream: started","id":"glcn8g21"}
+{"time":"2024-10-10T22:11:19.961983645+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"glcn8g21"}}
+{"time":"2024-10-10T22:11:19.9620011+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"glcn8g21"}}
+{"time":"2024-10-10T22:11:19.962024538+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"glcn8g21"}}
+{"time":"2024-10-10T22:11:20.364866444+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T22:11:20.365253001+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T22:11:21.066680762+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T22:11:21.066710977+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T22:11:22.959367025+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T22:11:24.548466996+05:30","level":"INFO","msg":"stream: closing","id":"glcn8g21"}
+{"time":"2024-10-10T22:11:24.548479269+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"glcn8g21"}}
+{"time":"2024-10-10T22:11:24.548498464+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"glcn8g21"}}
+{"time":"2024-10-10T22:11:24.548496641+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"glcn8g21"}}
+{"time":"2024-10-10T22:11:24.548576323+05:30","level":"INFO","msg":"stream: closed","id":"glcn8g21"}

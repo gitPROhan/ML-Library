@@ -1,0 +1,19 @@
+{"time":"2024-10-10T21:36:39.990470894+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-10T21:36:39.990495165+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241010_213639-pl264p89/logs/debug-core.log"}
+{"time":"2024-10-10T21:36:39.997104926+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-10T21:36:39.999959958+05:30","level":"INFO","msg":"created new stream","id":"pl264p89"}
+{"time":"2024-10-10T21:36:39.999983224+05:30","level":"INFO","msg":"stream: started","id":"pl264p89"}
+{"time":"2024-10-10T21:36:40.000006274+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"pl264p89"}}
+{"time":"2024-10-10T21:36:40.000040786+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"pl264p89"}}
+{"time":"2024-10-10T21:36:40.000063969+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"pl264p89"}}
+{"time":"2024-10-10T21:36:40.392004835+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-10T21:36:40.392554735+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-10T21:36:41.838448663+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-10T21:36:41.838520176+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-10T21:36:43.065206761+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-10T21:36:44.585575697+05:30","level":"INFO","msg":"stream: closing","id":"pl264p89"}
+{"time":"2024-10-10T21:36:44.585593955+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"pl264p89"}}
+{"time":"2024-10-10T21:36:44.585615619+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"pl264p89"}}
+{"time":"2024-10-10T21:36:44.585648237+05:30","level":"ERROR","msg":"runfiles: CreateRunFiles returned error: api: failed sending: POST https://api.wandb.ai/graphql giving up after 1 attempt(s): context canceled"}
+{"time":"2024-10-10T21:36:44.585654908+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"pl264p89"}}
+{"time":"2024-10-10T21:36:44.585686447+05:30","level":"INFO","msg":"stream: closed","id":"pl264p89"}
