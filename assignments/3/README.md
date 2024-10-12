@@ -42,7 +42,7 @@ The processed data has been stored in `../../data/interim/WineQT_processed.csv`.
 ### Hyperparameter Tuning
 
 - Wandb sweep link: [MLP Classification Hyperparameter Tuning](https://wandb.ai/rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/sweeps/xaw3ryfb?nw=nwuserrohanshridhar1)
-- Hyperparameter tuning results: `hyperparameter_tuning_results.csv`
+- Hyperparameter tuning results: `hyperparameter_tuning_results_wine.csv`
 - Best model parameters: `best_model_params_wine.txt`
 
 Best model parameters:
@@ -96,6 +96,7 @@ Gradient check results:
 
 - Processed data: `../../data/interim/advertisement_processed.csv`
 - Wandb sweep link: [MLP Multi-Label Classification Hyperparameter Tuning](https://wandb.ai/rohanshridhar1-iiit-hyderabad/mlp_classification_multilabel_hyperparameter_tuning/sweeps/1145v6lz?nw=nwuserrohanshridhar1)
+- Hyperparameter tuning results: `hyperparameter_tuning_results_advertisement.csv`
 - Best model parameters: `best_model_params_advertisement.txt`
 
 Metrics for the best model on the test set:
@@ -155,7 +156,7 @@ Processed data: `../../data/interim/HousingData_processed.csv`
 ### Hyperparameter Tuning
 
 - Wandb sweep link: [MLP Regression Hyperparameter Tuning](https://wandb.ai/rohanshridhar1-iiit-hyderabad/mlp_regression_hyperparameter_tuning/sweeps/d6lloofc?nw=nwuserrohanshridhar1)
-- Hyperparameter tuning results: `hyperparameter_tuning_results.csv`
+- Hyperparameter tuning results: `hyperparameter_tuning_results_housing.csv`
 - Best model parameters: `best_model_params_housing.txt`
 
 Best model parameters:
@@ -175,6 +176,14 @@ Metrics for the best model on the test set:
 | RMSE | 3.5833 |
 | R2 | 0.3213 |
 
+Gradient check results:
+- Layer 1 - Weight Gradients Check: Relative Difference = 1.26e-09
+- Layer 1 - Bias Gradients Check: Relative Difference = 9.90e-10
+- Layer 2 - Weight Gradients Check: Relative Difference = 1.35e-09
+- Layer 2 - Bias Gradients Check: Relative Difference = 6.04e-10
+- Layer 3 - Weight Gradients Check: Relative Difference = 9.36e-10
+- Layer 3 - Bias Gradients Check: Relative Difference = 1.26e-09
+
 ### MSE vs BCE
 
 Comparison of Mean Squared Error (MSE) and Binary Cross-Entropy (BCE):
@@ -189,40 +198,62 @@ BCE vs Epochs:
 ![BCE vs Epochs](figures/loss_vs_epochs(BCE).png)
 
 Final loss values:
-- MSE: 0.22914248659916248
-- BCE: 0.6703372096098774
+- MSE: 0.2376618136905178
+- BCE: 0.6646861720886023
 
-#### Observations:
+### Observations and Differences: MLP Regression Using MSE and BCE Loss
 
-1. **MSE Model**:
-   - Rapid decrease in loss during first 25-50 epochs
-   - Smooth learning curve
-   - Plateau after 75-100 epochs
-   - Final loss values around 0.20-0.21
-   - No signs of overfitting
+#### 1. **Convergence Behavior:**
+   - **BCE Loss (First Graph):**
+     - The graph starts at a relatively high loss value (around 0.69), which is common for Binary Cross-Entropy (BCE) loss, given its range.
+     - The training loss steadily decreases over 2000 epochs, indicating good convergence.
+     - The validation loss follows a similar decreasing trend, which suggests that the model is generalizing well to the validation data without significant overfitting.
+   - **MSE Loss (Second Graph):**
+     - The Mean Squared Error (MSE) loss starts at a lower value (~0.27), and both training and validation losses decrease smoothly.
+     - The gap between the training and validation losses remains relatively consistent across epochs, indicating stable convergence and minimal overfitting.
 
-2. **BCE Model**:
-   - Higher initial loss values (12 for training, 10.5 for validation)
-   - More dramatic decrease in loss with distinct steps
-   - Convergence around 75-100 epochs
-   - Final loss values approximately 0.75-0.8
-   - Some early fluctuations in validation loss
+#### 2. **Differences Between BCE and MSE Loss:**
+   - **Initial Loss Value:**
+     - BCE starts at a higher loss (due to its nature of dealing with probabilities and binary outputs), while MSE starts lower since it measures direct numerical error (squared difference between predicted and actual values).
+   - **Rate of Convergence:**
+     - BCE shows a slightly quicker initial decline in loss but maintains a smooth downward trajectory.
+     - MSE demonstrates a similar decline across all epochs, and almost converges at the end.
+   - **Validation Loss Behavior:**
+     - Both models show improvement in validation loss, but the BCE model exhibits a more substantial reduction in validation loss, which might suggest better generalization for binary classification tasks compared to MSE.
 
-3. **Key Differences**:
-   - Scale: BCE starts and ends at higher values
-   - Curve shape: BCE shows step-like decreases, MSE is smoother
-   - Training vs Validation: MSE training loss remains higher; BCE ends lower than validation loss
-   - Stability: BCE shows more fluctuations
+#### 3. **Final Observations:**
+   - Both loss functions lead to convergence, but BCE may be better suited for classification tasks due to its more significant drop in validation loss.
+   - The MSE model, though converging smoothly, may be more appropriate for regression tasks where continuous values are predicted.
 
-4. **Convergence**:
-   - Both models converge around 75-100 epochs
-   - Neither shows clear signs of overfitting
-   - BCE has more distinct learning phases
-   - MSE learns more gradually
 
 ### Analysis
 
-No particular pattern is observed in the MSE loss across points in the dataset.
+MSE is low for points for which the MEDV value is in a high frequency range. The following plot shows the frequency distribution of MEDV values:-  
+
+![](figures/housing/MEDV_distribution.png)  
+
+The following plot shows the plot of MSE vs MEDV:-  
+
+![](figures/MSE_vs_MEDV.png)  
+
+As can be seen from the above 2 plots, the density of points with low MSE is highest in the range [15, 25], which is the range with the highest frequency.  
+
+This happens because points having higher frequency affect the model more, and the model trains slightly inclined towards the distribution of these frequencies.  
+
+The code segment used to perform the above analysis is as follows:-  
+
+```python
+squared_errors = (y_test - y_pred) ** 2
+plt.figure(figsize=(10, 6))
+plt.scatter(y_test, squared_errors, color='blue', alpha=0.6)
+plt.title('MSE vs y_test values')
+plt.xlabel('y_test values')
+plt.ylabel('MSE (squared errors)')
+plt.grid(True)
+path = os.path.join("figures", "MSE_vs_MEDV.png")
+plt.savefig(path)
+plt.show()
+```
 
 ## Autoencoders
 

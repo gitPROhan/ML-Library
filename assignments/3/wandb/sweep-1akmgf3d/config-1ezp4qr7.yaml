@@ -1,0 +1,14 @@
+wandb_version: 1
+
+activation_functions:
+  value:
+  - sigmoid
+  - sigmoid
+learning_rate:
+  value: 0.001
+n_neurons_per_layer:
+  value:
+  - 16
+  - 16
+optimizer:
+  value: batch

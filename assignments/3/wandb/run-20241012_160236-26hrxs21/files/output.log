@@ -1,0 +1,117 @@
+Epoch 1/100, Train Loss: 585.1559, Val Loss: 162.9039
+Epoch 2/100, Train Loss: 292.9609, Val Loss: 39.4101
+Epoch 3/100, Train Loss: 123.9085, Val Loss: 27.7526
+Epoch 4/100, Train Loss: 110.7601, Val Loss: 26.2158
+Epoch 5/100, Train Loss: 101.3023, Val Loss: 23.7283
+Epoch 6/100, Train Loss: 93.1292, Val Loss: 21.7301
+Epoch 7/100, Train Loss: 85.9774, Val Loss: 20.4376
+Epoch 8/100, Train Loss: 79.8071, Val Loss: 19.9873
+Epoch 9/100, Train Loss: 74.6094, Val Loss: 20.2508
+Epoch 10/100, Train Loss: 70.2577, Val Loss: 21.1101
+Epoch 11/100, Train Loss: 66.5841, Val Loss: 22.3907
+Epoch 12/100, Train Loss: 63.4680, Val Loss: 23.9305
+Epoch 13/100, Train Loss: 60.7878, Val Loss: 25.5365
+Epoch 14/100, Train Loss: 58.4484, Val Loss: 27.1171
+Epoch 15/100, Train Loss: 56.3512, Val Loss: 28.5596
+Epoch 16/100, Train Loss: 54.4485, Val Loss: 29.8888
+Epoch 17/100, Train Loss: 52.6866, Val Loss: 31.0173
+Epoch 18/100, Train Loss: 51.0490, Val Loss: 32.0413
+Epoch 19/100, Train Loss: 49.5094, Val Loss: 33.0022
+Epoch 20/100, Train Loss: 48.0421, Val Loss: 33.7054
+Epoch 21/100, Train Loss: 46.6363, Val Loss: 34.1168
+Epoch 22/100, Train Loss: 45.3076, Val Loss: 34.5015
+Epoch 23/100, Train Loss: 44.0470, Val Loss: 34.7316
+Epoch 24/100, Train Loss: 42.8511, Val Loss: 35.1162
+Epoch 25/100, Train Loss: 41.6879, Val Loss: 35.4112
+Epoch 26/100, Train Loss: 40.5668, Val Loss: 35.5663
+Epoch 27/100, Train Loss: 39.5043, Val Loss: 35.6590
+Epoch 28/100, Train Loss: 38.4779, Val Loss: 35.8877
+Epoch 29/100, Train Loss: 37.4839, Val Loss: 35.8327
+Epoch 30/100, Train Loss: 36.5459, Val Loss: 35.8990
+Epoch 31/100, Train Loss: 35.6501, Val Loss: 35.7163
+Epoch 32/100, Train Loss: 34.7946, Val Loss: 35.6124
+Epoch 33/100, Train Loss: 33.9695, Val Loss: 35.6248
+Epoch 34/100, Train Loss: 33.1932, Val Loss: 35.6442
+Epoch 35/100, Train Loss: 32.4533, Val Loss: 35.2608
+Epoch 36/100, Train Loss: 31.7803, Val Loss: 35.0969
+Epoch 37/100, Train Loss: 31.1467, Val Loss: 34.8256
+Epoch 38/100, Train Loss: 30.5633, Val Loss: 34.5852
+Epoch 39/100, Train Loss: 30.0341, Val Loss: 34.3466
+Epoch 40/100, Train Loss: 29.5118, Val Loss: 33.8129
+Epoch 41/100, Train Loss: 29.0102, Val Loss: 33.0411
+Epoch 42/100, Train Loss: 28.5940, Val Loss: 32.7093
+Epoch 43/100, Train Loss: 28.2059, Val Loss: 32.4261
+Epoch 44/100, Train Loss: 27.8453, Val Loss: 32.1340
+Epoch 45/100, Train Loss: 27.5162, Val Loss: 31.8766
+Epoch 46/100, Train Loss: 27.2152, Val Loss: 31.6319
+Epoch 47/100, Train Loss: 26.9431, Val Loss: 31.3862
+Epoch 48/100, Train Loss: 26.6921, Val Loss: 31.1542
+Epoch 49/100, Train Loss: 26.4502, Val Loss: 30.8871
+Epoch 50/100, Train Loss: 26.2834, Val Loss: 30.9075
+Epoch 51/100, Train Loss: 26.0714, Val Loss: 30.7365
+Epoch 52/100, Train Loss: 25.8902, Val Loss: 30.6613
+Epoch 53/100, Train Loss: 25.7062, Val Loss: 30.5541
+Epoch 54/100, Train Loss: 25.6551, Val Loss: 30.7901
+Epoch 55/100, Train Loss: 25.5102, Val Loss: 30.7676
+Epoch 56/100, Train Loss: 25.1972, Val Loss: 30.3473
+Epoch 57/100, Train Loss: 24.9408, Val Loss: 29.9696
+Epoch 58/100, Train Loss: 24.9201, Val Loss: 30.1597
+Epoch 59/100, Train Loss: 24.6872, Val Loss: 29.7945
+Epoch 60/100, Train Loss: 24.5732, Val Loss: 29.6380
+Epoch 61/100, Train Loss: 24.4716, Val Loss: 29.4769
+Epoch 62/100, Train Loss: 24.3793, Val Loss: 29.3211
+Epoch 63/100, Train Loss: 24.3068, Val Loss: 29.2043
+Epoch 64/100, Train Loss: 24.2272, Val Loss: 29.0699
+Epoch 65/100, Train Loss: 24.1479, Val Loss: 28.9342
+Epoch 66/100, Train Loss: 24.0771, Val Loss: 28.7984
+Epoch 67/100, Train Loss: 24.0202, Val Loss: 28.6686
+Epoch 68/100, Train Loss: 23.9689, Val Loss: 28.5440
+Epoch 69/100, Train Loss: 23.9112, Val Loss: 28.4238
+Epoch 70/100, Train Loss: 23.8511, Val Loss: 28.3154
+Epoch 71/100, Train Loss: 23.8009, Val Loss: 28.2304
+Epoch 72/100, Train Loss: 23.7385, Val Loss: 28.1200
+Epoch 73/100, Train Loss: 23.6297, Val Loss: 27.8909
+Epoch 74/100, Train Loss: 23.5779, Val Loss: 27.7557
+Epoch 75/100, Train Loss: 23.5264, Val Loss: 27.6217
+Epoch 76/100, Train Loss: 23.4863, Val Loss: 27.5244
+Epoch 77/100, Train Loss: 23.4322, Val Loss: 27.4105
+Epoch 78/100, Train Loss: 23.3852, Val Loss: 27.3047
+Epoch 79/100, Train Loss: 23.3510, Val Loss: 27.2263
+Epoch 80/100, Train Loss: 23.3090, Val Loss: 27.1637
+Epoch 81/100, Train Loss: 23.2508, Val Loss: 27.1094
+Epoch 82/100, Train Loss: 23.1813, Val Loss: 27.0445
+Epoch 83/100, Train Loss: 23.1143, Val Loss: 26.9737
+Epoch 84/100, Train Loss: 23.0595, Val Loss: 26.9110
+Epoch 85/100, Train Loss: 23.0198, Val Loss: 26.8663
+Epoch 86/100, Train Loss: 22.9707, Val Loss: 26.8091
+Epoch 87/100, Train Loss: 22.9024, Val Loss: 26.7510
+Epoch 88/100, Train Loss: 22.8363, Val Loss: 26.7039
+Epoch 89/100, Train Loss: 22.7820, Val Loss: 26.6586
+Epoch 90/100, Train Loss: 22.7221, Val Loss: 26.6149
+Epoch 91/100, Train Loss: 22.6625, Val Loss: 26.5686
+Epoch 92/100, Train Loss: 22.6051, Val Loss: 26.5468
+Epoch 93/100, Train Loss: 22.5428, Val Loss: 26.5005
+Epoch 94/100, Train Loss: 22.3967, Val Loss: 26.2793
+Epoch 95/100, Train Loss: 22.4227, Val Loss: 26.3241
+Epoch 96/100, Train Loss: 22.3731, Val Loss: 26.2412
+Epoch 97/100, Train Loss: 22.3203, Val Loss: 26.1518
+Epoch 98/100, Train Loss: 22.2650, Val Loss: 26.0530
+Epoch 99/100, Train Loss: 22.2086, Val Loss: 25.9562
+Epoch 100/100, Train Loss: 22.1623, Val Loss: 25.8661
+Metrics: MSE: 16.461341822886716, MAE: 3.2412593860185757, RMSE: 4.057257919196993, R2: 0.12992688253250684
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 896, in <module>
+    perform_regression_housing(processed_housing_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 600, in perform_regression_housing
+    model.gradient_check(X_test, y_test)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 333, in gradient_check
+    numerical_grads_W[layer][row, col] >>= 1
+TypeError: ufunc 'right_shift' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 896, in <module>
+    perform_regression_housing(processed_housing_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 600, in perform_regression_housing
+    model.gradient_check(X_test, y_test)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 333, in gradient_check
+    numerical_grads_W[layer][row, col] >>= 1
+TypeError: ufunc 'right_shift' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''

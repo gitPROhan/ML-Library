@@ -1,0 +1,18 @@
+{"time":"2024-10-12T17:01:33.631344861+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T17:01:33.631352364+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_170133-vmzejso5/logs/debug-core.log"}
+{"time":"2024-10-12T17:01:33.643323564+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T17:01:33.646176936+05:30","level":"INFO","msg":"created new stream","id":"vmzejso5"}
+{"time":"2024-10-12T17:01:33.64620434+05:30","level":"INFO","msg":"stream: started","id":"vmzejso5"}
+{"time":"2024-10-12T17:01:33.646244863+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"vmzejso5"}}
+{"time":"2024-10-12T17:01:33.646313691+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"vmzejso5"}}
+{"time":"2024-10-12T17:01:33.646325616+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"vmzejso5"}}
+{"time":"2024-10-12T17:01:34.027002028+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T17:01:34.027393294+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T17:01:54.036538529+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T17:01:54.050966108+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T17:01:55.992176885+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T17:01:57.522329896+05:30","level":"INFO","msg":"stream: closing","id":"vmzejso5"}
+{"time":"2024-10-12T17:01:57.522347095+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"vmzejso5"}}
+{"time":"2024-10-12T17:01:57.522360901+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"vmzejso5"}}
+{"time":"2024-10-12T17:01:57.522395252+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"vmzejso5"}}
+{"time":"2024-10-12T17:01:57.522424448+05:30","level":"INFO","msg":"stream: closed","id":"vmzejso5"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-12T20:52:34.306255135+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T20:52:34.306299194+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_205234-mk4fxi5a/logs/debug-core.log"}
+{"time":"2024-10-12T20:52:34.313211751+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T20:52:34.320854013+05:30","level":"INFO","msg":"created new stream","id":"mk4fxi5a"}
+{"time":"2024-10-12T20:52:34.320939314+05:30","level":"INFO","msg":"stream: started","id":"mk4fxi5a"}
+{"time":"2024-10-12T20:52:34.320966726+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mk4fxi5a"}}
+{"time":"2024-10-12T20:52:34.321020315+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mk4fxi5a"}}
+{"time":"2024-10-12T20:52:34.321005048+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"mk4fxi5a"}}
+{"time":"2024-10-12T20:52:34.778223638+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T20:52:34.781416355+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T20:52:49.426333625+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T20:52:49.426458304+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T20:52:50.637642801+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T20:52:52.698419968+05:30","level":"INFO","msg":"stream: closing","id":"mk4fxi5a"}
+{"time":"2024-10-12T20:52:52.698465716+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mk4fxi5a"}}
+{"time":"2024-10-12T20:52:52.698530426+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mk4fxi5a"}}
+{"time":"2024-10-12T20:52:52.69854527+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"mk4fxi5a"}}
+{"time":"2024-10-12T20:52:52.698690281+05:30","level":"INFO","msg":"stream: closed","id":"mk4fxi5a"}

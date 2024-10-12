@@ -1,0 +1,19 @@
+{"time":"2024-10-12T21:03:31.118276179+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T21:03:31.118322961+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_210331-mzahnjif/logs/debug-core.log"}
+{"time":"2024-10-12T21:03:31.129820563+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T21:03:31.139019888+05:30","level":"INFO","msg":"created new stream","id":"mzahnjif"}
+{"time":"2024-10-12T21:03:31.139102959+05:30","level":"INFO","msg":"stream: started","id":"mzahnjif"}
+{"time":"2024-10-12T21:03:31.139190112+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mzahnjif"}}
+{"time":"2024-10-12T21:03:31.139158865+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"mzahnjif"}}
+{"time":"2024-10-12T21:03:31.139145369+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mzahnjif"}}
+{"time":"2024-10-12T21:03:31.556298913+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T21:03:31.557835692+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T21:03:43.293262366+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T21:03:43.293450456+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T21:03:44.569914036+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T21:05:53.784552058+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/rohanshridhar1-iiit-hyderabad/mlp_classification_hyperparameter_tuning/mzahnjif/file_stream\": dial tcp 35.186.228.49:443: connect: connection timed out"}
+{"time":"2024-10-12T21:05:57.70690943+05:30","level":"INFO","msg":"stream: closing","id":"mzahnjif"}
+{"time":"2024-10-12T21:05:57.706953809+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mzahnjif"}}
+{"time":"2024-10-12T21:05:57.707022634+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mzahnjif"}}
+{"time":"2024-10-12T21:05:57.707056983+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"mzahnjif"}}
+{"time":"2024-10-12T21:05:57.707188028+05:30","level":"INFO","msg":"stream: closed","id":"mzahnjif"}

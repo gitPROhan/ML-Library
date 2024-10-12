@@ -135,7 +135,7 @@ def classify_wine_data():
         n_output=y_train_one_hot.shape[1],
         learning_rate=0.01,
         activation_functions=["sigmoid", "sigmoid"],
-        optimizer="mini-batch",
+        optimizer="sgd",
         batch_size=16,
         epochs=200,
     )
@@ -182,7 +182,7 @@ def train_model_wine():
         activation_functions=config.activation_functions,
         optimizer=config.optimizer,
         batch_size=32,
-        epochs=100,
+        epochs=500,
     )
     mlp.fit(X_train, y_train_one_hot, X_val, y_val_one_hot)
     y_pred_train = mlp.predict(X_train)
@@ -226,9 +226,14 @@ def tune_hyperparameters_wine():
         },
         "parameters": {
             "learning_rate": {"values": [0.01, 0.05, 0.1]},
-            "n_neurons_per_layer": {"values": [[32, 64], [32, 32], [64, 64]]},
+            "n_neurons_per_layer": {"values": [[32, 64], [32, 32], [64, 16]]},
             "activation_functions": {
-                "values": [["sigmoid", "sigmoid"], ["relu", "relu"], ["tanh", "tanh"]]
+                "values": [
+                    ["sigmoid", "sigmoid"],
+                    ["relu", "relu"],
+                    ["tanh", "tanh"],
+                    ["linear", "linear"],
+                ]
             },
             "optimizer": {"values": ["sgd", "batch", "mini-batch"]},
         },
@@ -445,10 +450,10 @@ def classify_advertisement_data():
         n_input=X_train.shape[1],
         n_neurons_per_layer=[48, 16],
         n_output=y_train.shape[1],
-        learning_rate=0.5,
+        learning_rate=0.05,
         activation_functions=["tanh", "tanh"],
         optimizer="mini-batch",
-        epochs=100,
+        epochs=1000,
     )
     mlp.fit(X_train, y_train, X_val, y_val)
     y_pred = mlp.predict(X_val)
@@ -474,7 +479,7 @@ def train_model_advertisement():
         learning_rate=config.learning_rate,
         activation_functions=config.activation_functions,
         optimizer=config.optimizer,
-        epochs=100,
+        epochs=500,
     )
     mlp.fit(X_train, y_train, X_val, y_val)
     y_pred = mlp.predict(X_val)
@@ -512,7 +517,7 @@ def tune_hyperparameters_advertisement():
             "goal": "maximize",
         },
         "parameters": {
-            "learning_rate": {"values": [0.5, 0.1, 0.05]},
+            "learning_rate": {"values": [0.5, 0.1, 1]},
             "n_neurons_per_layer": {"values": [[48, 16], [16, 32], [48, 48]]},
             "activation_functions": {
                 "values": [["sigmoid", "sigmoid"], ["relu", "relu"], ["tanh", "tanh"]]
@@ -568,22 +573,19 @@ def perform_regression_housing(df):
     X = df.drop(columns=["MEDV"]).values
     y = df["MEDV"].values.reshape(-1, 1)
     X_train, y_train, X_val, y_val, X_test, y_test = split_data(X, y, 80, 10)
-    # y_train_std = scaler_y.fit_transform(y_train)
-    # y_test_std = scaler_y.transform(y_test)
     model = MLP(
         n_input=X_train.shape[1],
         n_neurons_per_layer=[16, 8],
         n_output=1,
-        learning_rate=0.0005,
+        learning_rate=0.001,
         activation_functions=["relu", "relu"],
         optimizer="mini-batch",
         batch_size=32,
-        epochs=200,
+        epochs=100,
         task="regression",
     )
     model.fit(X_train, y_train, X_val, y_val)
     y_pred = model.predict(X_test).reshape(-1, 1)
-    # y_pred = scaler_y.inverse_transform(y_pred.reshape(-1, 1))
     errors = y_test - y_pred
     mse = np.mean(errors**2)
     mae = np.mean(np.abs(errors))
@@ -592,17 +594,18 @@ def perform_regression_housing(df):
     ss_residual = np.sum(errors**2)
     r2 = 1 - (ss_residual / ss_total)
     print(f"Metrics: MSE: {mse}, MAE: {mae}, RMSE: {rmse}, R2: {r2}")
-    # model.gradient_check(X_test, y_test)
-    # Calculate individual MSE for each data point
-    # print(errors.shape)
-    # mse_per_point = (errors ** 2).flatten()
-    # for i, mse in enumerate(mse_per_point):
-    #     if mse < 1:
-    #         print(X_test[i])
-    # print("...........................................")
-    # for i, mse in enumerate(mse_per_point):
-    #     if mse > 15:
-    #         print(X_test[i])
+    model.gradient_check(X_test, y_test)
+
+    # squared_errors = (y_test - y_pred) ** 2
+    # plt.figure(figsize=(10, 6))
+    # plt.scatter(y_test, squared_errors, color='blue', alpha=0.6)
+    # plt.title('MSE vs y_test values')
+    # plt.xlabel('y_test values')
+    # plt.ylabel('MSE (squared errors)')
+    # plt.grid(True)
+    # path = os.path.join("figures", "MSE_vs_MEDV.png")
+    # plt.savefig(path)
+    # plt.show()
 
 
 def train_model_housing():
@@ -619,7 +622,7 @@ def train_model_housing():
         activation_functions=config.activation_functions,
         optimizer=config.optimizer,
         batch_size=32,
-        epochs=100,
+        epochs=500,
         task="regression",
     )
     mlp.fit(X_train, y_train, X_val, y_val)
@@ -729,9 +732,10 @@ def perform_regression_diabetes(df):
         activation_functions=["relu", "relu"],
         optimizer="mini-batch",
         batch_size=32,
-        epochs=200,
+        epochs=2000,
         task="regression",
         regression_loss="mse",
+        mse_bce=True,
     )
 
     model_mse.fit(X_train, y_train, X_val, y_val)
@@ -761,13 +765,14 @@ def perform_regression_diabetes(df):
         n_input=X_train.shape[1],
         n_neurons_per_layer=[16, 8],
         n_output=1,
-        learning_rate=0.0005,
+        learning_rate=0.005,
         activation_functions=["relu", "relu"],
         optimizer="mini-batch",
         batch_size=32,
-        epochs=200,
+        epochs=2000,
         task="regression",
         regression_loss="bce",
+        mse_bce=True,
     )
 
     model_bce.fit(X_train, y_train, X_val, y_val)

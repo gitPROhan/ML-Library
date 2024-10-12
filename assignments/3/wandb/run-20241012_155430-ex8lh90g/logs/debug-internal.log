@@ -1,0 +1,18 @@
+{"time":"2024-10-12T15:54:30.113504416+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T15:54:30.113521892+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_155430-ex8lh90g/logs/debug-core.log"}
+{"time":"2024-10-12T15:54:30.125359061+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T15:54:30.129884631+05:30","level":"INFO","msg":"created new stream","id":"ex8lh90g"}
+{"time":"2024-10-12T15:54:30.129920512+05:30","level":"INFO","msg":"stream: started","id":"ex8lh90g"}
+{"time":"2024-10-12T15:54:30.129930665+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ex8lh90g"}}
+{"time":"2024-10-12T15:54:30.129945303+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ex8lh90g"}}
+{"time":"2024-10-12T15:54:30.129965807+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ex8lh90g"}}
+{"time":"2024-10-12T15:54:30.538411708+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T15:54:30.540706239+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T15:54:36.075202381+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T15:54:36.075250706+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T15:54:37.304156876+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T15:54:38.94401097+05:30","level":"INFO","msg":"stream: closing","id":"ex8lh90g"}
+{"time":"2024-10-12T15:54:38.944039618+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ex8lh90g"}}
+{"time":"2024-10-12T15:54:38.944072645+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ex8lh90g"}}
+{"time":"2024-10-12T15:54:38.944177354+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ex8lh90g"}}
+{"time":"2024-10-12T15:54:38.944189603+05:30","level":"INFO","msg":"stream: closed","id":"ex8lh90g"}

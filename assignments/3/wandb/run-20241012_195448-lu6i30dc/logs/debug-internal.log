@@ -1,0 +1,18 @@
+{"time":"2024-10-12T19:54:48.669665851+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T19:54:48.669719509+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_195448-lu6i30dc/logs/debug-core.log"}
+{"time":"2024-10-12T19:54:48.696989987+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T19:54:48.71438621+05:30","level":"INFO","msg":"created new stream","id":"lu6i30dc"}
+{"time":"2024-10-12T19:54:48.714471982+05:30","level":"INFO","msg":"stream: started","id":"lu6i30dc"}
+{"time":"2024-10-12T19:54:48.714559469+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"lu6i30dc"}}
+{"time":"2024-10-12T19:54:48.714757113+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"lu6i30dc"}}
+{"time":"2024-10-12T19:54:48.714994396+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"lu6i30dc"}}
+{"time":"2024-10-12T19:54:49.199673111+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T19:54:49.205768309+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T19:55:27.188232612+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T19:55:27.188409233+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T19:55:29.37172788+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T19:55:30.886023965+05:30","level":"INFO","msg":"stream: closing","id":"lu6i30dc"}
+{"time":"2024-10-12T19:55:30.886108529+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"lu6i30dc"}}
+{"time":"2024-10-12T19:55:30.886165194+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"lu6i30dc"}}
+{"time":"2024-10-12T19:55:30.886139654+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"lu6i30dc"}}
+{"time":"2024-10-12T19:55:30.886354621+05:30","level":"INFO","msg":"stream: closed","id":"lu6i30dc"}

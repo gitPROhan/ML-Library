@@ -1,0 +1,18 @@
+{"time":"2024-10-12T18:09:54.381639579+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T18:09:54.381650509+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_180954-oau2tztx/logs/debug-core.log"}
+{"time":"2024-10-12T18:09:54.401768379+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T18:09:54.405618423+05:30","level":"INFO","msg":"created new stream","id":"oau2tztx"}
+{"time":"2024-10-12T18:09:54.405642524+05:30","level":"INFO","msg":"stream: started","id":"oau2tztx"}
+{"time":"2024-10-12T18:09:54.405666813+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"oau2tztx"}}
+{"time":"2024-10-12T18:09:54.405700201+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"oau2tztx"}}
+{"time":"2024-10-12T18:09:54.405694018+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"oau2tztx"}}
+{"time":"2024-10-12T18:09:54.895097378+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T18:09:54.896034784+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T18:09:58.365045912+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T18:09:58.365081778+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T18:09:59.642495715+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T18:10:01.531083634+05:30","level":"INFO","msg":"stream: closing","id":"oau2tztx"}
+{"time":"2024-10-12T18:10:01.531097664+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"oau2tztx"}}
+{"time":"2024-10-12T18:10:01.531120811+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"oau2tztx"}}
+{"time":"2024-10-12T18:10:01.531168253+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"oau2tztx"}}
+{"time":"2024-10-12T18:10:01.531197751+05:30","level":"INFO","msg":"stream: closed","id":"oau2tztx"}

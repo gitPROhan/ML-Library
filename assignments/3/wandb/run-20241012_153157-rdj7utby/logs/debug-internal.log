@@ -1,0 +1,18 @@
+{"time":"2024-10-12T15:31:57.694823294+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T15:31:57.69483169+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_153157-rdj7utby/logs/debug-core.log"}
+{"time":"2024-10-12T15:31:57.701391767+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T15:31:57.704388255+05:30","level":"INFO","msg":"created new stream","id":"rdj7utby"}
+{"time":"2024-10-12T15:31:57.704474234+05:30","level":"INFO","msg":"stream: started","id":"rdj7utby"}
+{"time":"2024-10-12T15:31:57.70452129+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"rdj7utby"}}
+{"time":"2024-10-12T15:31:57.704482244+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"rdj7utby"}}
+{"time":"2024-10-12T15:31:57.704498367+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"rdj7utby"}}
+{"time":"2024-10-12T15:31:58.308806795+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T15:31:58.309989917+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T15:32:05.221946154+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T15:32:05.221995808+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T15:32:06.399274507+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T15:32:08.163816294+05:30","level":"INFO","msg":"stream: closing","id":"rdj7utby"}
+{"time":"2024-10-12T15:32:08.163828892+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"rdj7utby"}}
+{"time":"2024-10-12T15:32:08.163850541+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"rdj7utby"}}
+{"time":"2024-10-12T15:32:08.16389721+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"rdj7utby"}}
+{"time":"2024-10-12T15:32:08.16390295+05:30","level":"INFO","msg":"stream: closed","id":"rdj7utby"}

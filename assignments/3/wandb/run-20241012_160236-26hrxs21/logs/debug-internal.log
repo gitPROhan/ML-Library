@@ -1,0 +1,18 @@
+{"time":"2024-10-12T16:02:36.714205201+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T16:02:36.714221316+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_160236-26hrxs21/logs/debug-core.log"}
+{"time":"2024-10-12T16:02:36.720499055+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T16:02:36.725458316+05:30","level":"INFO","msg":"created new stream","id":"26hrxs21"}
+{"time":"2024-10-12T16:02:36.725488717+05:30","level":"INFO","msg":"stream: started","id":"26hrxs21"}
+{"time":"2024-10-12T16:02:36.72553028+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"26hrxs21"}}
+{"time":"2024-10-12T16:02:36.725564465+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"26hrxs21"}}
+{"time":"2024-10-12T16:02:36.72552079+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"26hrxs21"}}
+{"time":"2024-10-12T16:02:37.189499118+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T16:02:37.190780917+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T16:02:38.052377015+05:30","level":"INFO","msg":"stream: closing","id":"26hrxs21"}
+{"time":"2024-10-12T16:02:38.052560878+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T16:02:38.052939181+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T16:02:39.257525364+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T16:02:39.741844899+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"26hrxs21"}}
+{"time":"2024-10-12T16:02:39.741888756+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"26hrxs21"}}
+{"time":"2024-10-12T16:02:39.741962946+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"26hrxs21"}}
+{"time":"2024-10-12T16:02:39.741970812+05:30","level":"INFO","msg":"stream: closed","id":"26hrxs21"}

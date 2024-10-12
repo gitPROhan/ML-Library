@@ -1,0 +1,18 @@
+{"time":"2024-10-12T20:29:20.608057963+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T20:29:20.608131395+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_202920-npgw690k/logs/debug-core.log"}
+{"time":"2024-10-12T20:29:20.616893467+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T20:29:20.635726319+05:30","level":"INFO","msg":"created new stream","id":"npgw690k"}
+{"time":"2024-10-12T20:29:20.635827339+05:30","level":"INFO","msg":"stream: started","id":"npgw690k"}
+{"time":"2024-10-12T20:29:20.635857276+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"npgw690k"}}
+{"time":"2024-10-12T20:29:20.635896216+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"npgw690k"}}
+{"time":"2024-10-12T20:29:20.635903266+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"npgw690k"}}
+{"time":"2024-10-12T20:29:21.138795691+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T20:29:21.140955137+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T20:31:34.375813207+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T20:31:34.375977172+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T20:31:35.954933624+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T20:31:37.455280072+05:30","level":"INFO","msg":"stream: closing","id":"npgw690k"}
+{"time":"2024-10-12T20:31:37.455312192+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"npgw690k"}}
+{"time":"2024-10-12T20:31:37.455370489+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"npgw690k"}}
+{"time":"2024-10-12T20:31:37.455342426+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"npgw690k"}}
+{"time":"2024-10-12T20:31:37.455571761+05:30","level":"INFO","msg":"stream: closed","id":"npgw690k"}

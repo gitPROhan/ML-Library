@@ -1,0 +1,18 @@
+{"time":"2024-10-12T20:31:54.302009382+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T20:31:54.302057766+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_203154-birm1b8t/logs/debug-core.log"}
+{"time":"2024-10-12T20:31:54.306855143+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T20:31:54.321558463+05:30","level":"INFO","msg":"created new stream","id":"birm1b8t"}
+{"time":"2024-10-12T20:31:54.321630104+05:30","level":"INFO","msg":"stream: started","id":"birm1b8t"}
+{"time":"2024-10-12T20:31:54.321706584+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"birm1b8t"}}
+{"time":"2024-10-12T20:31:54.321903902+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"birm1b8t"}}
+{"time":"2024-10-12T20:31:54.322288137+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"birm1b8t"}}
+{"time":"2024-10-12T20:31:54.746954686+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T20:31:54.749075421+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T20:33:41.91359778+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T20:33:41.913756494+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T20:33:43.786776178+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T20:33:45.161015952+05:30","level":"INFO","msg":"stream: closing","id":"birm1b8t"}
+{"time":"2024-10-12T20:33:45.161064586+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"birm1b8t"}}
+{"time":"2024-10-12T20:33:45.16111908+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"birm1b8t"}}
+{"time":"2024-10-12T20:33:45.161118672+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"birm1b8t"}}
+{"time":"2024-10-12T20:33:45.161323266+05:30","level":"INFO","msg":"stream: closed","id":"birm1b8t"}

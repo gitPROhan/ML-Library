@@ -1,0 +1,18 @@
+{"time":"2024-10-12T19:35:46.240457831+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T19:35:46.240503147+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_193546-569steha/logs/debug-core.log"}
+{"time":"2024-10-12T19:35:46.254081509+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T19:35:46.261674668+05:30","level":"INFO","msg":"created new stream","id":"569steha"}
+{"time":"2024-10-12T19:35:46.261915259+05:30","level":"INFO","msg":"stream: started","id":"569steha"}
+{"time":"2024-10-12T19:35:46.261985311+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"569steha"}}
+{"time":"2024-10-12T19:35:46.261989539+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"569steha"}}
+{"time":"2024-10-12T19:35:46.262053155+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"569steha"}}
+{"time":"2024-10-12T19:35:46.657993824+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T19:35:46.659422233+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T19:35:48.873508886+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T19:35:48.87366743+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T19:35:50.956740293+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T19:35:52.579791823+05:30","level":"INFO","msg":"stream: closing","id":"569steha"}
+{"time":"2024-10-12T19:35:52.579833298+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"569steha"}}
+{"time":"2024-10-12T19:35:52.579874718+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"569steha"}}
+{"time":"2024-10-12T19:35:52.579932167+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"569steha"}}
+{"time":"2024-10-12T19:35:52.58005697+05:30","level":"INFO","msg":"stream: closed","id":"569steha"}

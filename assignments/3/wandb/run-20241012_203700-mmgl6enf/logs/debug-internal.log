@@ -1,0 +1,18 @@
+{"time":"2024-10-12T20:37:00.095211162+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T20:37:00.095253647+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_203700-mmgl6enf/logs/debug-core.log"}
+{"time":"2024-10-12T20:37:00.416137909+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T20:37:00.420345501+05:30","level":"INFO","msg":"created new stream","id":"mmgl6enf"}
+{"time":"2024-10-12T20:37:00.420385839+05:30","level":"INFO","msg":"stream: started","id":"mmgl6enf"}
+{"time":"2024-10-12T20:37:00.42042265+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mmgl6enf"}}
+{"time":"2024-10-12T20:37:00.420475242+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mmgl6enf"}}
+{"time":"2024-10-12T20:37:00.420467881+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"mmgl6enf"}}
+{"time":"2024-10-12T20:37:00.868318555+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T20:37:00.872641973+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T20:37:19.456489579+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T20:37:19.456567485+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T20:37:21.55706437+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T20:37:23.135355284+05:30","level":"INFO","msg":"stream: closing","id":"mmgl6enf"}
+{"time":"2024-10-12T20:37:23.135406305+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mmgl6enf"}}
+{"time":"2024-10-12T20:37:23.135458197+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mmgl6enf"}}
+{"time":"2024-10-12T20:37:23.135696196+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"mmgl6enf"}}
+{"time":"2024-10-12T20:37:23.135726246+05:30","level":"INFO","msg":"stream: closed","id":"mmgl6enf"}

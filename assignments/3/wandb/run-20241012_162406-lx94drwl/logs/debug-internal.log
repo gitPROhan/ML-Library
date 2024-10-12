@@ -1,0 +1,18 @@
+{"time":"2024-10-12T16:24:06.759599837+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T16:24:06.759620379+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_162406-lx94drwl/logs/debug-core.log"}
+{"time":"2024-10-12T16:24:06.766936338+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T16:24:06.769358173+05:30","level":"INFO","msg":"created new stream","id":"lx94drwl"}
+{"time":"2024-10-12T16:24:06.769385694+05:30","level":"INFO","msg":"stream: started","id":"lx94drwl"}
+{"time":"2024-10-12T16:24:06.770068302+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"lx94drwl"}}
+{"time":"2024-10-12T16:24:06.770059964+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"lx94drwl"}}
+{"time":"2024-10-12T16:24:06.770053394+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"lx94drwl"}}
+{"time":"2024-10-12T16:24:07.168958132+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T16:24:07.170241191+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T16:24:13.186547622+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T16:24:13.186593768+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T16:24:15.230751798+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T16:24:16.818322506+05:30","level":"INFO","msg":"stream: closing","id":"lx94drwl"}
+{"time":"2024-10-12T16:24:16.818338572+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"lx94drwl"}}
+{"time":"2024-10-12T16:24:16.818363176+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"lx94drwl"}}
+{"time":"2024-10-12T16:24:16.818436449+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"lx94drwl"}}
+{"time":"2024-10-12T16:24:16.81844668+05:30","level":"INFO","msg":"stream: closed","id":"lx94drwl"}

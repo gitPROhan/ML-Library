@@ -1,0 +1,14 @@
+wandb_version: 1
+
+activation_functions:
+  value:
+  - relu
+  - relu
+learning_rate:
+  value: 0.5
+n_neurons_per_layer:
+  value:
+  - 48
+  - 48
+optimizer:
+  value: sgd

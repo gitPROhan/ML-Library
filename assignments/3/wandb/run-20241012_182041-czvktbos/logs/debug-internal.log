@@ -1,0 +1,18 @@
+{"time":"2024-10-12T18:20:41.263410157+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T18:20:41.263416545+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_182041-czvktbos/logs/debug-core.log"}
+{"time":"2024-10-12T18:20:41.295794651+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T18:20:41.300676934+05:30","level":"INFO","msg":"created new stream","id":"czvktbos"}
+{"time":"2024-10-12T18:20:41.300723554+05:30","level":"INFO","msg":"stream: started","id":"czvktbos"}
+{"time":"2024-10-12T18:20:41.300779485+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"czvktbos"}}
+{"time":"2024-10-12T18:20:41.300766864+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"czvktbos"}}
+{"time":"2024-10-12T18:20:41.300772569+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"czvktbos"}}
+{"time":"2024-10-12T18:20:41.780597455+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T18:20:41.781323026+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T18:21:32.104853794+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T18:21:32.104891875+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T18:21:33.935396824+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T18:21:35.517927635+05:30","level":"INFO","msg":"stream: closing","id":"czvktbos"}
+{"time":"2024-10-12T18:21:35.517941718+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"czvktbos"}}
+{"time":"2024-10-12T18:21:35.517964383+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"czvktbos"}}
+{"time":"2024-10-12T18:21:35.517999866+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"czvktbos"}}
+{"time":"2024-10-12T18:21:35.518126807+05:30","level":"INFO","msg":"stream: closed","id":"czvktbos"}

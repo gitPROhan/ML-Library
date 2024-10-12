@@ -1,0 +1,18 @@
+{"time":"2024-10-12T18:36:21.3319079+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T18:36:21.331923026+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_183621-pqmu50rs/logs/debug-core.log"}
+{"time":"2024-10-12T18:36:21.347296427+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T18:36:21.35031665+05:30","level":"INFO","msg":"created new stream","id":"pqmu50rs"}
+{"time":"2024-10-12T18:36:21.350394075+05:30","level":"INFO","msg":"stream: started","id":"pqmu50rs"}
+{"time":"2024-10-12T18:36:21.350411345+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"pqmu50rs"}}
+{"time":"2024-10-12T18:36:21.350423389+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"pqmu50rs"}}
+{"time":"2024-10-12T18:36:21.350405124+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"pqmu50rs"}}
+{"time":"2024-10-12T18:36:21.953756022+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T18:36:21.954286106+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T18:37:11.652050195+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T18:37:11.652090905+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T18:37:13.182295894+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T18:37:14.659920789+05:30","level":"INFO","msg":"stream: closing","id":"pqmu50rs"}
+{"time":"2024-10-12T18:37:14.659936891+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"pqmu50rs"}}
+{"time":"2024-10-12T18:37:14.659965302+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"pqmu50rs"}}
+{"time":"2024-10-12T18:37:14.660010566+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"pqmu50rs"}}
+{"time":"2024-10-12T18:37:14.660130855+05:30","level":"INFO","msg":"stream: closed","id":"pqmu50rs"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-12T16:28:17.771604588+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T16:28:17.771619576+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_162817-lrb50lyz/logs/debug-core.log"}
+{"time":"2024-10-12T16:28:17.778806631+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T16:28:17.781895433+05:30","level":"INFO","msg":"created new stream","id":"lrb50lyz"}
+{"time":"2024-10-12T16:28:17.781923105+05:30","level":"INFO","msg":"stream: started","id":"lrb50lyz"}
+{"time":"2024-10-12T16:28:17.781976015+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"lrb50lyz"}}
+{"time":"2024-10-12T16:28:17.781944593+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"lrb50lyz"}}
+{"time":"2024-10-12T16:28:17.781990155+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"lrb50lyz"}}
+{"time":"2024-10-12T16:28:18.162449596+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T16:28:18.163619308+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T16:28:19.594213441+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T16:28:19.594271104+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T16:28:21.575221232+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T16:28:23.327047667+05:30","level":"INFO","msg":"stream: closing","id":"lrb50lyz"}
+{"time":"2024-10-12T16:28:23.327068276+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"lrb50lyz"}}
+{"time":"2024-10-12T16:28:23.327093427+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"lrb50lyz"}}
+{"time":"2024-10-12T16:28:23.327156222+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"lrb50lyz"}}
+{"time":"2024-10-12T16:28:23.327163337+05:30","level":"INFO","msg":"stream: closed","id":"lrb50lyz"}

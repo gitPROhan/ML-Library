@@ -1,0 +1,18 @@
+{"time":"2024-10-12T16:40:20.657064136+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T16:40:20.657082805+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_164020-ftknraq3/logs/debug-core.log"}
+{"time":"2024-10-12T16:40:20.663783454+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T16:40:20.677992291+05:30","level":"INFO","msg":"created new stream","id":"ftknraq3"}
+{"time":"2024-10-12T16:40:20.678070375+05:30","level":"INFO","msg":"stream: started","id":"ftknraq3"}
+{"time":"2024-10-12T16:40:20.678381208+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ftknraq3"}}
+{"time":"2024-10-12T16:40:20.678522886+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ftknraq3"}}
+{"time":"2024-10-12T16:40:20.678762985+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ftknraq3"}}
+{"time":"2024-10-12T16:40:21.082770191+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T16:40:21.084163834+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T16:41:14.655852645+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T16:41:14.655892677+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T16:41:16.226724514+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T16:41:17.7520153+05:30","level":"INFO","msg":"stream: closing","id":"ftknraq3"}
+{"time":"2024-10-12T16:41:17.752046015+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ftknraq3"}}
+{"time":"2024-10-12T16:41:17.752062082+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ftknraq3"}}
+{"time":"2024-10-12T16:41:17.752107991+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ftknraq3"}}
+{"time":"2024-10-12T16:41:17.752153098+05:30","level":"INFO","msg":"stream: closed","id":"ftknraq3"}

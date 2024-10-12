@@ -1,0 +1,18 @@
+{"time":"2024-10-12T18:13:25.22990722+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T18:13:25.229914269+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_181325-12lan215/logs/debug-core.log"}
+{"time":"2024-10-12T18:13:25.245553053+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T18:13:25.247496064+05:30","level":"INFO","msg":"created new stream","id":"12lan215"}
+{"time":"2024-10-12T18:13:25.247508193+05:30","level":"INFO","msg":"stream: started","id":"12lan215"}
+{"time":"2024-10-12T18:13:25.247517849+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"12lan215"}}
+{"time":"2024-10-12T18:13:25.247524137+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"12lan215"}}
+{"time":"2024-10-12T18:13:25.247528566+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"12lan215"}}
+{"time":"2024-10-12T18:13:25.741039199+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T18:13:25.741755847+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T18:14:12.700399823+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T18:14:12.700440418+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T18:14:15.191045403+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T18:14:16.615612648+05:30","level":"INFO","msg":"stream: closing","id":"12lan215"}
+{"time":"2024-10-12T18:14:16.615632605+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"12lan215"}}
+{"time":"2024-10-12T18:14:16.615661962+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"12lan215"}}
+{"time":"2024-10-12T18:14:16.615713195+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"12lan215"}}
+{"time":"2024-10-12T18:14:16.615735698+05:30","level":"INFO","msg":"stream: closed","id":"12lan215"}

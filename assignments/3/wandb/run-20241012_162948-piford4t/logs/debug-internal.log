@@ -1,0 +1,18 @@
+{"time":"2024-10-12T16:29:48.13615587+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T16:29:48.136172749+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_162948-piford4t/logs/debug-core.log"}
+{"time":"2024-10-12T16:29:48.155147502+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T16:29:48.158851629+05:30","level":"INFO","msg":"created new stream","id":"piford4t"}
+{"time":"2024-10-12T16:29:48.158879843+05:30","level":"INFO","msg":"stream: started","id":"piford4t"}
+{"time":"2024-10-12T16:29:48.158990416+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"piford4t"}}
+{"time":"2024-10-12T16:29:48.158915148+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"piford4t"}}
+{"time":"2024-10-12T16:29:48.159066859+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"piford4t"}}
+{"time":"2024-10-12T16:29:48.548570762+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T16:29:48.549684751+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T16:30:30.879746153+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T16:30:30.879794736+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T16:30:32.45964385+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T16:30:33.990016899+05:30","level":"INFO","msg":"stream: closing","id":"piford4t"}
+{"time":"2024-10-12T16:30:33.990052402+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"piford4t"}}
+{"time":"2024-10-12T16:30:33.990083592+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"piford4t"}}
+{"time":"2024-10-12T16:30:33.990110924+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"piford4t"}}
+{"time":"2024-10-12T16:30:33.990304612+05:30","level":"INFO","msg":"stream: closed","id":"piford4t"}

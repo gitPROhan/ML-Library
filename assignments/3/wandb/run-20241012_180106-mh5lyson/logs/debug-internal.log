@@ -1,0 +1,18 @@
+{"time":"2024-10-12T18:01:06.387932927+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T18:01:06.387954386+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_180106-mh5lyson/logs/debug-core.log"}
+{"time":"2024-10-12T18:01:06.401033031+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T18:01:06.403383384+05:30","level":"INFO","msg":"created new stream","id":"mh5lyson"}
+{"time":"2024-10-12T18:01:06.403405349+05:30","level":"INFO","msg":"stream: started","id":"mh5lyson"}
+{"time":"2024-10-12T18:01:06.403431657+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"mh5lyson"}}
+{"time":"2024-10-12T18:01:06.403460147+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"mh5lyson"}}
+{"time":"2024-10-12T18:01:06.403451322+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"mh5lyson"}}
+{"time":"2024-10-12T18:01:07.216528369+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T18:01:07.216866672+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T18:01:10.53479491+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T18:01:10.5348372+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T18:01:12.162800326+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T18:01:14.354970989+05:30","level":"INFO","msg":"stream: closing","id":"mh5lyson"}
+{"time":"2024-10-12T18:01:14.355002542+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"mh5lyson"}}
+{"time":"2024-10-12T18:01:14.355028305+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"mh5lyson"}}
+{"time":"2024-10-12T18:01:14.355055884+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"mh5lyson"}}
+{"time":"2024-10-12T18:01:14.35507954+05:30","level":"INFO","msg":"stream: closed","id":"mh5lyson"}

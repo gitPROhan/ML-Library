@@ -1,0 +1,18 @@
+{"time":"2024-10-12T17:53:48.4123716+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T17:53:48.412400335+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_175348-766rvbpu/logs/debug-core.log"}
+{"time":"2024-10-12T17:53:48.427665172+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T17:53:48.429859184+05:30","level":"INFO","msg":"created new stream","id":"766rvbpu"}
+{"time":"2024-10-12T17:53:48.42988438+05:30","level":"INFO","msg":"stream: started","id":"766rvbpu"}
+{"time":"2024-10-12T17:53:48.429910874+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"766rvbpu"}}
+{"time":"2024-10-12T17:53:48.429947415+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"766rvbpu"}}
+{"time":"2024-10-12T17:53:48.429993374+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"766rvbpu"}}
+{"time":"2024-10-12T17:53:48.927300892+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T17:53:48.928192131+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T17:53:53.476958127+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T17:53:53.477088594+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T17:53:54.904163778+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T17:53:56.788914493+05:30","level":"INFO","msg":"stream: closing","id":"766rvbpu"}
+{"time":"2024-10-12T17:53:56.788940447+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"766rvbpu"}}
+{"time":"2024-10-12T17:53:56.788973879+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"766rvbpu"}}
+{"time":"2024-10-12T17:53:56.789062341+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"766rvbpu"}}
+{"time":"2024-10-12T17:53:56.789078441+05:30","level":"INFO","msg":"stream: closed","id":"766rvbpu"}

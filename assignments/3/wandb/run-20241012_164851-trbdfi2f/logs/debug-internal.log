@@ -1,0 +1,18 @@
+{"time":"2024-10-12T16:48:51.769798875+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T16:48:51.769814999+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_164851-trbdfi2f/logs/debug-core.log"}
+{"time":"2024-10-12T16:48:51.777046835+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T16:48:51.779151397+05:30","level":"INFO","msg":"created new stream","id":"trbdfi2f"}
+{"time":"2024-10-12T16:48:51.779168187+05:30","level":"INFO","msg":"stream: started","id":"trbdfi2f"}
+{"time":"2024-10-12T16:48:51.779175527+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"trbdfi2f"}}
+{"time":"2024-10-12T16:48:51.779186174+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"trbdfi2f"}}
+{"time":"2024-10-12T16:48:51.779197981+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"trbdfi2f"}}
+{"time":"2024-10-12T16:48:52.179957377+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T16:48:52.180930892+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T16:48:53.05452799+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T16:48:53.054566019+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T16:48:55.022920144+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T16:48:56.706579818+05:30","level":"INFO","msg":"stream: closing","id":"trbdfi2f"}
+{"time":"2024-10-12T16:48:56.706597341+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"trbdfi2f"}}
+{"time":"2024-10-12T16:48:56.706614304+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"trbdfi2f"}}
+{"time":"2024-10-12T16:48:56.706657665+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"trbdfi2f"}}
+{"time":"2024-10-12T16:48:56.706686392+05:30","level":"INFO","msg":"stream: closed","id":"trbdfi2f"}

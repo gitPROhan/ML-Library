@@ -1,0 +1,18 @@
+{"time":"2024-10-12T19:55:46.813235385+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T19:55:46.813281894+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_195546-zsulotaw/logs/debug-core.log"}
+{"time":"2024-10-12T19:55:46.82134967+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T19:55:46.83524329+05:30","level":"INFO","msg":"created new stream","id":"zsulotaw"}
+{"time":"2024-10-12T19:55:46.83532921+05:30","level":"INFO","msg":"stream: started","id":"zsulotaw"}
+{"time":"2024-10-12T19:55:46.835384443+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"zsulotaw"}}
+{"time":"2024-10-12T19:55:46.835587062+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"zsulotaw"}}
+{"time":"2024-10-12T19:55:46.836177884+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"zsulotaw"}}
+{"time":"2024-10-12T19:55:47.280607018+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T19:55:47.294207218+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T19:55:54.471300121+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T19:55:54.471419154+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T19:55:57.29124435+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T19:55:58.87481871+05:30","level":"INFO","msg":"stream: closing","id":"zsulotaw"}
+{"time":"2024-10-12T19:55:58.874874482+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"zsulotaw"}}
+{"time":"2024-10-12T19:55:58.874964171+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"zsulotaw"}}
+{"time":"2024-10-12T19:55:58.875162435+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"zsulotaw"}}
+{"time":"2024-10-12T19:55:58.875216622+05:30","level":"INFO","msg":"stream: closed","id":"zsulotaw"}

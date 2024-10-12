@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 899, in <module>
+    perform_regression_diabetes(processed_diabetes_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 743, in perform_regression_diabetes
+    model_mse.fit(X_train, y_train, X_val, y_val)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 208, in fit
+    grads = self.back_propagation(X_batch, y_batch)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 139, in back_propagation
+    dZ = dA * self.activation_derivative(self.a[-1])
+TypeError: MLP.activation_derivative() missing 1 required positional argument: 'activation'
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 899, in <module>
+    perform_regression_diabetes(processed_diabetes_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 743, in perform_regression_diabetes
+    model_mse.fit(X_train, y_train, X_val, y_val)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 208, in fit
+    grads = self.back_propagation(X_batch, y_batch)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 139, in back_propagation
+    dZ = dA * self.activation_derivative(self.a[-1])
+TypeError: MLP.activation_derivative() missing 1 required positional argument: 'activation'

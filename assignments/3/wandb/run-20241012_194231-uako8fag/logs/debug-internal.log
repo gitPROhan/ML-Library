@@ -1,0 +1,18 @@
+{"time":"2024-10-12T19:42:31.369090519+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T19:42:31.369132345+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_194231-uako8fag/logs/debug-core.log"}
+{"time":"2024-10-12T19:42:31.379641714+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T19:42:31.387686826+05:30","level":"INFO","msg":"created new stream","id":"uako8fag"}
+{"time":"2024-10-12T19:42:31.387750016+05:30","level":"INFO","msg":"stream: started","id":"uako8fag"}
+{"time":"2024-10-12T19:42:31.387786348+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"uako8fag"}}
+{"time":"2024-10-12T19:42:31.387836072+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"uako8fag"}}
+{"time":"2024-10-12T19:42:31.387854406+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"uako8fag"}}
+{"time":"2024-10-12T19:42:31.817115195+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T19:42:31.824582219+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T19:43:10.117793662+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T19:43:10.117876415+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T19:43:11.971299997+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T19:43:13.49111395+05:30","level":"INFO","msg":"stream: closing","id":"uako8fag"}
+{"time":"2024-10-12T19:43:13.491148484+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"uako8fag"}}
+{"time":"2024-10-12T19:43:13.49118636+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"uako8fag"}}
+{"time":"2024-10-12T19:43:13.491351134+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"uako8fag"}}
+{"time":"2024-10-12T19:43:13.491377624+05:30","level":"INFO","msg":"stream: closed","id":"uako8fag"}

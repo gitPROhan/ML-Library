@@ -1,0 +1,18 @@
+{"time":"2024-10-12T20:15:17.943667047+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T20:15:17.943711209+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_201517-ascphaia/logs/debug-core.log"}
+{"time":"2024-10-12T20:15:17.961750763+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T20:15:17.972458728+05:30","level":"INFO","msg":"created new stream","id":"ascphaia"}
+{"time":"2024-10-12T20:15:17.972538396+05:30","level":"INFO","msg":"stream: started","id":"ascphaia"}
+{"time":"2024-10-12T20:15:17.972614526+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ascphaia"}}
+{"time":"2024-10-12T20:15:17.972844386+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ascphaia"}}
+{"time":"2024-10-12T20:15:17.972892651+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ascphaia"}}
+{"time":"2024-10-12T20:15:18.402282805+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T20:15:18.403934266+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T20:17:32.539364613+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T20:17:32.539503809+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T20:17:34.20293288+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T20:17:36.049051805+05:30","level":"INFO","msg":"stream: closing","id":"ascphaia"}
+{"time":"2024-10-12T20:17:36.049130664+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ascphaia"}}
+{"time":"2024-10-12T20:17:36.04928966+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ascphaia"}}
+{"time":"2024-10-12T20:17:36.049335822+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ascphaia"}}
+{"time":"2024-10-12T20:17:36.049563528+05:30","level":"INFO","msg":"stream: closed","id":"ascphaia"}

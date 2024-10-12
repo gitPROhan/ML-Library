@@ -1,0 +1,18 @@
+{"time":"2024-10-12T19:43:55.704653533+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T19:43:55.70470175+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_194355-unj343hi/logs/debug-core.log"}
+{"time":"2024-10-12T19:43:55.712142027+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T19:43:55.720949702+05:30","level":"INFO","msg":"created new stream","id":"unj343hi"}
+{"time":"2024-10-12T19:43:55.72102218+05:30","level":"INFO","msg":"stream: started","id":"unj343hi"}
+{"time":"2024-10-12T19:43:55.721091984+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"unj343hi"}}
+{"time":"2024-10-12T19:43:55.721138332+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"unj343hi"}}
+{"time":"2024-10-12T19:43:55.721098195+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"unj343hi"}}
+{"time":"2024-10-12T19:43:56.156143396+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T19:43:56.161181009+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T19:46:01.748661838+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T19:46:01.748851015+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T19:46:03.272893309+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T19:46:04.757696309+05:30","level":"INFO","msg":"stream: closing","id":"unj343hi"}
+{"time":"2024-10-12T19:46:04.757737899+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"unj343hi"}}
+{"time":"2024-10-12T19:46:04.757775097+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"unj343hi"}}
+{"time":"2024-10-12T19:46:04.757848947+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"unj343hi"}}
+{"time":"2024-10-12T19:46:04.757953524+05:30","level":"INFO","msg":"stream: closed","id":"unj343hi"}

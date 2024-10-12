@@ -1,0 +1,18 @@
+{"time":"2024-10-12T19:58:57.055515099+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T19:58:57.055558744+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_195857-luk7cejj/logs/debug-core.log"}
+{"time":"2024-10-12T19:58:57.06461067+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T19:58:57.07231897+05:30","level":"INFO","msg":"created new stream","id":"luk7cejj"}
+{"time":"2024-10-12T19:58:57.072420845+05:30","level":"INFO","msg":"stream: started","id":"luk7cejj"}
+{"time":"2024-10-12T19:58:57.072502434+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"luk7cejj"}}
+{"time":"2024-10-12T19:58:57.072699925+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"luk7cejj"}}
+{"time":"2024-10-12T19:58:57.072941555+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"luk7cejj"}}
+{"time":"2024-10-12T19:58:57.514638658+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T19:58:57.516411759+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T20:00:43.778641445+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T20:00:43.778806562+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T20:00:45.282121859+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T20:00:46.680661635+05:30","level":"INFO","msg":"stream: closing","id":"luk7cejj"}
+{"time":"2024-10-12T20:00:46.680700311+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"luk7cejj"}}
+{"time":"2024-10-12T20:00:46.680840296+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"luk7cejj"}}
+{"time":"2024-10-12T20:00:46.681045346+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"luk7cejj"}}
+{"time":"2024-10-12T20:00:46.681128029+05:30","level":"INFO","msg":"stream: closed","id":"luk7cejj"}

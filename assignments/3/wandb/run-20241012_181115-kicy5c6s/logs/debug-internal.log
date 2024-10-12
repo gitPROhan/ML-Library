@@ -1,0 +1,18 @@
+{"time":"2024-10-12T18:11:15.179979806+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T18:11:15.17999781+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_181115-kicy5c6s/logs/debug-core.log"}
+{"time":"2024-10-12T18:11:15.194293256+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T18:11:15.19572683+05:30","level":"INFO","msg":"created new stream","id":"kicy5c6s"}
+{"time":"2024-10-12T18:11:15.195746683+05:30","level":"INFO","msg":"stream: started","id":"kicy5c6s"}
+{"time":"2024-10-12T18:11:15.195781855+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"kicy5c6s"}}
+{"time":"2024-10-12T18:11:15.195819963+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"kicy5c6s"}}
+{"time":"2024-10-12T18:11:15.195788012+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"kicy5c6s"}}
+{"time":"2024-10-12T18:11:15.690498997+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T18:11:15.691692863+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T18:11:19.083238073+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T18:11:19.083287875+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T18:11:20.44030018+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T18:11:22.223815534+05:30","level":"INFO","msg":"stream: closing","id":"kicy5c6s"}
+{"time":"2024-10-12T18:11:22.223844001+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"kicy5c6s"}}
+{"time":"2024-10-12T18:11:22.223866247+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"kicy5c6s"}}
+{"time":"2024-10-12T18:11:22.223904717+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"kicy5c6s"}}
+{"time":"2024-10-12T18:11:22.22395462+05:30","level":"INFO","msg":"stream: closed","id":"kicy5c6s"}

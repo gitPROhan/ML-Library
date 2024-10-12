@@ -1,0 +1,18 @@
+{"time":"2024-10-12T16:16:17.23924152+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T16:16:17.239262074+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_161617-4opcf8zz/logs/debug-core.log"}
+{"time":"2024-10-12T16:16:17.246005544+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T16:16:17.253890432+05:30","level":"INFO","msg":"created new stream","id":"4opcf8zz"}
+{"time":"2024-10-12T16:16:17.253920669+05:30","level":"INFO","msg":"stream: started","id":"4opcf8zz"}
+{"time":"2024-10-12T16:16:17.253925557+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"4opcf8zz"}}
+{"time":"2024-10-12T16:16:17.253979372+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"4opcf8zz"}}
+{"time":"2024-10-12T16:16:17.253958764+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"4opcf8zz"}}
+{"time":"2024-10-12T16:16:17.622362433+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T16:16:17.623621101+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T16:16:25.627632335+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T16:16:25.627672239+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T16:16:26.915402295+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T16:16:28.668441321+05:30","level":"INFO","msg":"stream: closing","id":"4opcf8zz"}
+{"time":"2024-10-12T16:16:28.668466913+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"4opcf8zz"}}
+{"time":"2024-10-12T16:16:28.668492523+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"4opcf8zz"}}
+{"time":"2024-10-12T16:16:28.668543895+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"4opcf8zz"}}
+{"time":"2024-10-12T16:16:28.668583538+05:30","level":"INFO","msg":"stream: closed","id":"4opcf8zz"}

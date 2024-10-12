@@ -1,0 +1,117 @@
+Epoch 1/100, Train Loss: 362.7640, Val Loss: 24.5006
+Epoch 2/100, Train Loss: 176.4110, Val Loss: 48.6581
+Epoch 3/100, Train Loss: 154.1444, Val Loss: 46.5323
+Epoch 4/100, Train Loss: 136.8085, Val Loss: 42.2697
+Epoch 5/100, Train Loss: 121.6955, Val Loss: 37.5770
+Epoch 6/100, Train Loss: 108.2995, Val Loss: 32.7321
+Epoch 7/100, Train Loss: 96.3453, Val Loss: 28.1334
+Epoch 8/100, Train Loss: 85.8112, Val Loss: 24.0044
+Epoch 9/100, Train Loss: 76.7017, Val Loss: 20.5557
+Epoch 10/100, Train Loss: 68.9661, Val Loss: 17.8622
+Epoch 11/100, Train Loss: 62.4641, Val Loss: 16.0767
+Epoch 12/100, Train Loss: 57.1476, Val Loss: 15.2072
+Epoch 13/100, Train Loss: 52.7419, Val Loss: 14.7990
+Epoch 14/100, Train Loss: 48.9830, Val Loss: 14.8839
+Epoch 15/100, Train Loss: 46.0218, Val Loss: 15.2073
+Epoch 16/100, Train Loss: 43.4404, Val Loss: 15.5264
+Epoch 17/100, Train Loss: 41.2709, Val Loss: 15.8901
+Epoch 18/100, Train Loss: 39.3688, Val Loss: 16.2495
+Epoch 19/100, Train Loss: 37.6252, Val Loss: 16.3887
+Epoch 20/100, Train Loss: 36.0703, Val Loss: 16.4568
+Epoch 21/100, Train Loss: 34.6452, Val Loss: 16.3902
+Epoch 22/100, Train Loss: 33.3731, Val Loss: 16.3435
+Epoch 23/100, Train Loss: 32.2081, Val Loss: 16.2346
+Epoch 24/100, Train Loss: 31.1751, Val Loss: 16.1353
+Epoch 25/100, Train Loss: 30.2565, Val Loss: 16.0292
+Epoch 26/100, Train Loss: 29.4175, Val Loss: 15.9644
+Epoch 27/100, Train Loss: 28.7105, Val Loss: 15.9518
+Epoch 28/100, Train Loss: 28.0312, Val Loss: 15.8127
+Epoch 29/100, Train Loss: 27.4577, Val Loss: 15.7533
+Epoch 30/100, Train Loss: 26.9547, Val Loss: 15.7228
+Epoch 31/100, Train Loss: 26.4905, Val Loss: 15.6790
+Epoch 32/100, Train Loss: 26.1511, Val Loss: 15.6272
+Epoch 33/100, Train Loss: 25.7696, Val Loss: 15.5485
+Epoch 34/100, Train Loss: 25.4178, Val Loss: 15.5077
+Epoch 35/100, Train Loss: 25.1077, Val Loss: 15.4683
+Epoch 36/100, Train Loss: 24.8898, Val Loss: 15.4482
+Epoch 37/100, Train Loss: 24.5976, Val Loss: 15.4552
+Epoch 38/100, Train Loss: 24.4874, Val Loss: 15.5111
+Epoch 39/100, Train Loss: 24.2506, Val Loss: 15.5439
+Epoch 40/100, Train Loss: 24.0984, Val Loss: 15.5816
+Epoch 41/100, Train Loss: 23.9659, Val Loss: 15.6190
+Epoch 42/100, Train Loss: 23.8451, Val Loss: 15.7040
+Epoch 43/100, Train Loss: 23.7213, Val Loss: 15.7492
+Epoch 44/100, Train Loss: 23.6280, Val Loss: 15.7932
+Epoch 45/100, Train Loss: 23.4817, Val Loss: 15.8516
+Epoch 46/100, Train Loss: 23.4266, Val Loss: 15.9020
+Epoch 47/100, Train Loss: 23.3365, Val Loss: 15.9513
+Epoch 48/100, Train Loss: 23.4059, Val Loss: 16.0233
+Epoch 49/100, Train Loss: 23.3244, Val Loss: 16.0400
+Epoch 50/100, Train Loss: 23.1434, Val Loss: 16.1342
+Epoch 51/100, Train Loss: 23.1786, Val Loss: 16.1725
+Epoch 52/100, Train Loss: 23.0707, Val Loss: 16.2487
+Epoch 53/100, Train Loss: 23.2026, Val Loss: 16.2158
+Epoch 54/100, Train Loss: 23.0693, Val Loss: 16.3012
+Epoch 55/100, Train Loss: 23.0493, Val Loss: 16.3549
+Epoch 56/100, Train Loss: 22.9419, Val Loss: 16.4272
+Epoch 57/100, Train Loss: 22.9966, Val Loss: 16.4516
+Epoch 58/100, Train Loss: 23.0217, Val Loss: 16.4682
+Epoch 59/100, Train Loss: 22.9183, Val Loss: 16.5410
+Epoch 60/100, Train Loss: 22.8068, Val Loss: 16.6052
+Epoch 61/100, Train Loss: 22.9570, Val Loss: 16.5904
+Epoch 62/100, Train Loss: 22.8827, Val Loss: 16.6312
+Epoch 63/100, Train Loss: 22.8319, Val Loss: 16.7015
+Epoch 64/100, Train Loss: 22.8738, Val Loss: 16.7049
+Epoch 65/100, Train Loss: 22.8040, Val Loss: 16.7827
+Epoch 66/100, Train Loss: 22.5783, Val Loss: 16.8392
+Epoch 67/100, Train Loss: 22.6924, Val Loss: 16.8070
+Epoch 68/100, Train Loss: 22.7082, Val Loss: 16.8453
+Epoch 69/100, Train Loss: 22.6942, Val Loss: 16.8950
+Epoch 70/100, Train Loss: 22.6398, Val Loss: 16.9381
+Epoch 71/100, Train Loss: 22.6827, Val Loss: 16.9705
+Epoch 72/100, Train Loss: 22.6623, Val Loss: 17.0202
+Epoch 73/100, Train Loss: 22.3752, Val Loss: 17.1297
+Epoch 74/100, Train Loss: 22.5397, Val Loss: 17.0537
+Epoch 75/100, Train Loss: 22.5351, Val Loss: 17.0908
+Epoch 76/100, Train Loss: 22.5053, Val Loss: 17.1300
+Epoch 77/100, Train Loss: 22.5181, Val Loss: 17.1658
+Epoch 78/100, Train Loss: 22.5033, Val Loss: 17.2154
+Epoch 79/100, Train Loss: 22.2219, Val Loss: 17.3274
+Epoch 80/100, Train Loss: 22.4300, Val Loss: 17.2460
+Epoch 81/100, Train Loss: 22.3647, Val Loss: 17.3147
+Epoch 82/100, Train Loss: 22.3594, Val Loss: 17.3556
+Epoch 83/100, Train Loss: 22.2004, Val Loss: 17.4371
+Epoch 84/100, Train Loss: 22.2951, Val Loss: 17.3771
+Epoch 85/100, Train Loss: 22.2420, Val Loss: 17.4137
+Epoch 86/100, Train Loss: 22.2433, Val Loss: 17.4642
+Epoch 87/100, Train Loss: 22.0130, Val Loss: 17.5710
+Epoch 88/100, Train Loss: 22.1991, Val Loss: 17.4865
+Epoch 89/100, Train Loss: 22.1274, Val Loss: 17.5768
+Epoch 90/100, Train Loss: 21.9276, Val Loss: 17.6810
+Epoch 91/100, Train Loss: 22.1050, Val Loss: 17.6264
+Epoch 92/100, Train Loss: 22.0777, Val Loss: 17.6712
+Epoch 93/100, Train Loss: 21.8491, Val Loss: 17.7981
+Epoch 94/100, Train Loss: 22.0240, Val Loss: 17.7404
+Epoch 95/100, Train Loss: 21.9764, Val Loss: 17.8219
+Epoch 96/100, Train Loss: 21.8235, Val Loss: 17.8626
+Epoch 97/100, Train Loss: 21.9069, Val Loss: 17.8671
+Epoch 98/100, Train Loss: 21.8896, Val Loss: 17.9428
+Epoch 99/100, Train Loss: 21.7247, Val Loss: 18.0174
+Epoch 100/100, Train Loss: 21.8522, Val Loss: 17.9623
+Metrics: MSE: 13.146003999788755, MAE: 2.8464540392532127, RMSE: 3.625741855095141, R2: 0.30516085472244125
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 896, in <module>
+    perform_regression_housing(processed_housing_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 600, in perform_regression_housing
+    model.gradient_check(X_test, y_test)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 333, in gradient_check
+    numerical_grads_W[layer][0, index] >>= 1
+UnboundLocalError: local variable 'index' referenced before assignment
+Traceback (most recent call last):
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 896, in <module>
+    perform_regression_housing(processed_housing_data)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py", line 600, in perform_regression_housing
+    model.gradient_check(X_test, y_test)
+  File "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/models/MLP/MLP.py", line 333, in gradient_check
+    numerical_grads_W[layer][0, index] >>= 1
+UnboundLocalError: local variable 'index' referenced before assignment

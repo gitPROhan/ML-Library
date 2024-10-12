@@ -1,0 +1,18 @@
+{"time":"2024-10-12T20:11:30.445197506+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T20:11:30.445240691+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_201130-o2272apb/logs/debug-core.log"}
+{"time":"2024-10-12T20:11:30.451182791+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T20:11:30.457689118+05:30","level":"INFO","msg":"created new stream","id":"o2272apb"}
+{"time":"2024-10-12T20:11:30.457742534+05:30","level":"INFO","msg":"stream: started","id":"o2272apb"}
+{"time":"2024-10-12T20:11:30.457885161+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"o2272apb"}}
+{"time":"2024-10-12T20:11:30.457788443+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"o2272apb"}}
+{"time":"2024-10-12T20:11:30.457805704+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"o2272apb"}}
+{"time":"2024-10-12T20:11:30.869626634+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T20:11:30.870742305+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T20:11:41.617404652+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T20:11:41.617571205+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T20:11:42.798384379+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T20:11:44.65815999+05:30","level":"INFO","msg":"stream: closing","id":"o2272apb"}
+{"time":"2024-10-12T20:11:44.658245652+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"o2272apb"}}
+{"time":"2024-10-12T20:11:44.658341928+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"o2272apb"}}
+{"time":"2024-10-12T20:11:44.658333679+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"o2272apb"}}
+{"time":"2024-10-12T20:11:44.658675641+05:30","level":"INFO","msg":"stream: closed","id":"o2272apb"}

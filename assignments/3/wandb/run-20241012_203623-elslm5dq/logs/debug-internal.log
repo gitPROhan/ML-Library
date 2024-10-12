@@ -1,0 +1,18 @@
+{"time":"2024-10-12T20:36:23.579732329+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T20:36:23.579774693+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_203623-elslm5dq/logs/debug-core.log"}
+{"time":"2024-10-12T20:36:23.58694421+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T20:36:23.593849791+05:30","level":"INFO","msg":"created new stream","id":"elslm5dq"}
+{"time":"2024-10-12T20:36:23.593911718+05:30","level":"INFO","msg":"stream: started","id":"elslm5dq"}
+{"time":"2024-10-12T20:36:23.593959153+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"elslm5dq"}}
+{"time":"2024-10-12T20:36:23.593950398+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"elslm5dq"}}
+{"time":"2024-10-12T20:36:23.594082857+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"elslm5dq"}}
+{"time":"2024-10-12T20:36:25.803298048+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T20:36:25.806511232+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T20:38:18.318679446+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T20:38:18.319040036+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T20:38:19.768956604+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T20:38:21.316848723+05:30","level":"INFO","msg":"stream: closing","id":"elslm5dq"}
+{"time":"2024-10-12T20:38:21.316892682+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"elslm5dq"}}
+{"time":"2024-10-12T20:38:21.316930438+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"elslm5dq"}}
+{"time":"2024-10-12T20:38:21.316973348+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"elslm5dq"}}
+{"time":"2024-10-12T20:38:21.317045076+05:30","level":"INFO","msg":"stream: closed","id":"elslm5dq"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-12T19:29:48.318380066+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T19:29:48.318429096+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_192948-cjkuntfw/logs/debug-core.log"}
+{"time":"2024-10-12T19:29:48.326920397+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T19:29:48.341203206+05:30","level":"INFO","msg":"created new stream","id":"cjkuntfw"}
+{"time":"2024-10-12T19:29:48.341282067+05:30","level":"INFO","msg":"stream: started","id":"cjkuntfw"}
+{"time":"2024-10-12T19:29:48.341337674+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"cjkuntfw"}}
+{"time":"2024-10-12T19:29:48.341526884+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"cjkuntfw"}}
+{"time":"2024-10-12T19:29:48.341725267+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"cjkuntfw"}}
+{"time":"2024-10-12T19:29:48.79115059+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T19:29:48.807013831+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T19:30:08.936652701+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T19:30:08.93678832+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T19:30:10.167864476+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T19:30:11.83079281+05:30","level":"INFO","msg":"stream: closing","id":"cjkuntfw"}
+{"time":"2024-10-12T19:30:11.830877447+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"cjkuntfw"}}
+{"time":"2024-10-12T19:30:11.830981157+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"cjkuntfw"}}
+{"time":"2024-10-12T19:30:11.831064266+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"cjkuntfw"}}
+{"time":"2024-10-12T19:30:11.831351824+05:30","level":"INFO","msg":"stream: closed","id":"cjkuntfw"}

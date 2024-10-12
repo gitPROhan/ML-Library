@@ -1,0 +1,18 @@
+{"time":"2024-10-12T20:06:28.277236382+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T20:06:28.277292648+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_200628-cnn7grnx/logs/debug-core.log"}
+{"time":"2024-10-12T20:06:28.290329006+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T20:06:28.321407004+05:30","level":"INFO","msg":"created new stream","id":"cnn7grnx"}
+{"time":"2024-10-12T20:06:28.321488124+05:30","level":"INFO","msg":"stream: started","id":"cnn7grnx"}
+{"time":"2024-10-12T20:06:28.321593331+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"cnn7grnx"}}
+{"time":"2024-10-12T20:06:28.321924125+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"cnn7grnx"}}
+{"time":"2024-10-12T20:06:28.322562322+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"cnn7grnx"}}
+{"time":"2024-10-12T20:06:28.747973606+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T20:06:28.750589436+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T20:08:23.62216868+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T20:08:23.62231356+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T20:08:26.145414923+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T20:08:27.658172212+05:30","level":"INFO","msg":"stream: closing","id":"cnn7grnx"}
+{"time":"2024-10-12T20:08:27.658212589+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"cnn7grnx"}}
+{"time":"2024-10-12T20:08:27.658248668+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"cnn7grnx"}}
+{"time":"2024-10-12T20:08:27.658344815+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"cnn7grnx"}}
+{"time":"2024-10-12T20:08:27.658694215+05:30","level":"INFO","msg":"stream: closed","id":"cnn7grnx"}

@@ -1,0 +1,18 @@
+{"time":"2024-10-12T19:32:57.892688913+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T19:32:57.892744843+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_193257-zbsn4naz/logs/debug-core.log"}
+{"time":"2024-10-12T19:32:57.899171451+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T19:32:57.916063514+05:30","level":"INFO","msg":"created new stream","id":"zbsn4naz"}
+{"time":"2024-10-12T19:32:57.91616295+05:30","level":"INFO","msg":"stream: started","id":"zbsn4naz"}
+{"time":"2024-10-12T19:32:57.916247077+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"zbsn4naz"}}
+{"time":"2024-10-12T19:32:57.916474608+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"zbsn4naz"}}
+{"time":"2024-10-12T19:32:57.916984892+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"zbsn4naz"}}
+{"time":"2024-10-12T19:32:58.386217567+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T19:32:58.38903633+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T19:33:13.632330787+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T19:33:13.632450459+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T19:33:15.827391732+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T19:33:17.195156744+05:30","level":"INFO","msg":"stream: closing","id":"zbsn4naz"}
+{"time":"2024-10-12T19:33:17.195194067+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"zbsn4naz"}}
+{"time":"2024-10-12T19:33:17.195250509+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"zbsn4naz"}}
+{"time":"2024-10-12T19:33:17.195439965+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"zbsn4naz"}}
+{"time":"2024-10-12T19:33:17.195485123+05:30","level":"INFO","msg":"stream: closed","id":"zbsn4naz"}

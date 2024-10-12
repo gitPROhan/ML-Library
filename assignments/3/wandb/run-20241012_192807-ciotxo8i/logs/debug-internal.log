@@ -1,0 +1,18 @@
+{"time":"2024-10-12T19:28:07.700917461+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T19:28:07.70096197+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_192807-ciotxo8i/logs/debug-core.log"}
+{"time":"2024-10-12T19:28:07.739984845+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T19:28:07.7507078+05:30","level":"INFO","msg":"created new stream","id":"ciotxo8i"}
+{"time":"2024-10-12T19:28:07.750774047+05:30","level":"INFO","msg":"stream: started","id":"ciotxo8i"}
+{"time":"2024-10-12T19:28:07.750849596+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ciotxo8i"}}
+{"time":"2024-10-12T19:28:07.750983886+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ciotxo8i"}}
+{"time":"2024-10-12T19:28:07.750852308+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ciotxo8i"}}
+{"time":"2024-10-12T19:28:08.176853615+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T19:28:08.178423516+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T19:28:12.321276451+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T19:28:12.321345182+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T19:28:13.687518738+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T19:28:15.422434717+05:30","level":"INFO","msg":"stream: closing","id":"ciotxo8i"}
+{"time":"2024-10-12T19:28:15.422501712+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ciotxo8i"}}
+{"time":"2024-10-12T19:28:15.422579575+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ciotxo8i"}}
+{"time":"2024-10-12T19:28:15.422619293+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ciotxo8i"}}
+{"time":"2024-10-12T19:28:15.422826519+05:30","level":"INFO","msg":"stream: closed","id":"ciotxo8i"}

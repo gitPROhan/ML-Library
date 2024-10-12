@@ -1,0 +1,18 @@
+{"time":"2024-10-12T17:49:45.412118839+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T17:49:45.412129817+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_174945-rajlql9p/logs/debug-core.log"}
+{"time":"2024-10-12T17:49:45.418721188+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T17:49:45.420949207+05:30","level":"INFO","msg":"created new stream","id":"rajlql9p"}
+{"time":"2024-10-12T17:49:45.420963845+05:30","level":"INFO","msg":"stream: started","id":"rajlql9p"}
+{"time":"2024-10-12T17:49:45.420980655+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"rajlql9p"}}
+{"time":"2024-10-12T17:49:45.421017894+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"rajlql9p"}}
+{"time":"2024-10-12T17:49:45.421011081+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"rajlql9p"}}
+{"time":"2024-10-12T17:49:46.021170129+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T17:49:46.024464681+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T17:50:36.464690922+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T17:50:36.464742281+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T17:50:38.186381848+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T17:50:39.760713233+05:30","level":"INFO","msg":"stream: closing","id":"rajlql9p"}
+{"time":"2024-10-12T17:50:39.760738371+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"rajlql9p"}}
+{"time":"2024-10-12T17:50:39.76077492+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"rajlql9p"}}
+{"time":"2024-10-12T17:50:39.760802025+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"rajlql9p"}}
+{"time":"2024-10-12T17:50:39.760874989+05:30","level":"INFO","msg":"stream: closed","id":"rajlql9p"}

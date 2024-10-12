@@ -1,0 +1,18 @@
+{"time":"2024-10-12T16:42:42.889651271+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T16:42:42.889673725+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_164242-itoxtulh/logs/debug-core.log"}
+{"time":"2024-10-12T16:42:42.959373776+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T16:42:42.965142123+05:30","level":"INFO","msg":"created new stream","id":"itoxtulh"}
+{"time":"2024-10-12T16:42:42.965171715+05:30","level":"INFO","msg":"stream: started","id":"itoxtulh"}
+{"time":"2024-10-12T16:42:42.965185309+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"itoxtulh"}}
+{"time":"2024-10-12T16:42:42.965186791+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"itoxtulh"}}
+{"time":"2024-10-12T16:42:42.965231972+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"itoxtulh"}}
+{"time":"2024-10-12T16:42:43.346033489+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T16:42:43.346756214+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T16:42:44.470287585+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T16:42:44.470357073+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T16:42:45.762384117+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T16:42:47.93258953+05:30","level":"INFO","msg":"stream: closing","id":"itoxtulh"}
+{"time":"2024-10-12T16:42:47.932655382+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"itoxtulh"}}
+{"time":"2024-10-12T16:42:47.932759776+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"itoxtulh"}}
+{"time":"2024-10-12T16:42:47.932785009+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"itoxtulh"}}
+{"time":"2024-10-12T16:42:47.933042069+05:30","level":"INFO","msg":"stream: closed","id":"itoxtulh"}

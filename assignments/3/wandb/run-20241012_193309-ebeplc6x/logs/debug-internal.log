@@ -1,0 +1,18 @@
+{"time":"2024-10-12T19:33:09.808419515+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T19:33:09.808474987+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_193309-ebeplc6x/logs/debug-core.log"}
+{"time":"2024-10-12T19:33:09.816939281+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T19:33:09.827862417+05:30","level":"INFO","msg":"created new stream","id":"ebeplc6x"}
+{"time":"2024-10-12T19:33:09.828305225+05:30","level":"INFO","msg":"stream: started","id":"ebeplc6x"}
+{"time":"2024-10-12T19:33:09.828401265+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"ebeplc6x"}}
+{"time":"2024-10-12T19:33:09.828632756+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"ebeplc6x"}}
+{"time":"2024-10-12T19:33:09.828859285+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"ebeplc6x"}}
+{"time":"2024-10-12T19:33:10.309993341+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T19:33:10.314305176+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T19:33:35.173760339+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T19:33:35.173875915+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T19:33:37.062467612+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T19:33:38.615232531+05:30","level":"INFO","msg":"stream: closing","id":"ebeplc6x"}
+{"time":"2024-10-12T19:33:38.615299681+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"ebeplc6x"}}
+{"time":"2024-10-12T19:33:38.61534245+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"ebeplc6x"}}
+{"time":"2024-10-12T19:33:38.615560641+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"ebeplc6x"}}
+{"time":"2024-10-12T19:33:38.615590817+05:30","level":"INFO","msg":"stream: closed","id":"ebeplc6x"}

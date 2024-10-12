@@ -8,8 +8,6 @@ Metrics_dir = os.path.abspath(
     os.path.join(os.path.dirname(__file__), "../../performance-measures")
 )
 sys.path.append(Metrics_dir)
-from metrics import Metrics
-
 
 class MLP:
     def __init__(
@@ -25,6 +23,7 @@ class MLP:
         epochs=100,
         use_batch_norm=False,
         regression_loss="mse",
+        mse_bce=False,
     ):
         self.n_input = n_input
         self.n_hidden_layers = len(n_neurons_per_layer)
@@ -47,7 +46,10 @@ class MLP:
         if self.task == "classification":
             self.activation_functions.append("softmax")
         elif self.task == "regression":
-            self.activation_functions.append("linear")
+            if mse_bce == True:
+                self.activation_functions.append("sigmoid")
+            else:
+                self.activation_functions.append("linear")
 
         self.weights = []
         self.biases = []
@@ -129,6 +131,8 @@ class MLP:
     def back_propagation(self, X, y):
         m = X.shape[0]
         dz = self.a[-1] - y
+        if self.activation_functions[-1] == "sigmoid":
+            dz *= self.activation_derivative(self.a[-1], "sigmoid")
         grads = []
         dw = np.dot(self.a[-2].T, dz) / m
         db = np.sum(dz, axis=0, keepdims=True) / m
@@ -161,14 +165,11 @@ class MLP:
         patience_counter = 0
 
         for epoch in range(self.epochs):
-            # indices = np.arange(X_train.shape[0])
-            # np.random.shuffle(indices)
-            # X_train = X_train[indices]
-            # y_train = y_train[indices]
-
-            step_size = (
-                X_train.shape[0] if self.optimizer == "batch" else self.batch_size
-            )
+            step_size = 1
+            if self.optimizer == "batch":
+                step_size = X_train.shape[0]
+            elif self.optimizer == "mini-batch":
+                step_size = self.batch_size
             for i in range(0, X_train.shape[0], step_size):
                 X_batch = X_train[i : i + step_size]
                 y_batch = y_train[i : i + step_size]
@@ -297,6 +298,8 @@ class MLP:
                     numerical_grads_W[layer][row, col] = (
                         loss_positive - loss_negative
                     ) / (2 * delta)
+                    if self.task == "regression":
+                        numerical_grads_W[layer][row, col] *= 0.5
                     self.weights[layer][row, col] += delta
 
         for layer in range(len(self.biases)):
@@ -308,6 +311,8 @@ class MLP:
                 numerical_grads_b[layer][0, index] = (loss_positive - loss_negative) / (
                     2 * delta
                 )
+                if self.task == "regression":
+                    numerical_grads_b[layer][0, index] *= 0.5
                 self.biases[layer][0, index] += delta
 
         for layer in range(len(self.weights)):
@@ -320,9 +325,6 @@ class MLP:
             print(
                 f"Layer {layer + 1} - Weight Gradients Check: Relative Difference = {weight_diff}"
             )
-            # assert (
-            #     weight_diff < 1e-4
-            # ), f"Gradient check failed for weights in layer {layer + 1}!"
             bias_diff = np.linalg.norm(grad_biases - numerical_grads_b[layer]) / (
                 np.linalg.norm(grad_biases)
                 + np.linalg.norm(numerical_grads_b[layer])
@@ -331,10 +333,6 @@ class MLP:
             print(
                 f"Layer {layer + 1} - Bias Gradients Check: Relative Difference = {bias_diff}"
             )
-            # assert (
-            #     bias_diff < 1e-4
-            # ), f"Gradient check failed for biases in layer {layer + 1}!"
-
 
 class MLPClassifierMultiLabel:
     def __init__(
@@ -450,11 +448,6 @@ class MLPClassifierMultiLabel:
         patience_counter = 0
 
         for epoch in range(self.epochs):
-            # indices = np.arange(X_train.shape[0])
-            # np.random.shuffle(indices)
-            # X_train = X_train[indices]
-            # y_train = y_train[indices]
-
             step_size = 1
             if self.optimizer == "batch":
                 step_size = X_train.shape[0]
@@ -516,7 +509,6 @@ class MLPClassifierMultiLabel:
 
     def predict(self, X, threshold=0.5):
         output = self.forward_propagation(X, predcting=True)
-        # print(output)
         return (output > threshold).astype(int)
 
     def binary_cross_entropy(self, y_true, y_pred):

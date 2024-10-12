@@ -1,5 +1,5 @@
 Best Model Hyperparameters:
-learning_rate: 0.1
-n_neurons_per_layer: [48, 48]
-activation_functions: ['tanh', 'tanh']
-optimizer: sgd
+optimizer: mini-batch
+learning_rate: 0.5
+n_neurons_per_layer: [48, 16]
+activation_functions: ['sigmoid', 'sigmoid']

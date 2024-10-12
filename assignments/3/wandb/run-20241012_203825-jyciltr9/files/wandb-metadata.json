@@ -1,0 +1,32 @@
+{
+  "os":  "Linux-5.15.0-122-generic-x86_64-with-glibc2.35",
+  "python":  "3.10.12",
+  "startedAt":  "2024-10-12T15:08:25.765484Z",
+  "program":  "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/a3.py",
+  "codePath":  "assignments/3/a3.py",
+  "git":  {
+    "remote":  "https://github.com/smai-monsoon-24/smai-m24-assignments-gitPROhan.git",
+    "commit":  "692d4dac4eebc1d1bdd418abf52f52367ad1cac5"
+  },
+  "email":  "rohanshridhar1@gmail.com",
+  "root":  "/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3",
+  "host":  "rohan",
+  "username":  "rohan",
+  "executable":  "/usr/bin/python3",
+  "codePathLocal":  "a3.py",
+  "cpu_count":  10,
+  "cpu_count_logical":  12,
+  "disk":  {
+    "/":  {
+      "total":  "114938908672",
+      "used":  "20318715904"
+    }
+  },
+  "memory":  {
+    "total":  "8033128448"
+  },
+  "cpu":  {
+    "count":  10,
+    "countLogical":  12
+  }
+}

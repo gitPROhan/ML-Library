@@ -1,0 +1,18 @@
+{"time":"2024-10-12T16:32:11.520193318+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T16:32:11.52021346+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_163211-pwglsktl/logs/debug-core.log"}
+{"time":"2024-10-12T16:32:11.531559041+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T16:32:11.534903051+05:30","level":"INFO","msg":"created new stream","id":"pwglsktl"}
+{"time":"2024-10-12T16:32:11.534952964+05:30","level":"INFO","msg":"stream: started","id":"pwglsktl"}
+{"time":"2024-10-12T16:32:11.535010382+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"pwglsktl"}}
+{"time":"2024-10-12T16:32:11.535267983+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"pwglsktl"}}
+{"time":"2024-10-12T16:32:11.535286283+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"pwglsktl"}}
+{"time":"2024-10-12T16:32:11.90212834+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T16:32:11.902861963+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T16:32:15.630114758+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T16:32:15.630205517+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T16:32:16.928541008+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T16:32:18.567847546+05:30","level":"INFO","msg":"stream: closing","id":"pwglsktl"}
+{"time":"2024-10-12T16:32:18.567882215+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"pwglsktl"}}
+{"time":"2024-10-12T16:32:18.56790736+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"pwglsktl"}}
+{"time":"2024-10-12T16:32:18.5679371+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"pwglsktl"}}
+{"time":"2024-10-12T16:32:18.567989039+05:30","level":"INFO","msg":"stream: closed","id":"pwglsktl"}

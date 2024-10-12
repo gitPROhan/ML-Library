@@ -1,0 +1,18 @@
+{"time":"2024-10-12T17:00:18.113769298+05:30","level":"INFO","msg":"using version","core version":"0.18.3"}
+{"time":"2024-10-12T17:00:18.113788626+05:30","level":"INFO","msg":"created symlink","path":"/home/rohan/Desktop/smai-m24-assignments-gitPROhan/assignments/3/wandb/run-20241012_170018-msldwymj/logs/debug-core.log"}
+{"time":"2024-10-12T17:00:18.122736344+05:30","level":"ERROR","msg":"dialing: google: could not find default credentials. See https://cloud.google.com/docs/authentication/external/set-up-adc for more information"}
+{"time":"2024-10-12T17:00:18.125515329+05:30","level":"INFO","msg":"created new stream","id":"msldwymj"}
+{"time":"2024-10-12T17:00:18.125536519+05:30","level":"INFO","msg":"stream: started","id":"msldwymj"}
+{"time":"2024-10-12T17:00:18.125556749+05:30","level":"INFO","msg":"handler: started","stream_id":{"value":"msldwymj"}}
+{"time":"2024-10-12T17:00:18.125625526+05:30","level":"INFO","msg":"writer: Do: started","stream_id":{"value":"msldwymj"}}
+{"time":"2024-10-12T17:00:18.125676045+05:30","level":"INFO","msg":"sender: started","stream_id":{"value":"msldwymj"}}
+{"time":"2024-10-12T17:00:18.491861966+05:30","level":"INFO","msg":"wandb-core","!BADKEY":null}
+{"time":"2024-10-12T17:00:18.492896607+05:30","level":"INFO","msg":"Starting system monitor"}
+{"time":"2024-10-12T17:00:21.313008121+05:30","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2024-10-12T17:00:21.313094089+05:30","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2024-10-12T17:00:23.552076292+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2024-10-12T17:00:26.703982757+05:30","level":"INFO","msg":"stream: closing","id":"msldwymj"}
+{"time":"2024-10-12T17:00:26.704005808+05:30","level":"INFO","msg":"handler: closed","stream_id":{"value":"msldwymj"}}
+{"time":"2024-10-12T17:00:26.704046641+05:30","level":"INFO","msg":"writer: Close: closed","stream_id":{"value":"msldwymj"}}
+{"time":"2024-10-12T17:00:26.704103667+05:30","level":"INFO","msg":"sender: closed","stream_id":{"value":"msldwymj"}}
+{"time":"2024-10-12T17:00:26.704141524+05:30","level":"INFO","msg":"stream: closed","id":"msldwymj"}
