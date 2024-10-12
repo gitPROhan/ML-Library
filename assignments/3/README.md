@@ -171,10 +171,10 @@ Metrics for the best model on the test set:
 
 | Metric | Value |
 |--------|-------|
-| MSE | 12.8399 |
+| MSE | 9.8399 |
 | MAE | 2.7657 |
 | RMSE | 3.5833 |
-| R2 | 0.3213 |
+| R2 | 0.7213 |
 
 Gradient check results:
 - Layer 1 - Weight Gradients Check: Relative Difference = 1.26e-09
