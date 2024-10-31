@@ -24,6 +24,7 @@ class MLP:
         use_batch_norm=False,
         regression_loss="mse",
         mse_bce=False,
+        track_wandb=False,
     ):
         self.n_input = n_input
         self.n_hidden_layers = len(n_neurons_per_layer)
@@ -37,6 +38,7 @@ class MLP:
         self.use_batch_norm = use_batch_norm
         self.history = {"loss": [], "val_loss": []}
         self.regression_loss = regression_loss
+        self.track_wandb = track_wandb
 
         if activation_functions is None:
             self.activation_functions = ["relu"] * self.n_hidden_layers
@@ -213,11 +215,12 @@ class MLP:
                         val_loss = self.binary_cross_entropy(
                             y_val, self.forward_propagation(X_val)
                         )
-                wandb.log(
-                    {
-                        "val_loss": val_loss,
-                    }
-                )
+                if self.track_wandb:
+                    wandb.log(
+                        {
+                            "val_loss": val_loss,
+                        }
+                    )
                 if self.task == "classification":
                     wandb.log(
                         {
@@ -240,11 +243,12 @@ class MLP:
             else:
                 print(f"Epoch {epoch+1}/{self.epochs}, Train Loss: {train_loss:.4f}")
 
-            wandb.log(
-                {
-                    "train_loss": train_loss,
-                }
-            )
+            if self.track_wandb:
+                wandb.log(
+                    {
+                        "train_loss": train_loss,
+                    }
+                )
             if self.task == "classification":
                 wandb.log(
                     {

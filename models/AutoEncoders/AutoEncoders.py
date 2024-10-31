@@ -38,6 +38,7 @@ class AutoEncoder:
         if X_val is not None:
             X_val = X_val.to_numpy() if isinstance(X_val, pd.DataFrame) else X_val
         self.autoencoder.fit(X_train, X_train, X_val, X_val, early_stopping, patience)
+        return self.autoencoder.history["loss"], self.autoencoder.history["val_loss"]
 
     def get_latent(self, X):
         for i in range(self.autoencoder.n_hidden_layers // 2 + 1):
