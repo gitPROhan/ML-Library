@@ -2,6 +2,11 @@ import numpy as np
 import matplotlib.pyplot as plt
 import os
 import sys
+import librosa
+import librosa.display
+import warnings
+import seaborn as sns
+warnings.filterwarnings("ignore", category=UserWarning, module="librosa")
 
 GMM_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/gmm"))
 sys.path.append(GMM_dir)
@@ -77,4 +82,40 @@ def kde_and_gmm_estimate():
         means, covariances, mixing_coeffs = gmm_model.getParams()
         plot_gmm(data, means, covariances, f"GMM with {k} Components", f"figures/gmm_{k}_components.png")
 
-kde_and_gmm_estimate()
+def load_and_process_audio(file_path, n_mfcc=13):
+    y, sr = librosa.load(file_path, sr=None)
+    mfcc_features = librosa.feature.mfcc(y=y, sr=sr, n_mfcc=n_mfcc)
+    return mfcc_features
+
+def visualize_and_save_mfcc(mfcc_features, digit, file_name):
+    plt.figure(figsize=(10, 4))
+    sns.heatmap(mfcc_features, cmap='viridis')
+    plt.title(f"MFCC Features for Digit {digit}")
+    plt.xlabel('Time Frames')
+    plt.ylabel('MFCC Coefficients')
+    plt.savefig(file_name)
+    plt.close()
+
+def generate_mfcc_features():
+    data_dir = "../../data/external/spoken_digit_dataset"
+    figures_dir = "./figures"
+    n_mfcc = 13
+    digit_features = {i: [] for i in range(10)}
+    for filename in os.listdir(data_dir):
+        if filename.endswith(".wav"):
+            digit = int(filename.split("_")[0])
+            file_path = os.path.join(data_dir, filename)
+            mfcc_features = load_and_process_audio(file_path, n_mfcc)
+            digit_features[digit].append(mfcc_features)
+    for digit in range(10):
+        if digit_features[digit]:
+            sample_features = digit_features[digit][0]
+            file_name = os.path.join(figures_dir, f"digit_{digit}_mfcc_heatmap.png")
+            visualize_and_save_mfcc(sample_features, digit, file_name)
+
+def main():
+    # kde_and_gmm_estimate()    
+    generate_mfcc_features()
+
+if __name__ == "__main__":
+    main()
