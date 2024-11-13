@@ -4,8 +4,9 @@ import os
 import sys
 import librosa
 import librosa.display
-import warnings
 import seaborn as sns
+import random
+import warnings
 warnings.filterwarnings("ignore", category=UserWarning, module="librosa")
 
 GMM_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/gmm"))
@@ -15,6 +16,10 @@ from gmm import GMM
 KDE_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/kde"))
 sys.path.append(KDE_dir)
 from kde import KDE
+
+HMM_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/hmm"))
+sys.path.append(HMM_dir)
+from hmm import HMM
 
 def generate_synthetic_data(noise_level=0.05):
     large_center = np.array([0, 0])
@@ -98,7 +103,7 @@ def visualize_and_save_mfcc(mfcc_features, digit, file_name):
 
 def generate_mfcc_features():
     data_dir = "../../data/external/spoken_digit_dataset"
-    figures_dir = "./figures"
+    figures_dir = "figures"
     n_mfcc = 13
     digit_features = {i: [] for i in range(10)}
     for filename in os.listdir(data_dir):
@@ -113,9 +118,48 @@ def generate_mfcc_features():
             file_name = os.path.join(figures_dir, f"digit_{digit}_mfcc_heatmap.png")
             visualize_and_save_mfcc(sample_features, digit, file_name)
 
+def split_data(data_dir, recognizer, train_ratio=0.8):
+    digit_features = {i: [] for i in range(10)}
+    test_digit_features = {i: [] for i in range(10)}
+    for filename in os.listdir(data_dir):
+        if filename.endswith(".wav"):
+            digit = int(filename.split("_")[0])
+            file_path = os.path.join(data_dir, filename)
+            mfcc_features = recognizer.load_and_process_audio(file_path)
+            if random.random() < train_ratio:
+                digit_features[digit].append(mfcc_features)
+            else:
+                test_digit_features[digit].append(mfcc_features)
+                
+    return digit_features, test_digit_features
+
+def perform_hmm():
+    data_dir = "../../data/external/spoken_digit_dataset"
+    n_mfcc = 13
+    n_components = 5
+    train_ratio = 0.8
+    recognizer = HMM(n_components=n_components, n_mfcc=n_mfcc)
+    digit_features, test_digit_features = split_data(data_dir, recognizer, train_ratio)
+    recognizer.train(digit_features)
+    test_accuracy = recognizer.evaluate(test_digit_features)
+    print(f"Test Accuracy on provided test set: {test_accuracy * 100:.2f}%")
+    # # Evaluate on personal recordings (if available)
+    # personal_audio_dir = "personal_recordings"
+    # personal_test_digit_features = {i: [] for i in range(10)}
+    # for filename in os.listdir(personal_audio_dir):
+    #     if filename.endswith(".wav"):
+    #         digit = int(filename.split("_")[0])
+    #         file_path = os.path.join(personal_audio_dir, filename)
+    #         mfcc_features = recognizer.load_and_process_audio(file_path)
+    #         personal_test_digit_features[digit].append(mfcc_features)
+    # personal_accuracy = recognizer.evaluate(personal_test_digit_features)
+    # print(f"Recognition accuracy on personal recordings: {personal_accuracy * 100:.2f}%")
+
 def main():
-    # kde_and_gmm_estimate()    
-    generate_mfcc_features()
+    # kde_and_gmm_estimate()
+    # generate_mfcc_features()
+    perform_hmm()
+
 
 if __name__ == "__main__":
     main()
