@@ -55,9 +55,10 @@ Following are the heatmaps of the MFCC features of all the digits:-
     <img src="figures/digit_9_mfcc_heatmap.png" alt="MFCC Features Digit-9" width="500">
   </div>  
 
-From these plots distinct temporal progression from left to right in the MFCC feature values with time. For ex. Digit 0 shows strong features in the first coefficients that evolve over 8 frames, Digit 1 shows more compact pattern over ~5 frames and similarly for other digits.  
-
-Since HMMs are designed to model such sequetial data where the current state depends on previous states. The MFCC patterns shows such sequetial progression. Hence HMMs are suitable for this task.  
+In the above plots there is distinct temporal progression from left to right in the MFCC feature values with time.  
+Digit 0 shows strong features in the first coefficients that evolve over 8 frames.  
+Digit 1 shows more compact pattern over about 5 frames and similarly for other digits.  
+Since HMMs are designed to model such sequetial data where the current state depends on previous states, they are suitable for this task.  
 
 ### 3.4 Metrics
 
@@ -88,7 +89,7 @@ The model performs much better on the test set than on the personal recordings b
 
 ### 4.1 Counting Bits  
 
-#### 4.1.1 Task 1: Dataset  
+#### 4.1.1 Dataset  
 
 The dataset has been generated and split in the ratio 8:1:1.  
 Few examples of (sequence, label) pairs are as follows:-  
@@ -99,14 +100,14 @@ Few examples of (sequence, label) pairs are as follows:-
 (10, 1)  
 (10111100001101, 8)  
 
-#### 4.1.3 Task 3: Training 
+#### 4.1.3 Training 
 After training the model, following are the metrics obtained:-  
 - **MAE on Test Set** : 0.0282
 - **MAE with Random Baseline** : 5.4756
 
 As can be seen, the MAE with a randon baseline is much higher than that of the trained model, which shows that the model is performing well.  
 
-#### 4.1.4 Task 4: Generalization 
+#### 4.1.4 Generalization 
 
 Following plot shows the generalization of the model on the data:-  
 
@@ -121,7 +122,7 @@ The MAE is small for sequences of length 1 to 16 because our model has been trai
 
 The dataset has been generated and stored in ../../data/external/word_images.  
 
-#### 4.2.3 Task 3: Training  
+#### 4.2.3 Training  
 
 Following are the results after training the model for 10 epochs with adam optimizer and a learning rate of 0.001.  
   - **ANCC On Validation Set** : 0.8754
@@ -133,9 +134,9 @@ Following are some examples of the actual words and the words predicted by the m
 
   |  Actual Word | Predicted Word | 
   |--------------|----------------|
-  | deoppilative |   deoppilative |
-  | idiopathic   |   idiopathic   |
-  | undefinableness   |   undefinableness   |
-  | palaeesthnologip   |  palaeoethnologic   |
-  | palaeesthnologip   |  palaeoethnologic   |
-  | Colosseum   |  Colosseum   |
+  | abelianate |   abelianatcu |
+  | elbes   |   elbes   |
+  | dehortatory   |   dehortatory   |
+  | cowkeeper  |  cowkoper   |
+  | classififcation   |  classification  |
+  | giddybrain   |  giddybrainas   |  

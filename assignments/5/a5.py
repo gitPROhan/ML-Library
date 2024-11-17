@@ -332,6 +332,7 @@ def evaluate_ood_generalization(model, length_range=(1, 32), num_samples=1000):
                 targets.extend(counts.numpy())
         
         mae = mean_absolute_error(targets, predictions)
+        length_mae.append(mae)
         print(f"Sequence Length {length}, MAE: {mae:.4f}")
     
     return length_mae
@@ -353,7 +354,7 @@ def count_bits_rnn():
     val_loader = create_data_loader(X_val, y_val)
     test_loader = create_data_loader(X_test, y_test)
     model = BitCountingRNN().to('cuda' if torch.cuda.is_available() else 'cpu')
-    train_model(model, train_loader, val_loader, num_epochs=20)
+    train_model(model, train_loader, val_loader, num_epochs=5)
     test_mae = evaluate_model(model, test_loader)
     max_length = 16
     random_counts = np.random.randint(0, max_length + 1, size=len(y_test))
@@ -509,10 +510,10 @@ def perform_ocr():
     final_model_score = final_evaluation(model, test_loader, device)
 
 def main():
-    # kde_and_gmm_estimate()
+    kde_and_gmm_estimate()
     # generate_mfcc_features()
     # perform_hmm()
-    count_bits_rnn()
+    # count_bits_rnn()
     # perform_ocr()
 
 if __name__ == "__main__":
