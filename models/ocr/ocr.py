@@ -22,7 +22,7 @@ class OCRDataset(Dataset):
     def encode_label(self, word):
         one_hot_encoded = torch.zeros(self.max_length, len(self.char2idx))
         for idx, char in enumerate(word):
-            if char in self.char2idx:  # Only encode if the character is valid
+            if char in self.char2idx:
                 one_hot_encoded[idx][self.char2idx[char]] = 1.0
         return one_hot_encoded
 
@@ -56,7 +56,6 @@ class OCRModel(nn.Module):
         )
         self.flatten = nn.Flatten(start_dim=1)
         self.fc = nn.Linear(128 * 32 * 8, hidden_dim)
-        # self.rnn = nn.GRU(hidden_dim, hidden_dim, batch_first=True)
         self.rnn = nn.RNN(hidden_dim, hidden_dim, batch_first=True, num_layers=2, dropout=0.2)
         self.layer_norm = nn.LayerNorm(hidden_dim)
         self.fc_out = nn.Linear(hidden_dim, num_classes)

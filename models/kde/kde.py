@@ -48,7 +48,7 @@ class KDE:
         
         plt.figure(figsize=(8, 8))
         plt.contourf(xx, yy, densities, cmap="viridis", levels=30)
-        # plt.scatter(data[:, 0], data[:, 1], s=5, alpha=0.6, color="blue")
+        plt.scatter(data[:, 0], data[:, 1], s=5, alpha=0.6, color="black")
         plt.title("KDE Density Estimate")
         plt.xlabel("X-axis")
         plt.ylabel("Y-axis")

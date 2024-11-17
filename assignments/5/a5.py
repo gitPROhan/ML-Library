@@ -12,14 +12,11 @@ import torch.nn as nn
 from sklearn.metrics import mean_absolute_error
 from sklearn.model_selection import train_test_split
 from torch.nn.utils.rnn import pad_sequence
-from torch.utils.data import Dataset, DataLoader, TensorDataset, random_split
+from torch.utils.data import DataLoader, TensorDataset
 from PIL import Image, ImageDraw, ImageFont
-import nltk
 from nltk.corpus import words
-from torchvision import transforms
 from torch.nn.utils.rnn import pad_sequence
 from tqdm import tqdm
-import string
 import warnings
 warnings.filterwarnings("ignore", category=UserWarning, module="librosa")
 
@@ -127,14 +124,14 @@ def plot_gmm(data, responsibilities, means, title, save_path):
     plt.show()
 
 def kde_and_gmm_estimate():
-    data = generate_synthetic_data(noise_level=0.2)
+    data = generate_synthetic_data(noise_level=0.1)
     plt.figure(figsize=(8, 8))
-    plt.scatter(data[:, 0], data[:, 1], s=5, alpha=0.6, color="blue")
+    plt.scatter(data[:, 0], data[:, 1], s=5, alpha=0.6, color="black")
     plt.xlabel("X-axis")
     plt.ylabel("Y-axis")
     plt.title("Synthetic Data")
     plt.axis("equal")
-    plt.savefig("figures/synthetic_data_plot_with_added_noise.png")
+    plt.savefig("figures/synthetic_data_plot.png")
     
     kde = KDE(kernel_type='triangular', bandwidth=0.5)
     kde.fit(data)
@@ -311,7 +308,7 @@ def create_ood_loader(sequences, labels, batch_size=32):
     dataset = list(zip(sequences_tensor, labels_tensor))
     def collate_fn(batch):
         sequences, labels = zip(*batch)
-        sequences_padded = pad_sequence(sequences, batch_first=True)  
+        sequences_padded = pad_sequence(sequences, batch_first=True, padding_value=0)  
         labels = torch.stack(labels)  
         return sequences_padded, labels
     return DataLoader(dataset, batch_size=batch_size, shuffle=False, collate_fn=collate_fn)
@@ -335,7 +332,6 @@ def evaluate_ood_generalization(model, length_range=(1, 32), num_samples=1000):
                 targets.extend(counts.numpy())
         
         mae = mean_absolute_error(targets, predictions)
-        length_mae.append(mae)
         print(f"Sequence Length {length}, MAE: {mae:.4f}")
     
     return length_mae
@@ -348,6 +344,7 @@ def plot_generalization_curve(length_mae, length_range=(1, 32)):
     plt.ylabel('Mean Absolute Error (MAE)')
     plt.title('Generalization Performance of Model Across Sequence Lengths')
     plt.grid(True)
+    plt.savefig("figures/generalization_curve.png")
     plt.show()
 
 def count_bits_rnn():
@@ -362,7 +359,6 @@ def count_bits_rnn():
     random_counts = np.random.randint(0, max_length + 1, size=len(y_test))
     baseline_mae = mean_absolute_error(y_test, random_counts)
     print(f"Random Baseline MAE: {baseline_mae:.4f}")
-    # Evaluate generalization and plot results
     length_mae = evaluate_ood_generalization(model, length_range=(1, 32), num_samples=1000)
     plot_generalization_curve(length_mae, length_range=(1, 32))
 
@@ -380,14 +376,11 @@ def render_word_image(word, index, image_width, image_height, font, output_dir):
 def generate_ocr_dataset(word_list, image_dir, image_size=(256, 64)):
         if not os.path.exists(image_dir):
             os.makedirs(image_dir)
-        
-        # Attempt to load the Arial font or fall back to the default font
         try:
-            font = ImageFont.truetype("arial.ttf", 24)  # Try Arial font
+            font = ImageFont.truetype("arial.ttf", 24)
         except OSError:
             print("Arial font not found, using default font.")
-            font = ImageFont.load_default()  # Fallback to default font
-        
+            font = ImageFont.load_default()
         for word in tqdm(word_list, desc="Generating Images"):
             img = Image.new('L', image_size, color=255)
             draw = ImageDraw.Draw(img)
@@ -519,8 +512,8 @@ def main():
     # kde_and_gmm_estimate()
     # generate_mfcc_features()
     # perform_hmm()
-    # count_bits_rnn()
-    perform_ocr()
+    count_bits_rnn()
+    # perform_ocr()
 
 if __name__ == "__main__":
     main()
