@@ -12,7 +12,14 @@ import torch.nn as nn
 from sklearn.metrics import mean_absolute_error
 from sklearn.model_selection import train_test_split
 from torch.nn.utils.rnn import pad_sequence
-from torch.utils.data import DataLoader, TensorDataset
+from torch.utils.data import Dataset, DataLoader, TensorDataset, random_split
+from PIL import Image, ImageDraw, ImageFont
+import nltk
+from nltk.corpus import words
+from torchvision import transforms
+from torch.nn.utils.rnn import pad_sequence
+from tqdm import tqdm
+import string
 import warnings
 warnings.filterwarnings("ignore", category=UserWarning, module="librosa")
 
@@ -31,6 +38,10 @@ from hmm import HMM
 RNN_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/rnn"))
 sys.path.append(RNN_dir)
 from rnn import BitCountingRNN
+
+OCR_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../models/ocr"))
+sys.path.append(OCR_dir)
+from ocr import OCRModel, OCRDataset
 
 device = 'cuda' if torch.cuda.is_available() else 'cpu'
 
@@ -61,18 +72,52 @@ def generate_synthetic_data(noise_level=0.05):
     data = np.vstack((large_circle_data, small_circle_data))
     return data
 
-def plot_gmm(data, means, covariances, title, save_path):
+# def plot_gmm(data, means, covariances, title, save_path):
+#     plt.figure(figsize=(8, 8))
+#     plt.scatter(data[:, 0], data[:, 1], s=5, alpha=0.6, color="blue", label="Data Points")
+#     colors = ['red', 'green', 'orange', 'purple', 'cyan']
+#     for i, (mean, cov) in enumerate(zip(means, covariances)):
+#         color = colors[i % len(colors)]
+#         eigvals, eigvecs = np.linalg.eigh(cov)
+#         angle = np.degrees(np.arctan2(eigvecs[0, 1], eigvecs[0, 0]))
+#         width, height = 2 * np.sqrt(eigvals)
+#         ellip = plt.matplotlib.patches.Ellipse(mean, width, height, angle, color=color, alpha=0.3)
+#         plt.gca().add_patch(ellip)
+#         plt.scatter(mean[0], mean[1], c=color, s=100, marker='x', label=f"Component {i+1}")
+#     plt.xlabel("X-axis")
+#     plt.ylabel("Y-axis")
+#     plt.title(title)
+#     plt.legend()
+#     plt.axis("equal")
+#     plt.savefig(save_path)
+#     plt.show()
+
+
+# def kde_and_gmm_estimate():
+#     data = generate_synthetic_data(noise_level=0.2)
+#     plt.figure(figsize=(8, 8))
+#     plt.scatter(data[:, 0], data[:, 1], s=5, alpha=0.6, color="blue")
+#     plt.xlabel("X-axis")
+#     plt.ylabel("Y-axis")
+#     plt.title("Synthetic Data")
+#     plt.axis("equal")
+#     plt.savefig("figures/synthetic_data_plot_with_added_noise.png")
+#     kde = KDE(kernel_type='triangular', bandwidth=0.5)
+#     kde.fit(data)
+#     kde.visualize(data)
+#     for k in range(2, 6):
+#         gmm_model = GMM(k=k)
+#         gmm_model.fit(data)
+#         means, covariances, mixing_coeffs = gmm_model.getParams()
+#         plot_gmm(data, means, covariances, f"GMM with {k} Components", f"figures/gmm_{k}_components.png")
+
+def plot_gmm(data, responsibilities, means, title, save_path):
     plt.figure(figsize=(8, 8))
-    plt.scatter(data[:, 0], data[:, 1], s=5, alpha=0.6, color="blue", label="Data Points")
-    colors = ['red', 'green', 'orange', 'purple', 'cyan']
-    for i, (mean, cov) in enumerate(zip(means, covariances)):
-        color = colors[i % len(colors)]
-        eigvals, eigvecs = np.linalg.eigh(cov)
-        angle = np.degrees(np.arctan2(eigvecs[0, 1], eigvecs[0, 0]))
-        width, height = 2 * np.sqrt(eigvals)
-        ellip = plt.matplotlib.patches.Ellipse(mean, width, height, angle, color=color, alpha=0.3)
-        plt.gca().add_patch(ellip)
-        plt.scatter(mean[0], mean[1], c=color, s=100, marker='x', label=f"Component {i+1}")
+    cluster_colors = ['red', 'green', 'orange', 'purple', 'cyan']
+    assigned_colors = [cluster_colors[i] for i in np.argmax(responsibilities, axis=1)]
+    plt.scatter(data[:, 0], data[:, 1], s=5, alpha=0.6, c=assigned_colors, label="Data Points")
+    for i, mean in enumerate(means):
+        plt.scatter(mean[0], mean[1], c=cluster_colors[i], s=100, marker='x', label=f"Component {i+1}")
     plt.xlabel("X-axis")
     plt.ylabel("Y-axis")
     plt.title(title)
@@ -80,7 +125,6 @@ def plot_gmm(data, means, covariances, title, save_path):
     plt.axis("equal")
     plt.savefig(save_path)
     plt.show()
-
 
 def kde_and_gmm_estimate():
     data = generate_synthetic_data(noise_level=0.2)
@@ -91,14 +135,18 @@ def kde_and_gmm_estimate():
     plt.title("Synthetic Data")
     plt.axis("equal")
     plt.savefig("figures/synthetic_data_plot_with_added_noise.png")
+    
     kde = KDE(kernel_type='triangular', bandwidth=0.5)
     kde.fit(data)
     kde.visualize(data)
+    
     for k in range(2, 6):
         gmm_model = GMM(k=k)
         gmm_model.fit(data)
+        responsibilities = gmm_model.getMembership()
         means, covariances, mixing_coeffs = gmm_model.getParams()
-        plot_gmm(data, means, covariances, f"GMM with {k} Components", f"figures/gmm_{k}_components.png")
+        plot_gmm(data, responsibilities, means, f"GMM with {k} Components", f"figures/gmm_{k}_components.png")
+
 
 def load_and_process_audio(file_path, n_mfcc=13):
     y, sr = librosa.load(file_path, sr=None)
@@ -156,17 +204,17 @@ def perform_hmm():
     recognizer.train(digit_features)
     test_accuracy = recognizer.evaluate(test_digit_features)
     print(f"Test Accuracy on provided test set: {test_accuracy * 100:.2f}%")
-    # # Evaluate on personal recordings (if available)
-    # personal_audio_dir = "personal_recordings"
-    # personal_test_digit_features = {i: [] for i in range(10)}
-    # for filename in os.listdir(personal_audio_dir):
-    #     if filename.endswith(".wav"):
-    #         digit = int(filename.split("_")[0])
-    #         file_path = os.path.join(personal_audio_dir, filename)
-    #         mfcc_features = recognizer.load_and_process_audio(file_path)
-    #         personal_test_digit_features[digit].append(mfcc_features)
-    # personal_accuracy = recognizer.evaluate(personal_test_digit_features)
-    # print(f"Recognition accuracy on personal recordings: {personal_accuracy * 100:.2f}%")
+
+    personal_audio_dir = "../../data/external/personal_recordings"
+    personal_test_digit_features = {i: [] for i in range(10)}
+    for filename in os.listdir(personal_audio_dir):
+        if filename.endswith(".wav"):
+            digit = int(filename.split("_")[0])
+            file_path = os.path.join(personal_audio_dir, filename)
+            mfcc_features = recognizer.load_and_process_audio(file_path)
+            personal_test_digit_features[digit].append(mfcc_features)
+    personal_accuracy = recognizer.evaluate(personal_test_digit_features)
+    print(f"Recognition accuracy on personal recordings: {personal_accuracy * 100:.2f}%")
 
 def generate_bitstream_dataset(num_sequences=100000, max_length=16, split_ratios=(0.8, 0.1, 0.1)):
     sequences = []
@@ -249,30 +297,23 @@ def evaluate_model(model, test_loader):
 def generate_ood_dataset(length_range=(17, 32), num_samples=1000):
     ood_sequences = []
     ood_labels = []
-    
     for length in range(length_range[0], length_range[1] + 1):
         for _ in range(num_samples):
             sequence = np.random.randint(0, 2, length).tolist()
             count_of_ones = sum(sequence)
             ood_sequences.append(sequence)
             ood_labels.append(count_of_ones)
-    
     return ood_sequences, ood_labels
 
 def create_ood_loader(sequences, labels, batch_size=32):
     sequences_tensor = [torch.tensor(seq, dtype=torch.float32) for seq in sequences]
     labels_tensor = torch.tensor(labels, dtype=torch.float32)
-
-    # Create dataset
     dataset = list(zip(sequences_tensor, labels_tensor))
-
-    # Define custom collate function to pad sequences
     def collate_fn(batch):
         sequences, labels = zip(*batch)
-        sequences_padded = pad_sequence(sequences, batch_first=True)  # Pad sequences to the max length in the batch
-        labels = torch.stack(labels)  # Stack labels
+        sequences_padded = pad_sequence(sequences, batch_first=True)  
+        labels = torch.stack(labels)  
         return sequences_padded, labels
-
     return DataLoader(dataset, batch_size=batch_size, shuffle=False, collate_fn=collate_fn)
 
 
@@ -325,11 +366,161 @@ def count_bits_rnn():
     length_mae = evaluate_ood_generalization(model, length_range=(1, 32), num_samples=1000)
     plot_generalization_curve(length_mae, length_range=(1, 32))
 
+def render_word_image(word, index, image_width, image_height, font, output_dir):
+    image = Image.new('RGB', (image_width, image_height), "white")
+    draw = ImageDraw.Draw(image)
+    bbox = draw.textbbox((0, 0), word, font=font)
+    text_width = bbox[2] - bbox[0]
+    text_height = bbox[3] - bbox[1]
+    text_x = (image_width - text_width) / 2
+    text_y = (image_height - text_height) / 2
+    draw.text((text_x, text_y), word, font=font, fill="black")
+    image.save(f"{output_dir}/{index}_{word}.png")
+
+def generate_ocr_dataset(word_list, image_dir, image_size=(256, 64)):
+        if not os.path.exists(image_dir):
+            os.makedirs(image_dir)
+        
+        # Attempt to load the Arial font or fall back to the default font
+        try:
+            font = ImageFont.truetype("arial.ttf", 24)  # Try Arial font
+        except OSError:
+            print("Arial font not found, using default font.")
+            font = ImageFont.load_default()  # Fallback to default font
+        
+        for word in tqdm(word_list, desc="Generating Images"):
+            img = Image.new('L', image_size, color=255)
+            draw = ImageDraw.Draw(img)
+            bbox = draw.textbbox((0, 0), word, font=font)
+            x = (image_size[0] - (bbox[2] - bbox[0])) // 2
+            y = (image_size[1] - (bbox[3] - bbox[1])) // 2
+            draw.text((x, y), word, font=font, fill=0)
+            img.save(os.path.join(image_dir, f"{word}.png"))
+
+def make_labels(image_dir):
+        image_paths = []
+        labels = []
+        count = 0
+        for filename in os.listdir(image_dir):
+            if filename.endswith(".png"):
+                label = os.path.splitext(filename)[0]
+                image_paths.append(os.path.join(image_dir, filename))
+                labels.append(label)
+                count += 1
+        return image_paths, labels
+
+def map_and_decode(one_hot_encoded):
+        char_map = "@ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-"
+        decoded = ""
+        for i in range(one_hot_encoded.shape[0]):
+            idx = torch.argmax(one_hot_encoded[i]).item()
+            if idx == 0:
+                break
+            decoded += char_map[idx]
+        return decoded
+
+def perform_ocr():
+    image_dir = "./../../data/external/word_images"
+    word_list = words.words()[:100000]
+    generate_ocr_dataset(word_list, image_dir)
+    image_paths, labels = make_labels(image_dir)
+    max_word_length = max(len(label) for label in labels)
+    train_size = int(0.8 * len(image_paths))
+    val_size = int(0.1 * len(image_paths))
+    test_size = len(image_paths) - train_size - val_size
+    train_paths, val_paths, test_paths = image_paths[:train_size], image_paths[train_size:train_size + val_size], image_paths[train_size + val_size:]
+    train_labels, val_labels, test_labels = labels[:train_size], labels[train_size:train_size + val_size], labels[train_size + val_size:]
+    train_dataset = OCRDataset(train_paths, train_labels, max_length=max_word_length)
+    val_dataset = OCRDataset(val_paths, val_labels, max_length=max_word_length)
+    test_dataset = OCRDataset(test_paths, test_labels, max_length=max_word_length)
+    batch_size = 64
+    train_loader = DataLoader(train_dataset, batch_size=batch_size, shuffle=True)
+    val_loader = DataLoader(val_dataset, batch_size=batch_size, shuffle=False)
+    test_loader = DataLoader(test_dataset, batch_size=batch_size, shuffle=False)
+    model = OCRModel(num_classes=53, max_length=max_word_length)
+    criterion = nn.BCEWithLogitsLoss()
+    optimizer = torch.optim.Adam(model.parameters(), lr=0.001)
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    model.to(device)
+    def train(model, train_loader, val_loader, criterion, optimizer, num_epochs=10, device='cuda'):
+        model.to(device)
+        for epoch in range(num_epochs):
+            model.train()
+            train_loss = 0
+            train_loader_tqdm = tqdm(train_loader, desc=f"Epoch [{epoch+1}/{num_epochs}] - Training")
+            for images, labels in train_loader_tqdm:
+                images, labels = images.to(device), labels.to(device)
+                optimizer.zero_grad()
+                outputs = model(images)
+                loss = criterion(outputs, labels)
+                loss.backward()
+                optimizer.step()
+                train_loss += loss.item()
+            train_loss /= len(train_loader)
+            model.eval()
+            val_loss = 0
+            correct_chars = 0
+            total_chars = 0
+            with torch.no_grad():
+                for images, labels in val_loader:
+                    images, labels = images.to(device), labels.to(device)
+                    outputs = model(images)
+                    val_loss += criterion(outputs, labels).item()
+                    for i in range(len(labels)):
+                        predicted_label = map_and_decode(outputs[i])
+                        true_label = map_and_decode(labels[i])
+                        # print(f"Predicted: {predicted_label}, True: {true_label}")
+                        correct_chars += sum(p == t for p, t in zip(predicted_label, true_label))
+                        total_chars += len(true_label)
+            val_loss /= len(val_loader)
+            avg_correct_chars = correct_chars / total_chars
+            print(f"Epoch [{epoch+1}/{num_epochs}], Train Loss: {train_loss:.4f}, Val Loss: {val_loss:.4f}, Avg Correct Chars: {avg_correct_chars:.4f}")
+
+    def evaluate_random_baseline(labels, char_map):
+        random_correct_chars = 0
+        total_chars = 0
+        for label in labels:
+            random_pred = ''.join(random.choice(char_map[1:]) for _ in range(len(label)))
+            random_correct_chars += sum(p == t for p, t in zip(random_pred, label))
+            total_chars += len(label)
+        random_baseline_score = random_correct_chars / total_chars
+        print(f"Random Baseline Avg Correct Chars: {random_baseline_score:.4f}")
+        return random_baseline_score
+
+    def final_evaluation(model, test_loader, device):
+        model.eval()
+        correct_chars = 0
+        total_chars = 0
+        predictions = []
+        with torch.no_grad():
+            for images, labels in test_loader:
+                images, labels = images.to(device), labels.to(device)
+                outputs = model(images)
+                for i in range(len(labels)):
+                    predicted_label = map_and_decode(outputs[i])
+                    true_label = map_and_decode(labels[i])
+                    correct_chars += sum(p == t for p, t in zip(predicted_label, true_label))
+                    total_chars += len(true_label)
+                    predictions.append((true_label, predicted_label))
+        avg_correct_chars = correct_chars / total_chars
+        print(f"Final Model Avg Correct Chars: {avg_correct_chars:.4f}")
+        print("\nSample Ground Truth vs. Predictions:")
+        for true_label, predicted_label in predictions[:5]:
+            print(f"True: {true_label}, Predicted: {predicted_label}")
+        return avg_correct_chars
+    
+    train(model, train_loader, val_loader, criterion, optimizer, num_epochs=5, device=device)
+    char_map = "@ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-"
+    random_baseline_score = evaluate_random_baseline(test_labels, char_map)
+    print("\nFinal Model Evaluation:")
+    final_model_score = final_evaluation(model, test_loader, device)
+
 def main():
     # kde_and_gmm_estimate()
     # generate_mfcc_features()
     # perform_hmm()
-    count_bits_rnn()
+    # count_bits_rnn()
+    perform_ocr()
 
 if __name__ == "__main__":
     main()
